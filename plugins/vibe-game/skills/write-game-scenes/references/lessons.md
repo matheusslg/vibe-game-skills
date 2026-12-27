@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: six panels of 4.5 s cost 27 s, and two talks ran 26.5 and 41 s. After the cut, watching was 15% of the story. (*measured*)
    Check: no stretch over 60 s without control, no talk over 25 s.
 4. **Let the game save one picture for each shot, and look at all of them.**
-   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*)
-   Check: every shot has a picture from the current build, seen at full size.
+   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*) Another film, with its tests green, showed text across a face and a dark tool in front of a dark wall. (*seen*)
+   Check: every shot has a picture from the current build, seen at full size, with the text on.
 5. **Stop the clock and all enemies while a film runs, and afterwards give back everything the player had.**
    Why: watching cost points, enemies noticed a hero who could not move, and after one scene something the player had been using was gone. (*seen*)
    Check: play and skip each scene; clock, camera, place and everything in use are as before.
@@ -26,8 +26,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a player 60 to 75 cm away covered half of the speaker's face; the robot always stood farther off. (*simulated*)
    Check: distances from 60 to 228 cm, all around.
 8. **Test for things close to the lens, not only on the line of sight.**
-   Why: all scenes passed. In one, an object 1.4 m from the lens covered a third of the picture for 1.5 s. A 3 m rule found exactly that object. (*measured*)
-   Check: nothing at lens height nearer than 3 m in view.
+   Why: all scenes passed. In one, an object 1.4 m from the lens covered a third of the picture for 1.5 s. A 3 m rule found exactly that object. (*measured*) Another camera was proposed on grey figures alone; with the room around them it stood behind a wall. (*seen*)
+   Check: nothing at lens height nearer than 3 m in view. Choose cameras with the walls of the room in the picture.
 9. **Hide everything that moves by itself between lens and face in shots with a long lens.**
    Why: the shots were tested in an empty scene. In the full game something covered the speaker or a third of the picture. (*measured*)
    Check: play each shot of 50 mm and longer inside the living world, for example with the other dancers at a ball.
@@ -74,3 +74,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 23. **When the player solves a puzzle by choosing, let the clues fit a second answer too, and let something the player can find rule it out.**
     Why: a puzzle had one possible answer, so the choice cost nothing. A second one was written, and a check step by step found six things about it that did not hold. (*seen* once; the idea is an old rule of mystery stories, see [these writing skills](https://github.com/jtydhr88/screenwriting-skills), mostly in Chinese)
     Check: write both readings beside each clue, and what the player loses by being wrong. For example two dragons that could have burnt the field.
+24. **Let the strain of the voice move lids, brows and jaw. A tool that makes speech from sound may move little more than the lips.**
+    Why: in a line shouted in panic the tool opened the jaw to 0.16 to 0.23 of its range and never drew up the lids, so the person looked only surprised. Loudness did not help: the recordings are levelled, and the shout was no louder in the file than a cold, quiet line. Driven by how far the voice goes above the speaker's own pitch, the jaw reached 0.70 and more at six of seven stressed places; at the seventh an m closes the lips. (*simulated* once, on the curves; not seen in a game yet)
+    Check: a quiet and a shouted line of the same speaker side by side: lids, brows and jaw differ clearly. The lips still close on m, b and p.

@@ -93,3 +93,13 @@ What changed, why, and what it is based on.
 **Read by two test agents** who were asked to guess the game and to name what they did not understand. They found giveaways and seven faults in rules or checks, all repaired. The reading was not blind: their session showed the name of the project's folder.
 
 **Not proven:** no lesson has been tested on an agent. Only simulated: the way of the chaser after the repair, and all four players who try the guards. Written, but not seen in a running game: faces and hands that hang on words, the pictures of the listener, most of the repaired movements.
+
+## 2026-12-27, third round
+
+**Added:** seven lessons. All come from one game, and each was seen there once. `robot-playtest` 18: switch off each rule alone, and what counts as a proof. `measure-first` 19: a measuring tool is tested against something it cannot have made itself. `tune-game-feel` 13: a camera that looks ahead adds the length of one picture, tested at 30 and at 100 pictures a second. `write-game-scenes` 24: the strain of the voice moves lids, brows and jaw. Sound 9 and 10: who may say a line, and never a sound by the score of a classifier. `split-game-work` 24: never wait for words in a log that people write.
+
+**Changed:** eight lessons, because the mistake came back or a result is there now: `robot-playtest` 16, `tune-game-feel` 11, `build-game-assets` 4 and 14, `write-game-scenes` 4 and 8, `split-game-work` 5 and 23. The most important result: eleven rules were switched off one by one, and all eleven scenes failed. That proves nine of them. The other two scenes had failed with the rule as well. And one scene that counted wrongly had a correct red run without its rule, so switching off does not find a wrong count (`robot-playtest` 16).
+
+**No skill was changed.**
+
+**Not proven:** no lesson has been tested on an agent. Only calculated: the movement of the jaw. Written, but not seen in a running game: the repaired look-ahead of the camera, the test for speaker and voice, and the script that brings all changes in for real.

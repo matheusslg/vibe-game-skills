@@ -20,7 +20,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Check: the list of returned files is the list you asked for.
 5. **Deliver a change as a patch that applies fully or not at all.**
    Why: exact replacements that refuse a second run and a changed base went in cleanly for several rounds, while the owner went on working. A patch that replaced everything "from here to there" would have deleted three functions that somebody had added in between. (*seen*)
-   Check: try it on a copy, run it twice; the second run is refused. Compare the names of all functions before and after: none is lost.
+   Check: try it on a copy, run it twice; the second run is refused. Compare the names of all functions before and after: none is lost. When many changes come in together (we have 18), one script tries all of them in their order on a copy. The real one makes a backup, stops at the first that does not fit and says where the backup is.
 6. **Write decisions with their time into one shared file.**
    Why: three messages never reached a helper, who went on with work that had been dropped. One feature got two opposite orders. (*measured*)
    Check: when two orders disagree, stop and ask which is newer.
@@ -76,5 +76,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: front view, flat light, plain background and wide gaps let a script cut the parts out. Sheets with four views were enough for eight models. (*measured*)
     Check: the cutting script finds the expected number of parts.
 23. **Stop the round when the compile fails, and prove that the test ran the new code.**
-    Why: the compile ran through a remote command that always reported success. After a failed one the old game was tested for 10 minutes, and its result nearly counted for the new code. (*measured* once)
-    Check: decide by the compiler's own result line, and fake a failure once: the round stops. In the log of the test, look for one line that only the new code can write.
+    Why: the compile ran through a remote command that always reported success. After a failed one the old game was tested for 10 minutes, and its result nearly counted for the new code. (*measured* once) The same trap waits inside shell scripts: a failing step piped into `tail` passes unnoticed even with `set -e`, and `test && step || echo none` calls a failed step "none". (*seen* once, before it did harm)
+    Check: decide by the compiler's own result line, use `pipefail` and a plain `if`, and fake a failure once: the round stops. In the log of the test, look for one line that only the new code can write.
+24. **Let a script wait for a file or for a line in a fixed form, never for words in a log that people write.**
+    Why: a job waited for the words "round is through" in a shared log. Somebody wrote there what they would write later, with the same words, and the job started too early and took the machine for 30 s, just before a test. (*measured* once)
+    Check: write the announcement into the log once: the script goes on waiting. Best is a file of its own that only the finished job makes.
