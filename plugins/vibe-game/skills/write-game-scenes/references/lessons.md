@@ -5,8 +5,8 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
 1. **Ask of every scene: why is this person here, who told them, and why does nobody act on what they know?**
-   Why: these questions found four gaps. A separate reader found 12 in other scenes, while all tests were green. (*measured*)
-   Check: a table with one row for each scene and no empty answer.
+   Why: these questions found four gaps. A separate reader found 12 in other scenes, while all tests were green. It came back: a passer-by came for a chat right after something they must have seen, and the person who watched the film asked why they did not call for help. (*measured*)
+   Check: a table with one row for each scene and no empty answer, also for people who only pass by.
 2. **Give each character one want, one secret and one way of talking before you write a line.**
    Why: two people called the first dialogues dull. Polishing the text repaired sentences, never the scene. (*seen*)
    Check: hide the names; a reader can tell who speaks. Start with at most 120 characters a line, four or five lines a talk.
@@ -58,3 +58,18 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 18. **Give a pose that the player can hold a camera of its own.**
     Why: in half a second of film a raised arm hid half of the face and the tool. When the player can hold that moment, it is the picture they look at for as long as they like. (*seen*; the new camera is not built yet)
     Check: stop at the held moment: face, hand and tool are free. After 20 s the body still breathes.
+19. **Write one row for each line before anybody records it: what the speaker wants, what they hide, the strong word, what changes in the listener.**
+    Why: 177 lines had been recorded when the first such table was made. It found 13 places that rang false. In one, an early line gave away the very thing that a later question was meant to find out. (*measured*, seen once)
+    Check: no empty cell. A line for which the row cannot be filled is cut or rewritten.
+20. **Hang mouth, face, hands, cuts and the listener on the times of single words, never on seconds typed by hand.**
+    Why: a person said that the people in the game felt like dolls and that their mouths did not move with the voice. In the code of seven lines stood fourteen typed times that fitted one recording only; new voices would have made them all wrong. First values, our own choice: breath 0.3 to 0.5 s before the first word, the face changes 0.2 to 0.4 s before the word that carries it, a gesture is strongest within 0.1 s of the strong word, the listener answers 0.2 to 0.5 s after the word that hits. (*measured*, seen once; not in the game yet)
+    Check: a script reads the time of each word from the recording. Move the voice by 0.1 s: the check must fail.
+21. **Plan who is in the picture when a line hits. Often it is the one who hears it.**
+    Why: one long talk was seen through the eyes of the person who asked. So the player never saw that person's doubt, on which the whole decision rests. Six short pictures of the listener, 1.5 to 2.5 s each, are planned now. (*seen* once; not in the game yet)
+    Check: every line over 2 s has a visible answer of the listener. Without sound, a stranger can say when it hit.
+22. **When a line is skipped, everything that belongs to it stops: voice, movement, camera, sound.**
+    Why: the text was gone and the voice went on. In the same talk a rule made for people in the street, "a gesture only now and then", also counted for the scene, so an important line had no movement at all. (*seen* once, in the code)
+    Check: skip each line right after its first word; 0.1 s later nothing of it is left. Play the scene twice: the same movements.
+23. **Where the player has to judge somebody, let the clues fit a second person too, and let a thing the player can find clear that person.**
+    Why: a story had one suspect only, so the question "is it really them?" cost nothing. A second one was written, and a check minute by minute found six things about that person that did not hold. (*seen* once; the idea is an old rule of crime stories, see [these writing skills](https://github.com/jtydhr88/screenwriting-skills), mostly in Chinese)
+    Check: write both readings beside each clue, and what the player loses by being wrong. For example a thief at a court, or a traitor in a crew.

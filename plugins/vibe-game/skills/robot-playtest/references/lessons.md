@@ -49,3 +49,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 15. **Offer a switch for flashes.**
     Why: full-screen flashes can hurt photosensitive players. (*seen*)
     Check: with the switch off, no full-screen flash is left.
+16. **Run the test of each new feature once with the feature switched off: it has to fail. And let a pass name what it counted.**
+    Why: a test for closed roads passed with "2 streets were closed". Only one was: it had also counted a place that somebody had searched. The two other scenes that failed in that round were real faults of the game, with one cause. (*measured* once)
+    Check: one switch for each feature, one red run for each. The line of a pass names the things, not only how many, so that somebody can compare it with a picture.
+17. **Let a robot say when only its own time limit ended the run.**
+    Why: a robot that plays the silent player was reported as "stuck". Its limit was 320 s, and the scene takes 340 s for somebody who says nothing. It looked like a fault of the game. (*measured* once)
+    Check: the last line is one of three: done, stuck with a reason, out of time with the limit. After "out of time" run it once with double the limit before you search for a fault. And let the robot know every rule that your simulated player knows.

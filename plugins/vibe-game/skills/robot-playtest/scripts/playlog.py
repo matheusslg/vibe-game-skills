@@ -48,6 +48,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")      # an arrow in a text must not stop the tool on a computer with an older character set
     a = sys.argv[1:]
     if a == ["--test"]: test(); sys.exit()
+    if a and a[-1] in ("--expect", "--slow", "--version"): sys.exit(f"{a[-1]} needs a value")
     expect = []
     while "--expect" in a: i = a.index("--expect"); expect.append(a[i + 1]); del a[i:i + 2]
     take = lambda n: a.pop(a.index(n) + 1) if n in a else None; slow = float(take("--slow") or 0) or None; version = take("--version"); files = [x for x in a if not x.startswith("--")]

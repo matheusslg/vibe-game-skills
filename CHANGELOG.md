@@ -75,3 +75,19 @@ What changed, why, and what it is based on.
 **Added:** in `robot-playtest` a run that logs whether the goal or a landmark can be seen on the way, and one player without markers; in `open-world.md` a row for it, without a number. *Why:* nothing here measured it. The idea comes from a list of tips in a post, not from a measurement, and we found no source with a number.
 
 **Not proven:** none of this has been tested on an agent. Apart from two sentences from documentation (unlit materials, 4%), it comes from one game, one film and one post.
+
+## 2026-12-27, second round
+
+**Added:** fourteen lessons, all marked as seen once. `write-game-scenes`: one row for each line before it is recorded, everything hangs on the times of words, who is in the picture when a line hits, a skipped line takes everything with it, a second person who fits the clues. `build-game-assets`: joint limits as a gate for every movement clip; for sound: the hardest lines first, and a film is judged only with its sounds. `tune-game-feel`: a chaser has to fit through, an alarm begins with somebody who saw something, a careful player who does not know the rounds. `robot-playtest`: the test must fail with the feature switched off, and a robot names its own time limit. `split-game-work`: a round stops when the compile fails. *Why:* each cost a round of work, was said by a person, or fooled a test.
+
+**Changed:** eight lessons, because the same mistake came back or a result is there now. The most important one: `split-game-work` 13 said "compare the dates of source and copy". 47 voices were missing in a game although that would have been green, because they had been copied with their old dates. It now says list and content. `build-game-assets` 3 now holds for every object, not only for those that everybody knows by heart.
+
+**Results for older entries:** the check for jumps of the camera did turn red with the check switched off (`measure-first` 18). The better look of the rain costs no time that we can measure (`match-the-look` 10).
+
+**Added:** two rows without a source (trust G) in the page about stealth, and two rows in the page about Unreal. One of these two was read in the engine's code and not measured; it says so.
+
+**Fixed:** `lessons.py`, `listen.py`, `playlog.py`, `starts.py` and `targets.py` stopped with a Python error when the last switch had no value (`playlog.py game.log --version`). They now say which one needs a value. The exit code was and is 1.
+
+**No skill was changed.** A change to a skill needs at least six test runs here, and this round had three. One line is known to be too weak and waits for that: `build-game-assets` still says "compare dates of source and imported copy before every build".
+
+**Not proven:** no lesson has been tested on an agent. All of it comes from one game. Only simulated: the way of the chaser after the repair, the share of the careful player. Written, but not seen in a running game: faces and hands that hang on words, the pictures of the listener, most of the repaired movements.
