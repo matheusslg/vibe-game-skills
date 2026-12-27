@@ -44,6 +44,7 @@ Say clearly which of the two is wrong, **the game or the test**; often it is bot
 | the last step before every cutscene, then the scene to its end | once each |
 | every use that opens a fixed view, from straight in front and from both edges of its radius | once each |
 | every cutscene and every action of the hands, recorded at 30 pictures a second | once each, looked at as a strip around every cut, start and stop |
+| the way to each goal: is the goal, or a landmark beside it, in the picture (inside the frame, line free, not hidden by dark or fog)? | once each; share of the way, and the longest stretch in seconds without it |
 | the fastest possible player, who runs past everything | once |
 | "what if the player ...": goes back, takes another way, dies in the middle, opens the menu during every action | once each, pass or fail per point |
 | nothing at all: title, menu and pause for 3 minutes each | once |
@@ -57,7 +58,7 @@ Say clearly which of the two is wrong, **the game or the test**; often it is bot
 - Real keyboard, mouse and gamepad, in a real window, through every menu: once by hand.
 - Whether it is fun, readable or beautiful. Let it save one picture per step and look at them at full size: tools held upside down never appear in a log.
 - Quiet moments. Let one robot just walk around.
-- People. Five players who get no help; write down minutes and tries per section. Repair a section when the middle value is far over the plan.
+- People. Five players who get no help; write down minutes and tries per section. Repair a section when the middle value is far over the plan. Let one of them play with all markers and hints off. Where they go wrong, let the world show the way or warn first (a river, a gap in the trees, a light, paler water near the shore), and only then add a marker or a text.
 
 ## The report
 

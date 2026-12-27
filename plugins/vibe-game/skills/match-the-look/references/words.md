@@ -40,6 +40,7 @@ Sizes and amounts are first guesses to start from. The cost is one as well: meas
 | Far hills are as dark and sharp as near ones | aerial perspective, distance fog | "The farther away, the paler and the closer to the colour of the sky." | three ridges, each paler than the one before; the near one has not changed | cheap |
 | No beams from headlights or windows | volumetric light, volumetric fog | "Let the lamp light the air, thinly, narrow at the lamp and wider farther out." | you can still see what lies behind the beam; lamp off, beam gone. Too strong: white clouds in front of the lamp | medium to expensive |
 | Wheels, feet and weather stir up nothing | particles | "Throw up small snow or dust only while something moves. It takes its light from the place and is gone after 1 to 2 seconds." | standing still: none. As bright as the ground beside it. Too strong: white balls | cheap when small, expensive when large see-through ones overlap |
+| Rain, snow or dust lies over the whole picture like white scratches | lit particles | "Let the drops take their brightness from the lamps around them. Far from every lamp only a small rest from the sky is left." | many are seen beside a lamp, hardly any in a dark corner. Share of the picture covered by clear streaks, lamp against dark: 2.4 to 3.4 times in the look we repaired, 3.9 to 7.6 in the one that reads as rain | cheap to medium |
 
 ## Speed and motion
 
@@ -77,6 +78,7 @@ What these pages warn about:
 - Ambient occlusion often works only on light from all sides, not in direct sun. There the real shadow has to do it.
 - A glowing material often lights nothing around it. It needs a lamp beside it.
 - Some motion blur knows only the movement of the camera, not of the things. To keep your own car sharp, ask for the kind that knows both.
+- An unlit material ignores every lamp and looks brighter than the things around it. Check this first when rain or dust is too white.
 - Not every engine or renderer has every effect. Ask first: "Does our renderer have this, and what replaces it if not?"
 
-Our own advice, without a source: patches in the colour of the ground, the wider view with speed, colour last, the first and last 2D row, and the column "right when".
+Our own advice, without a source: patches in the colour of the ground, the wider view with speed, colour last, the first and last 2D row, the request in the row about rain, and the column "right when". The numbers in the row about rain are our own measurement.

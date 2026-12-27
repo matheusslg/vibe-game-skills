@@ -22,7 +22,9 @@ Paths such as `scripts/...` start at this skill's folder.
    4. fog and air
    5. colour grading, last and least
 
-   Make every effect a switch in the running game: one walk or drive then shows the same place with and without it, and the same switch gives the cost (`ab.py` in `measure-first`). Too strong is a fault as well: stop where you just see the difference.
+   Make every effect a switch in the running game: one walk or drive then shows the same place with and without it, and the same switch gives the cost (`ab.py` in `measure-first`). It also gives the gain: the mean difference between the two pictures, same camera, 0 to 100. In one film built in eight steps, light changed the picture by 17, fog by 14, the rain by 2. Drop what costs much and changes little. The mean says little about thin or moving things: judge those in motion. Too strong is a fault as well: stop where you just see the difference.
+
+   Building a new place instead of repairing one? Shapes, colour, dirt, wet or dry, light, fog, weather, finish. Judge the place before rain or snow goes on.
 
    Somebody sees what is wrong but has no word for it? [references/words.md](references/words.md) leads from what one sees to the word, the request, the check and the cost.
 6. **Show before, after and target side by side**: `python3 scripts/sheet.py out.jpg 3 900 before.png after.png target.png`.

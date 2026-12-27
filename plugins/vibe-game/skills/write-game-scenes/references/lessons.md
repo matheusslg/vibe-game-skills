@@ -49,3 +49,12 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 15. **Prove that every upgrade changes a number.**
     Why: an upgrade was sold for 300 and no code ever read it. A reader of the code found it, no test had. (*measured*)
     Check: the value before and after each purchase; equal values fail.
+16. **Have everything that a cut shows for the first time ready before the cut: 0.3 s, effects 2 s.**
+    Why: started 0.1 s before the cut, a wet floor showed as a pale slab; a tool and a car, made at the cut itself, were missing for one picture. A script found ten such late starts in six films. Small models were coarse for 1 to 3 pictures, until all but the biggest stayed whole in memory. (*measured*; 0.3 and 2 s are our choice, and the ten new starts have not been seen yet)
+    Check: a script over all film lines refuses late starts, except for whoever is still in view before the cut. Then look at the first 3 pictures after each cut.
+17. **For each choice in the story, list what must be gone in the other branch.**
+    Why: in the ending in which nobody was hurt, the blood of the other ending still lay on the floor. It stayed there for several builds. (*seen*)
+    Check: the same place in the first second after each branch, side by side: things, stains, sounds, clothes, words.
+18. **Give a pose that the player can hold a camera of its own.**
+    Why: in half a second of film a raised arm hid half of the face and the tool. When the player can hold that moment, it is the picture they look at for as long as they like. (*seen*; the new camera is not built yet)
+    Check: stop at the held moment: face, hand and tool are free. After 20 s the body still breathes.
