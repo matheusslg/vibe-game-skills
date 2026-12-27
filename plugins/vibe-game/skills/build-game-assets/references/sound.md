@@ -23,8 +23,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: most gaps in a long wish list were recordings that no code played, or played too quietly. 0 paid sounds were needed. (*measured*)
    Check: list the files that no code plays.
 7. **Choose a voice by its hardest lines (loudest, quietest, most emotional) before you record the rest.**
-   Why: 177 lines had been recorded with free voices. A person called them robotic, without feeling. Seven lines from another service, the hardest among them, two takes each, brought a yes within an hour. Now all lines have to be recorded again, and the mouth movements made from the old ones are lost. (*measured* once)
-   Check: the person has heard these seven lines in the scene before line eight is recorded. Read before the test whether the voice may be used in a game that is sold.
+   Why: 177 lines had been recorded with free voices. A person called them robotic, without feeling. Seven lines from another service, the hardest among them, two takes each, brought a yes within an hour. Now all lines have to be recorded again, and the mouth movements made from the old ones are lost. (*measured* once) Two voices can also be too alike. In a comparison by computer one voice in two lines scored 0.50 to 0.85, two different voices at most 0.46; two people of the first choice scored 0.66. (*measured* once, heard by nobody yet)
+   Check: the person has heard these seven lines in the scene before line eight is recorded. Read before the test whether the voice may be used in a game that is sold. People who meet stay under the limit that your own recordings give. Name the price with second takes; we plan 18% more.
 8. **Give the strongest moment of a scene its own list of sounds, and show a film for judging only with all of them.**
    Why: a person missed both sound and tension in the most dramatic moment: no voice, no breath, no sound of the things that moved. Another film looked like a pointless stop, because its only clue was a sound and the recording was silent. (*seen* once each, in one game)
    Check: the game writes the name and time of each sound into the log, and a script lays them under the recording. For the strongest moment four entries: breath, voice, things, the quiet after it.
@@ -34,3 +34,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 10. **Never choose a sound by the best score of a classifier. Look at its spectrogram, and let a person hear it.**
     Why: two recordings that a classifier liked best as "squeak" were shoes on a floor, with people talking softly behind them. The spectrogram showed the voices, the score did not. (*seen* once)
     Check: for each new sound one picture of the spectrogram and one yes from somebody who has heard it. Until then the list says "heard by nobody".
+11. **Keep single events out of a loop that runs by itself.**
+    Why: the sound of a room, 40 s long, had nine drops of water in it and ran from the start of the game. So a drop could fall on anything the player did, and nobody could say when. The list said "three drops": it meant three recordings. Now the loop is only air, and the game lets single drops fall, 2.5 s after the player's last stroke of work at the earliest. In 3,000 runs none fell on a stroke. (*simulated* once, heard by nobody yet)
+    Check: the loop alone holds nothing that a person could count. Every single sound stands in the log with its time.

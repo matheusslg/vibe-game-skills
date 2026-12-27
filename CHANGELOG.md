@@ -116,3 +116,13 @@ What changed, why, and what it is based on.
 **Changed:** `build-game-assets` 14, `split-game-work` 23 and 24 name the tools in their checks. **No skill was changed.**
 
 **Not proven:** `tip.py` has only seen lines written by hand, none from a game. `shell.py` does not find a script that goes on after every failure because nothing in it ever stops. No agent has used either of them yet.
+
+## 2026-12-27, fourth round
+
+**Added:** six lessons, all from one game, each seen there once. `split-game-work` 25: no script takes the real project as its default folder. `robot-playtest` 19: an alarm for "stuck" asks for progress, not for movement. `measure-first` 20: a tool that measures a model cuts through its surfaces. `tune-game-feel` 14: below a slow walk, stand and take small steps. `write-game-scenes` 25: measure that somebody who only stands is alive. Sound 11: no single events inside a loop. Two rows on the Unreal page: walls put up while playing, and pictures that hold numbers.
+
+**Changed:** thirteen lessons have a new case or a sharper check: `split-game-work` 5, `robot-playtest` 17, `build-game-assets` 3, 4, 12, 17, 20 and 22, `measure-first` 9 and 17, `tune-game-feel` 3, `write-game-scenes` 8, sound 7.
+
+**No skill was changed.** The pages of `split-game-work` and `write-game-scenes` are full now (25): the next lesson there has to replace one.
+
+**Not proven:** no lesson has been tested on an agent. Seen in the running game are only the faults with the wall put up while playing, the silent alarm, the short test behind the films, the wrong street name and the wrong word in a hint; none of their repairs has run there yet. Everything about clips, covers, voices, cameras on a plan and the start of the game was measured on files or calculated.

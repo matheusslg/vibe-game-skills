@@ -26,8 +26,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a player 60 to 75 cm away covered half of the speaker's face; the robot always stood farther off. (*simulated*)
    Check: distances from 60 to 228 cm, all around.
 8. **Test for things close to the lens, not only on the line of sight.**
-   Why: all scenes passed. In one, an object 1.4 m from the lens covered a third of the picture for 1.5 s. A 3 m rule found exactly that object. (*measured*) Another camera was proposed on grey figures alone; with the room around them it stood behind a wall. (*seen*)
-   Check: nothing at lens height nearer than 3 m in view. Choose cameras with the walls of the room in the picture.
+   Why: all scenes passed. In one, an object 1.4 m from the lens covered a third of the picture for 1.5 s. A 3 m rule found exactly that object. (*measured*) Another camera was proposed on grey figures alone; with the room around them it stood behind a wall. (*seen*) For a room that is not built yet, 14 cameras were tried on the floor plan: a window moved by 30 cm let one person see 50% of it instead of 25. (*measured* once, on the plan)
+   Check: nothing at lens height nearer than 3 m in view. Choose cameras with the walls of the room in the picture, if you can before it is built, and look at several moments of the movement, not only at its strongest. When one person has changed places, look at the faces of all others again.
 9. **Hide everything that moves by itself between lens and face in shots with a long lens.**
    Why: the shots were tested in an empty scene. In the full game something covered the speaker or a third of the picture. (*measured*)
    Check: play each shot of 50 mm and longer inside the living world, for example with the other dancers at a ball.
@@ -77,3 +77,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 24. **Let the strain of the voice move lids, brows and jaw. A tool that makes speech from sound may move little more than the lips.**
     Why: in a line shouted in panic the tool opened the jaw to 0.16 to 0.23 of its range and never drew up the lids, so the person looked only surprised. Loudness did not help: the recordings are levelled, and the shout was no louder in the file than a cold, quiet line. Driven by how far the voice goes above the speaker's own pitch, the jaw reached 0.70 and more at six of seven stressed places; at the seventh an m closes the lips. (*simulated* once, on the curves; not seen in a game yet)
     Check: a quiet and a shouted line of the same speaker side by side: lids, brows and jaw differ clearly. The lips still close on m, b and p.
+25. **Measure that somebody who only stands is alive.**
+    Why: a person said twice that figures looked like dolls. A standing clip had passed the check of all joints and looked the same in eight pictures over 8 s: its hips moved 0.0 cm. In a clip recorded from a real person they move 0.8, in the new one 6.5, because the weight goes from one leg to the other. Of 35 loops of all kinds measured after that, four held completely still for 0.8 to 6.5 s. (*measured* once, on the clips; not seen in the game yet)
+    Check: for each loop print how far hips and head travel and the longest time in which nothing moves. Our own limit is 0.5 s for everybody who is seen close.

@@ -11,8 +11,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: one effect was 2.4 times as strong at 144 pictures per second as at 60. Another came in uneven beats of 0.02 to 0.45 s. (*measured*)
    Check: the same amount at 20, 33, 60 and 90 pictures per second. For example bubbles, coins, sparks.
 3. **Measure what each action really does before a hint names it.**
-   Why: a hint named an action with almost no effect: 1% of the goal in 28 s. Another alone gave 4%, both together half. (*measured*)
-   Check: before, after and seconds for every action that a hint names, on a scale that ends at the highest value ever seen.
+   Why: a hint named an action with almost no effect: 1% of the goal in 28 s. Another alone gave 4%, both together half. (*measured*) A third hint named a material that was not the one in the picture; only a film showed it. (*seen* once)
+   Check: before, after and seconds for every action that a hint names, on a scale that ends at the highest value ever seen. Read each hint once beside the picture in which it appears.
 4. **Offer an action only where it works, and let hint and limit read one number.**
    Why: a hint named an action that worked within 15 m; its target was 17.3 m away. It came back: a marker stood 1.5 m from a door whose prompt began at 1.25 m, so whoever stood on the marker saw nothing. (*measured*)
    Check: stand in the farthest corner; every action in the hint can be used. For example the range of a spell. The map tool stops when a marker lies outside the reach of its prompt.
@@ -43,3 +43,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 13. **When a camera looks ahead by a fixed time, add the length of one picture, and test it at 30 and at 100 pictures a second.**
     Why: the camera saw the corner of a house one picture too late. The same walk gave a jump of 63 cm at 30 pictures a second and 16 cm at 96. So 13 of 13 walks passed at 96 and 12 of 13 at 30. (*measured* once; the repair has not been seen in a game yet)
     Check: the same walks at both speeds, with one limit for the largest jump. This holds for everything that looks ahead: a chaser, a door that opens by itself, a train that brakes.
+14. **Below a slow walk, let a body stand and take small steps.**
+    Why: at 14 to 24 cm a second the walking clip was mixed in so little that a foot never rose enough to let go of the ground. It was dragged up to 45 cm behind. With small steps below 25 cm a second nothing was dragged. (*simulated* once; the limits belong to our clips)
+    Check: push the figure against a wall, with and without a load, and move it at 10, 20 and 30 cm a second. Print how far each foot is from its place.

@@ -15,11 +15,11 @@ Sound has its own page: [sound.md](sound.md).
    Why: smeared paint, cracked glass, lumpy clothes. Objects built by script with real sizes, or professional free models, looked better every time. (*seen*)
    Check: four sides and one close-up at full size, approved by eye.
 3. **Look for each object among your own finished ones first, then in the free professional libraries. Model yourself only what you found nowhere.**
-   Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. It came back with a small floor part. Everything self-made that the player sees from less than 5 m was then looked at: models built from real sizes were mostly good, parts put together from plain boxes looked cheap. For 12 of these 15 weak kinds there was a free professional one, for 2 a partly fitting one, for 1 none. A finished, approved door had never been put into the game. (*measured*, came back)
-   Check: the asset list says for each of them: looked for, found or not, why, licence, and whether the author must be named.
+   Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. It came back with a small floor part. Everything self-made that the player sees from less than 5 m was then looked at: models built from real sizes were mostly good, parts put together from plain boxes looked cheap. For 12 of these 15 weak kinds there was a free professional one, for 2 a partly fitting one, for 1 none. A finished, approved door had never been put into the game. (*measured*, came back) One free piece was only the bare shape, 86 KB; its pictures were a second file of 41 MB on the same page. (*seen* once)
+   Check: the asset list says for each of them: looked for, found or not, why, licence, and whether the author must be named. Before you call a piece fetched, read the list of files on its page, and look at it at full size beside its neighbours.
 4. **Build from real sizes, and distrust the old placeholder box.**
-   Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*) Later a new holder of another shape would have covered four small things on the same table; a drawing showed it in time. (*seen*)
-   Check: compare each size with one real measurement before you model. When one thing replaces another, go through everything that lies on the same surface.
+   Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*) Later a new holder of another shape would have covered four small things on the same table; a drawing showed it in time. (*seen*) On a soft cover guesses are worse: three of four flat things floated 1.3 to 2.1 cm above it. The first repair for a hand was wrong again by up to 7 cm, because it was measured with an older hand. (*measured* once, on the files)
+   Check: compare each size with one real measurement before you model. When one thing replaces another, go through everything that lies on the same surface. On something soft, take the height from the finished cover, at its highest point over all movements, and use the hands that the game uses.
 5. **Test that neighbouring faces agree, and look from below.**
    Why: small round objects passed "no holes, not inside out" and still had see-through bottoms: single caps were wound against their neighbours. (*measured*)
    Check: two faces run along their shared edge in opposite directions; 0 breaks.
@@ -41,9 +41,9 @@ Sound has its own page: [sound.md](sound.md).
 11. **Build trees at true size, with real leaf outlines and leaves seen from both sides.**
     Why: about half of all one-sided leaves vanish from any view. Low branches stretched 2.3 times looked coarse. (*measured*)
     Check: outline area against a scan from four sides (0.99 to 1.03 is possible); never scale a tree up.
-12. **Keep one row for each asset: source, licence, and whether AI made it.**
-    Why: stores ask about AI-made content that players see or hear, and free models carried brand names that had to be painted over. ([source](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/))
-    Check: a script counts files without a row: 0.
+12. **Keep one row for each asset: source, licence, whether AI made it, and whether its page forbids use with AI.**
+    Why: stores ask about AI-made content that players see or hear, and free models carried brand names that had to be painted over. ([source](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/)) Some pages carry a mark such as "NoAI". We looked for it on new pieces only, and one that had it was already built in. (*seen* once)
+    Check: a script counts files without a row: 0. A new column is filled for the old pieces too.
 
 ## People
 
@@ -60,8 +60,8 @@ Sound has its own page: [sound.md](sound.md).
     Why: the count fell from 337 pixels to 1, but it missed a crumpled hem in the sitting pose, because no skin showed there. (*measured*)
     Check: 24 views, 5 mm pixels, all real clips, and pictures at full size.
 17. **Let every movement clip pass a check of joint limits before it enters the game.**
-    Why: a person called self-made movements weird, and nobody could say why. A script that needs 3 s turned every clip into joint angles: 116 of 133 failed, and those recorded from real people all passed. One cause for most: the tool put hand and foot in the right place and never turned upper arm and thigh round their own length, so a knee bent 164 degrees the wrong way. An hour and a half later 83 passed. (*measured* once, on the clips; few of the repaired ones have been seen in the game yet)
-    Check: clips recorded from real people pass, the clips the person disliked fail. First limits: knee or elbow bent backwards by 10 to 12 degrees, or sideways by 12 to 14. Healthy men bend the knee to 138 and the elbow to 145 ([source](https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html)). Also look for a joint that flips between two neighbouring frames: a first version wanted the fault in two frames in a row and missed a wrist in three clips.
+    Why: a person called self-made movements weird, and nobody could say why. A script that needs 3 s turned every clip into joint angles: 116 of 133 failed, and those recorded from real people all passed. One cause for most: the tool put hand and foot in the right place and never turned upper arm and thigh round their own length, so a knee bent 164 degrees the wrong way. An hour and a half later 83 passed. (*measured* once, on the clips; few of the repaired ones have been seen in the game yet) Joints do not show the way of a hand: three clips passed, and in each a hand went 9 to 17 cm through the figure's own chest, on all 13 bodies, because the tool led it in a straight line. (*measured* once, on the clips)
+    Check: clips recorded from real people pass, the clips the person disliked fail. First limits: knee or elbow bent backwards by 10 to 12 degrees, or sideways by 12 to 14. Healthy men bend the knee to 138 and the elbow to 145 ([source](https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html)). Also look for a joint that flips between two neighbouring frames: a first version wanted the fault in two frames in a row and missed a wrist in three clips. A second check compares the hand with the outline of trunk and thighs in every frame.
 
 ## World
 
@@ -72,14 +72,14 @@ Sound has its own page: [sound.md](sound.md).
     Why: cells of 19 cm closed every opening up to about 1.10 m for a person of 35 cm radius; cells of 4.75 cm opened them. (*measured*)
     Check: the tile size is a whole number of cells, or gaps appear at every seam (10 cm in one case).
 20. **Use named marks from the map file, never coordinates in the code of a level.**
-    Why: every change of the map broke fixed positions. (*seen* several times)
-    Check: after each change of the map, start every step once; it takes minutes.
+    Why: every change of the map broke fixed positions. (*seen* several times) Names need marks too: a small map showed the name of the nearest road, and on large private grounds that was the wrong street. (*seen* once)
+    Check: after each change of the map, start every step once; it takes minutes. Read the shown address at every place that has one.
 21. **Prove that the player can get away from every place where a scene leaves them.**
     Why: one scene ended where only about half of the needed room was free. One place in 48 was a trap. (*measured*)
     Check: a script prints free and needed room for every such place. For example beside a sleeping dragon.
 22. **Write every entrance into the map data, and treat standing obstacles as walls.**
-    Why: 11 of 53 automatic path tests failed. With entrances and obstacles in the data, 298 of 300 arrived. (*simulated*)
-    Check: enter and leave each area from three directions. For example the pens of a farm.
+    Why: 11 of 53 automatic path tests failed. With entrances and obstacles in the data, 298 of 300 arrived. (*simulated*) A walk map that is saved with the level also knows nothing of a wall put up while playing: a robot player pushed against one until the recording ended. (*seen* once) With one known point before and one behind each gap, 12 of 2,500 invented ways failed instead of 759. (*simulated* once)
+    Check: enter and leave each area from three directions, and again when everything that can be put up stands. For example the pens of a farm.
 23. **Test scenery as obstacles, and keep it out of the way.**
     Why: nobody had noticed that some of it was not solid. The first full count found about 90 pieces too close to something and 144 that reached into a path. (*measured*)
     Check: write down the free space that each kind of path needs; a script reports what reaches into it.
