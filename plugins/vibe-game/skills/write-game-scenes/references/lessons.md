@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: six panels of 4.5 s cost 27 s, and two talks ran 26.5 and 41 s. After the cut, watching was 15% of the story. (*measured*)
    Check: no stretch over 60 s without control, no talk over 25 s.
 4. **Let the game save one picture for each shot, and look at all of them.**
-   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*) Another film, with its tests green, showed text across a face and a dark tool in front of a dark wall. (*seen*)
-   Check: every shot has a picture from the current build, seen at full size, with the text on.
+   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*) Another film, with its tests green, showed text across a face and a dark tool in front of a dark wall. (*seen*) Asked for the five moments that look least like a real actor, with second, cause and who can repair it, a colleague came back with five, and three more beside them. (*seen* once)
+   Check: every shot has a picture from the current build, seen at full size, with the text on. For a film ask that question, not "is it good?".
 5. **Stop the clock and all enemies while a film runs, and afterwards give back everything the player had.**
    Why: watching cost points, enemies noticed a hero who could not move, and after one scene something the player had been using was gone. (*seen*)
    Check: play and skip each scene; clock, camera, place and everything in use are as before.
@@ -66,8 +66,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     First values, our own choice and not measured: breath 0.3 to 0.5 s before the first word; the face changes 0.2 to 0.4 s before the word that carries it; a gesture is strongest within 0.1 s of the strong word; the listener answers 0.2 to 0.5 s after the word that hits.
     Check: a script reads the time of each word from the recording. Shift only the audio by 0.1 s and keep the old word times: the check must fail. Read the times again: it must pass.
 21. **Plan who is in the picture when a line hits. Often it is the one who hears it.**
-    Why: a long talk was shown through the eyes of one speaker, so the listener's reaction was never visible. Six short pictures of it, 1.5 to 2.5 s each, are planned now. (*seen* once; not in the game yet)
-    Check: every line over 2 s has a visible answer of the listener. Without sound, a stranger can say when it hit.
+    Why: a long talk was shown through the eyes of one speaker, so the listener's reaction was never visible. In a later film a lie was told over two photographs: for 10.8 s nobody was in the picture, because the camera turned to the speaker only when a thing was laid down. (*seen* once each)
+    Check: every line over 2 s has a visible answer of the listener. Watch each scene once only for who is in the picture while each line is spoken. Without sound, a stranger can say when it hit.
 22. **When a line is skipped, everything that belongs to it stops: voice, movement, camera, sound.**
     Why: the text was gone and the voice went on. In the same talk a rule made for people in the street, "a gesture only now and then", also counted for the scene, so an important line had no movement at all. (*seen* once, in the code)
     Check: skip each line right after its first word; 0.1 s later nothing of it is left. Play the scene twice: the same movements.
@@ -78,5 +78,5 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: in a line shouted in panic the tool opened the jaw to 0.16 to 0.23 of its range and never drew up the lids, so the person looked only surprised. Loudness did not help: the recordings are levelled, and the shout was no louder in the file than a cold, quiet line. Driven by how far the voice goes above the speaker's own pitch, the jaw reached 0.70 and more at six of seven stressed places; at the seventh an m closes the lips. (*simulated* once, on the curves; not seen in a game yet)
     Check: a quiet and a shouted line of the same speaker side by side: lids, brows and jaw differ clearly. The lips still close on m, b and p.
 25. **Measure that somebody who only stands is alive.**
-    Why: a person said twice that figures looked like dolls. A standing clip had passed the check of all joints and looked the same in eight pictures over 8 s: its hips moved 0.0 cm. In a clip recorded from a real person they move 0.8, in the new one 6.5, because the weight goes from one leg to the other. Of 35 loops of all kinds measured after that, four held completely still for 0.8 to 6.5 s. (*measured* once, on the clips; not seen in the game yet)
-    Check: for each loop print how far hips and head travel and the longest time in which nothing moves. Our own limit is 0.5 s for everybody who is seen close.
+    Why: a person said twice that figures looked like dolls. A standing clip had passed the check of all joints and looked the same in eight pictures over 8 s: its hips moved 0.0 cm. In a clip recorded from a real person they move 0.8, in the new one 6.5, because the weight goes from one leg to the other. Of 35 loops of all kinds measured after that, four held completely still for 0.8 to 6.5 s. (*measured* once, on the clips) In a film of the running game a listener stared for 8 s without a blink or a breath, and a speaker said the hardest lines, 12.5 s in all, in one pose: nobody had given these lines a movement. (*seen* once; the repairs are not in the game yet)
+    Check: a script lists every line for which speaker or listener has no movement. For each loop print how far hips and head travel and the longest time in which nothing moves. Our own limit is 0.5 s for everybody who is seen close.

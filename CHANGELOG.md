@@ -126,3 +126,16 @@ What changed, why, and what it is based on.
 **No skill was changed.** The pages of `split-game-work` and `write-game-scenes` are full now (25): the next lesson there has to replace one.
 
 **Not proven:** no lesson has been tested on an agent. Seen in the running game are only the faults with the wall put up while playing, the silent alarm, the short test behind the films, the wrong street name and the wrong word in a hint; none of their repairs has run there yet. Everything about clips, covers, voices, cameras on a plan and the start of the game was measured on files or calculated.
+
+## 2026-12-27, fifth round
+
+**Added:** two lessons from one game, each seen there once. `robot-playtest` 20: a new step of a mission belongs into every place that knows steps. `match-the-look` 15: what spreads grows while the camera looks at it.
+
+**Changed:** ten lessons, most of them because a result is there now.
+- Proven in the running game: all eleven rules of `robot-playtest` 18 (two scenes were repaired and tried again, all scenes passed twice; also `tune-game-feel` 11), the test that names what it counted (`robot-playtest` 16), and the test for speaker and voice has run without a wrong pair (sound 9).
+- `build-game-assets` 14 and the text of `tip.py`: its first use in a game measured the middle of the tool against a place worked out from the same clip. That is a check of the place, not of the touch. The tool now says so.
+- New cases or sharper checks: `measure-first` 12, `write-game-scenes` 4, 21 and 25, `split-game-work` 5.
+
+**No skill was changed.**
+
+**Not proven:** no lesson has been tested on an agent. Not run yet: the repairs for the pool, the clock of the test, the stiff listener and the camera that stays on things.

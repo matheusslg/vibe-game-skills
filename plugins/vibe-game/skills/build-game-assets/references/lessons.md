@@ -51,8 +51,8 @@ Sound has its own page: [sound.md](sound.md).
     Why: knees bent 26 to 30 degrees at mid-step, and leans of 6.6, 5 and 5 degrees from three sources added up: a zombie. After the repair the knee is at 11 degrees. (*measured*)
     Check: print the knee at mid-step and the total lean for each kind of walk.
 14. **Aim the thing in the hand, not the wrist, and measure from the body part it touches.**
-    Why: held things sat up to 15 cm off on other bodies, folded hands 4 to 11. Aimed from head or elbow: at most 1.6. It came back: at the moment of a hit the end of the tool was 33 cm beside the other body, because the figure stood where its arm does not reach. A low camera hid it. (*measured*, came back)
-    Check: play each clip on every body and print the distance, at a hit also from the end of the tool: `python3 scripts/tip.py hits.txt --limit 2 --expect <clip>` is red for a miss and for a clip that nobody measured. Only then place marks, drops, sounds and cameras.
+    Why: held things sat up to 15 cm off on other bodies, folded hands 4 to 11. Aimed from head or elbow: at most 1.6. It came back: at the moment of a hit the end of the tool was 33 cm beside the other body, because the figure stood where its arm does not reach. A low camera hid it. After the repair the running game had the middle of the tool 0.5 cm from the place worked out from the clip. That shows only that the game plays the clip in the right place; that the end touches had been checked on the files. (*measured*, came back)
+    Check: play each clip on every body and print the distance, at a hit also from the end of the tool: `python3 scripts/tip.py hits.txt --limit 2 --expect <clip>` is red for a miss and for a clip that nobody measured. Give it the end of the tool and a point on the other body, both read in the game. Only then place marks, drops, sounds and cameras.
 15. **Measure movement clips on the bare body before you make clothes.**
     Why: folded forearms ran 2.9 to 3.7 cm into each other, a walking hand 7 to 8 cm into the thigh. No cloth hides that. (*measured*)
     Check: print the deepest overlap of limbs for each clip; repair the clip first.

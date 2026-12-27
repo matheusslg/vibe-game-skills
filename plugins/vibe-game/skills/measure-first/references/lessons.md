@@ -38,8 +38,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a worst foot slide of 100.9 cm/s was no slide: feet in the air had been counted as standing. Steady running measured 0.0. (*measured*)
     Check: look at the moment that gave the worst value.
 12. **Write the frame time beside every movement number.**
-    Why: a test asked for fixed frames, the engine ignored it, and frames took about 41 ms, unevenly. The fault it found was not real. (*measured*)
-    Check: the line reads, for example, "20.0 to 20.0 ms"; if not, throw the number away.
+    Why: a test asked for fixed frames, the engine ignored it, and frames took about 41 ms, unevenly. The fault it found was not real. (*measured*) Another test gave each value the time of the picture after it. One long picture, made by the robot's own photo, turned 0.36 s into 0.76, and a movement that was right came out red. (*simulated* once, from the numbers in the log)
+    Check: the line reads, for example, "20.0 to 20.0 ms"; if not, throw the number away. Each value carries the time of the picture it was read from.
 13. **Check a simulation against one sum by hand.**
     Why: the first two simulations were wrong, because the stand-in body had size zero. Later 1,805 by hand against 2,000 simulated confirmed a real fault. (*measured*)
     Check: one case by hand and one known from the game, before any conclusion.
