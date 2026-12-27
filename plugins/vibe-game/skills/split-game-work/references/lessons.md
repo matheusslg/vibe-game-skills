@@ -43,11 +43,11 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a flat strip in an empty level took 15 s instead of 20 minutes, a picture without light 1 minute instead of 25. (*measured*)
     Check: one round takes under a minute before you start tuning.
 12. **Fail the round on every "missing" line.**
-    Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. (*measured*, came back)
-    Check: every name in the code exists in the project; 0 "missing" lines.
-13. **Compare source and game copy by list and content before every build, not only by date, and ship code and data with one command.**
-    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. Then 47 voices of one scene were missing: they had been copied with their old dates, and the script took only what was newer than the last round. (*measured*, came back three times)
-    Check: every file that the game names is there, with the same checksum as its source; code and data print one version.
+    Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. Three spoken lines that the code calls had no words and no voice, and nothing said so. (*measured*, came back twice)
+    Check: a script compares every name the code uses (clips, models, spoken lines) with what exists; 0 "missing" lines.
+13. **Compare the dates of source and game copy before every build, then the list and the content too, and ship code and data with one command.**
+    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. Then 47 voices of one scene were missing: they had been copied with their old dates, and the script took only what was newer than the last round. Dates find old copies, only a list finds missing ones. (*measured*, came back three times)
+    Check: no source newer than its copy, every file that the game names is there, and its checksum is that of the source; code and data print one version.
 14. **Print a count and stop at zero.**
     Why: a script reported "True" for a walk map that was empty, so the game built it again at every start. (*measured*)
     Check: the number of built things, with the expected number beside it.

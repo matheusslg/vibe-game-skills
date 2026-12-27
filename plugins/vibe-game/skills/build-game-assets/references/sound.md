@@ -22,9 +22,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 6. **Search the sounds you already own before you buy or generate.**
    Why: most gaps in a long wish list were recordings that no code played, or played too quietly. 0 paid sounds were needed. (*measured*)
    Check: list the files that no code plays.
-7. **Choose a voice by its hardest lines (begging, screaming, whispering) before you record the rest.**
+7. **Choose a voice by its hardest lines (loudest, quietest, most emotional) before you record the rest.**
    Why: 177 lines had been recorded with free voices. A person called them robotic, without feeling. Seven lines from another service, the hardest among them, two takes each, brought a yes within an hour. Now all lines have to be recorded again, and the mouth movements made from the old ones are lost. (*measured* once)
    Check: the person has heard these seven lines in the scene before line eight is recorded. Read before the test whether the voice may be used in a game that is sold.
 8. **Give the strongest moment of a scene its own list of sounds, and show a film for judging only with all of them.**
-   Why: a person missed both sound and fear in the most dramatic moment: no voice, no breath, no sound of the things that moved. Another film looked like a pointless stop, because its only clue was a sound and the recording was silent. (*seen* twice in one day)
+   Why: a person missed both sound and tension in the most dramatic moment: no voice, no breath, no sound of the things that moved. Another film looked like a pointless stop, because its only clue was a sound and the recording was silent. (*seen* once each, in one game)
    Check: the game writes the name and time of each sound into the log, and a script lays them under the recording. For the strongest moment four entries: breath, voice, things, the quiet after it.
