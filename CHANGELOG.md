@@ -139,3 +139,16 @@ What changed, why, and what it is based on.
 **No skill was changed.**
 
 **Not proven:** no lesson has been tested on an agent. Not run yet: the repairs for the pool, the clock of the test, the stiff listener and the camera that stays on things.
+
+## 2026-12-27, sixth round
+
+**Added:** four lessons from one game, each seen there once. `robot-playtest` 21: a tighter limit is tried along the robot's real path. `tune-game-feel` 15: the next clip of the whole body begins before the last one fades. `tune-game-feel` 16: help for a player who walks along something with a thing in the hand. Sound 12: prove that every line is played before you pay for it, and rehearse with silent stand-ins. Two notes on the Unreal page (Python scripts for the editor, one column of the profiler).
+
+**Changed:** thirteen lessons have a result, a new case or a sharper check.
+- Results from the running game: the alarm that asks for progress found its first real fault in the first film (`robot-playtest` 19). `tip.py` was red for the first time on a line from a game, 5.1 cm, and the fault was real: three places that should be one (`build-game-assets` 14).
+- Explained: most of the long first picture at the start of a game (`measure-first` 17).
+- New cases or sharper checks: `split-game-work` 17, `robot-playtest` 17, `build-game-assets` 2 and 16, `measure-first` 9, 11, 12, 18 and 19, `write-game-scenes` 24.
+
+**No skill was changed.**
+
+**Not proven:** no lesson has been tested on an agent. Only calculated so far: the robot's new way at the corner, the help along the line, the change between three clips that overlap, and the hand-over of a thing. The rehearsal ran on files; no real voice has been recorded yet.

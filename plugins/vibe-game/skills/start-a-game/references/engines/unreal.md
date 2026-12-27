@@ -45,6 +45,8 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 
 - `-ExecCmds="r.X 0"` needs its quotes, or the game gets a name without a value. Read the value back in the log.
 - A Python script in the editor gets no next frame. Something you just placed may not be known yet (walk areas: tick the navigation system once before you build).
+- The C++ build does not look at Python scripts for the editor. A wrong name in one shows only when that line runs, after minutes; `python3 -m pyflakes script.py` finds it in a second.
+- In the table of the CSV profiler `FrameTime` is the length of the picture **before** (seen once, compared with a trace of the same start).
 - A commandlet dies on functions that end with a pop-up. Run these in the full editor with `-RenderOffscreen` and quit at the end.
 - Give players the Shipping build. The developer build opens a network port and the system firewall asks about it.
 - Check the version list of every plugin and asset pack **before** planning with it. Many stop two or three versions behind.

@@ -57,9 +57,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 16. **Run every user of a shared script after you change it.**
     Why: a repair for one model broke another model's script. Building all again showed eight of nine identical in every point. (*measured*)
     Check: old and new output of every user; the difference is 0 except where you meant it.
-17. **Run formulas and shader text outside the engine first.**
-    Why: 38 shader texts compiled in a small stand-in. It caught a missing input that would have turned most models grey. (*measured*)
-    Check: the preview and the real formula agree; 0 compile errors.
+17. **Test formulas, shader text and editor scripts outside the engine first.**
+    Why: 38 shader texts compiled in a small stand-in. It caught a missing input that would have turned most models grey. (*measured*) A script that builds materials inside the editor stopped on the test machine after 71 s, because of one name that did not exist, and the round had to start again. The trial compile covers only compiled code. (*measured* once)
+    Check: the preview and the real formula agree; 0 compile errors. A search for unknown names, for Python `python3 -m pyflakes`, takes a second; it sits in the one step through which every file is sent.
 18. **Read the odd number in a tool's log.**
     Why: a cutting tool painted the wrong area on 2 of 13 models, unnoticed for a day. Its log had said 22.6 for one and 4 to 9 for the others. (*measured*)
     Check: the script marks values far from the family's middle.
