@@ -41,11 +41,11 @@ You get at most three questions, then a `PLAN.md` with ten to twenty targets tha
 | `start-a-game` | an idea, a plan, a first playable piece | bank of kinds, looks, engines; plan template |
 | `measure-first` | "too slow", "feels off", comparing two builds, before saying "it works" | `targets.py` wanted / before / now, `ab.py` what one thing really costs |
 | `match-the-look` | make it look like this picture | `look.py` a picture in numbers, `sheet.py` pictures side by side |
-| `build-game-assets` | objects, characters, sounds, places | `parts.py` sizes before building, `mesh.py` broken models |
+| `build-game-assets` | objects, characters, sounds, places | `parts.py` sizes before building, `mesh.py` broken models, `tip.py` does the tool touch its target |
 | `tune-game-feel` | controls, camera, hits, difficulty | starting numbers |
 | `robot-playtest` | can it be finished? how often does it start? | `playlog.py` judges a robot's run, `starts.py` counts good starts |
 | `write-game-scenes` | story, missions, cutscenes | the scene table |
-| `split-game-work` | several agents or people at once | brief template |
+| `split-game-work` | several agents or people at once | brief template, `shell.py` shell scripts that hide a failed step |
 | `learn-from-this-game` | before new work, after a mistake | `lessons.py` the lesson book, `listen.py` for an agent that learns from the others |
 
 ## Does it help? What we measured

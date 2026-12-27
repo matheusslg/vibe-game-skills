@@ -103,3 +103,16 @@ What changed, why, and what it is based on.
 **No skill was changed.**
 
 **Not proven:** no lesson has been tested on an agent. Only calculated: the movement of the jaw. Written, but not seen in a running game: the repaired look-ahead of the camera, the test for speaker and voice, and the script that brings all changes in for real.
+
+## 2026-12-27, two checks
+
+**Added:** two tools, for two mistakes that came back although a lesson about them existed. A sentence was not enough.
+
+- `split-game-work/scripts/shell.py` reads shell scripts (sh, bash, zsh) and is red in three cases: `set -e` with a pipe and without `pipefail`; `question && step || other`, where a failed step looks like a "no"; a waiting loop that looks for words in a log without `^`. A line that is right as it is gets `# ok: why`, and these lines are counted.
+- `build-game-assets/scripts/tip.py` reads one line for each hit (clip, second, end of the tool, target) and is red above a limit, for a line it cannot read, for an expected clip that nobody measured, and for an empty list. It knows no engine: the game or the script that makes the clip has to write the lines.
+
+**Based on:** 107 scripts of one game: 7 places found, one of them right as it was. 156 scripts of other people on one computer: 3 places. Two kinds of false alarm showed up there and are gone: a pipe inside the text of a message, and a row of steps with one honest message at its end. Each rule was switched off once to see whether the tool's own test turns red. One did not (a broken line between good ones, `tip.py`); the test was extended, and now all do.
+
+**Changed:** `build-game-assets` 14, `split-game-work` 23 and 24 name the tools in their checks. **No skill was changed.**
+
+**Not proven:** `tip.py` has only seen lines written by hand, none from a game. `shell.py` does not find a script that goes on after every failure because nothing in it ever stops. No agent has used either of them yet.
