@@ -1,0 +1,51 @@
+# Lessons: story, missions, cutscene camera
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+1. **Ask of every scene: why is this person here, who told them, and why does nobody act on what they know?**
+   Why: these questions found four gaps. A separate reader found 12 in other scenes, while all tests were green. (*measured*)
+   Check: a table with one row for each scene and no empty answer.
+2. **Give each character one want, one secret and one way of talking before you write a line.**
+   Why: two people called the first dialogues dull. Polishing the text repaired sentences, never the scene. (*seen*)
+   Check: hide the names; a reader can tell who speaks. Start with at most 120 characters a line, four or five lines a talk.
+3. **Add up every second in which the player cannot act.**
+   Why: six panels of 4.5 s cost 27 s, and two talks ran 26.5 and 41 s. After the cut, watching was 15% of the story. (*measured*)
+   Check: no stretch over 60 s without control, no talk over 25 s.
+4. **Let the game save one picture for each shot, and look at all of them.**
+   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*)
+   Check: every shot has a picture from the current build, seen at full size.
+5. **Stop the clock and all enemies while a film runs, and afterwards give back everything the player had.**
+   Why: watching cost points, enemies noticed a hero who could not move, and after one scene something the player had been using was gone. (*seen*)
+   Check: play and skip each scene; clock, camera, place and everything in use are as before.
+6. **Place a talk camera by numbers, and wait until the player stands still.**
+   Why: 75 cm was too close, and the figure needed up to 1.4 m to stop and covered the face. 120 cm behind, 58 to the side and 36 degrees worked. (*measured*)
+   Check: try 192 standing places for each talk by script; the speaker's face is free in all.
+7. **Test talks at the distances that real players use.**
+   Why: a player 60 to 75 cm away covered half of the speaker's face; the robot always stood farther off. (*simulated*)
+   Check: distances from 60 to 228 cm, all around.
+8. **Test for things close to the lens, not only on the line of sight.**
+   Why: all scenes passed. In one, an object 1.4 m from the lens covered a third of the picture for 1.5 s. A 3 m rule found exactly that object. (*measured*)
+   Check: nothing at lens height nearer than 3 m in view.
+9. **Hide everything that moves by itself between lens and face in shots with a long lens.**
+   Why: the shots were tested in an empty scene. In the full game something covered the speaker or a third of the picture. (*measured*)
+   Check: play each shot of 50 mm and longer inside the living world, for example with the other dancers at a ball.
+10. **Check the framing in the widest and in the narrowest picture you support.**
+    Why: "nothing hides the main object" was wrong: the tool drew 16:9, the game showed more at 21:9. (*measured*)
+    Check: draw each shot in both; what matters lies in the narrow part.
+11. **Refill what a step needs at its checkpoint.**
+    Why: a supply was refilled only after a restart. Who had used it up earlier began the next step without it and had to fail after 17 s. (*measured*)
+    Check: enter every step with empty pockets; it can still be finished.
+12. **Bind a state to the thing it belongs to, never to "the last one used".**
+    Why: a state was looked up through the last object used, not through its owner. A second object of the same kind could then finish the step wrongly. (*seen*)
+    Check: play each step once with a second object of the same kind, for example two keys or two chests.
+13. **Let an interrupted action finish or start again, never end half way.**
+    Why: a hit during "pick up" threw away the end of the action. The item never counted and the step could not go on. (*seen*)
+    Check: interrupt every action once with a hit, a menu and a restart; the step still completes.
+14. **Reset a counter only after its last reader.**
+    Why: a step set a counter to zero on entry, so a penalty of 18% was charged even for a perfect run. (*measured*)
+    Check: play one perfect run; the grade is perfect.
+15. **Prove that every upgrade changes a number.**
+    Why: an upgrade was sold for 300 and no code ever read it. A reader of the code found it, no test had. (*measured*)
+    Check: the value before and after each purchase; equal values fail.

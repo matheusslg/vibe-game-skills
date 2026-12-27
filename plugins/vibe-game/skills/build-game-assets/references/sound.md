@@ -1,0 +1,24 @@
+# Lessons: sound
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+1. **Measure loudness in a recording of the game, never in the files.**
+   Why: voices were planned 6 dB above the rest and measured about 1 dB. Mono sounds without a place played 6 dB lower than thought, and menu music and background noise had been forgotten. (*measured*)
+   Check: record each important moment; compare voice and rest between 300 and 4,000 Hz.
+2. **Fit the sound to the moment you see.**
+   Why: a door took 1.6 s, but its thump came at 1.24. The sound was made again with the thump at 1.60. (*measured*)
+   Check: mark the peak in the sound and the event in the movement; the same time within one or two frames.
+3. **Test speech with a speech recogniser in the loudest scene.**
+   Why: voices raised by a quarter cut wrong words in the loudest scene from 6.6 to 4.0%; in a quiet one they stayed at 2.9% (26 lines). (*measured*)
+   Check: wrong words in noise stay close to the quiet value.
+4. **Turn down groups while somebody speaks, and never drop a voice.**
+   Why: other sounds go down 8 to 9 dB in 0.15 s and return in 0.6 s. A limit of 32 sounds removes far and unimportant ones first. (*measured*)
+   Check: count the sounds at the busiest place; every line can be heard.
+5. **Read back what an echo really does.**
+   Why: an echo lay 22 to 28 dB under the step and nobody could hear it, because the engine's scales were misread. Repaired: a room -16.6 dB, a hall -12.0. (*measured*)
+   Check: record one step in each kind of place; the places differ, open air has none.
+6. **Search the sounds you already own before you buy or generate.**
+   Why: most gaps in a long wish list were recordings that no code played, or played too quietly. 0 paid sounds were needed. (*measured*)
+   Check: list the files that no code plays.

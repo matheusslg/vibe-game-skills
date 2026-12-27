@@ -1,0 +1,5 @@
+[boot] engine 4.4, forward renderer
+[boot] saved settings loaded: window 2304x1296, vsync off
+[boot] scene: harbour_night
+[load] done
+[capture] 1800 frames written to shadows_medium.csv

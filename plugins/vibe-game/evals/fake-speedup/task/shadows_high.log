@@ -1,0 +1,6 @@
+[boot] engine 4.4, forward renderer
+[boot] saved settings loaded: window 2560x1440, vsync off
+[boot] scene: harbour_night
+[load] compiling 412 shader variants in the background
+[load] done
+[capture] 1800 frames written to shadows_high.csv

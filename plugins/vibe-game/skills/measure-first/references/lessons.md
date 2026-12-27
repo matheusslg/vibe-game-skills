@@ -1,0 +1,57 @@
+# Lessons: measuring and speed
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+1. **Take one trace before the second guess.**
+   Why: three guesses at a stutter failed. One trace named the cause at once: a map was built again at every start, 4 s at 15 pictures per second. (*measured*)
+   Check: the trace names a function and its milliseconds before you change anything.
+2. **Prove that size and settings arrived before you compare anything.**
+   Why: three tests of a setting looked the same, because the start script cut the option at a space. Another time saved settings had quietly overruled the picture size. (*measured*)
+   Check: the log prints values, width, height and scale, read from the running game.
+3. **Measure a cost inside one run, switching the thing on and off.**
+   Why: two separate runs differed by 24 pictures per second in a room where nothing had changed. (*measured*)
+   Check: switch every few seconds, change the order, print the uncertainty (95%); inside it, say nothing.
+4. **Break something on purpose to prove that a check can fail.**
+   Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*)
+   Check: the planted fault is reported, known bad files fail, a good file passes.
+5. **Look at test pictures at full size, and check that they differ.**
+   Why: on small sheets, see-through parts and a floating background went unnoticed for hours. Seven pictures with seven names showed only two poses. (*measured*)
+   Check: one written yes or no for each picture; a script finds identical ones.
+6. **Write build number and time into every test picture.**
+   Why: a repair was judged on two pictures that came from the build before it. (*measured*)
+   Check: the number in the picture is the build under test.
+7. **Judge stutter on a real screen only.**
+   Why: nothing paces a hidden window: the game ran 11 pictures ahead of the graphics card, then froze for 0.1 to 0.3 s. On the screen it was smooth. (*measured*)
+   Check: repeat every stutter there before you search for it.
+8. **Add a view in which the thing is absent, and average milliseconds.**
+   Why: without such a control view you cannot tell a gain from noise. Averages of frame rates are wrong, and the first second after a jump measures the jump. (*seen*)
+   Check: a difference counts only when it is clearly larger than the control's.
+9. **Find out which effect you see before you repair it.**
+   Why: what looked like one effect in the picture was a different one. (*seen*)
+   Check: switch off one feature at a time, or draw the places of both effects over the picture.
+10. **Judge pictures from the second start or the second picture.**
+    Why: the first start after an import shows unfinished surfaces. A wall looked blank and was fine one picture later. (*measured*)
+    Check: save two pictures some seconds apart, and after an import or a rebuild of materials play the scene in two starts; repair only what all of them show.
+11. **Define the zero of a measurement before you trust its worst value.**
+    Why: a worst foot slide of 100.9 cm/s was no slide: feet in the air had been counted as standing. Steady running measured 0.0. (*measured*)
+    Check: look at the moment that gave the worst value.
+12. **Write the frame time beside every movement number.**
+    Why: a test asked for fixed frames, the engine ignored it, and frames took about 41 ms, unevenly. The fault it found was not real. (*measured*)
+    Check: the line reads, for example, "20.0 to 20.0 ms"; if not, throw the number away.
+13. **Check a simulation against one sum by hand.**
+    Why: the first two simulations were wrong, because the stand-in body had size zero. Later 1,805 by hand against 2,000 simulated confirmed a real fault. (*measured*)
+    Check: one case by hand and one known from the game, before any conclusion.
+14. **Treat a calculated strength as a first guess and scale it once.**
+    Why: a lamp calculated at 4.5 gave half the effect and became 9. A distance estimated at 6 cm needed about 3. Voices planned 6 dB louder were 1. (*measured*)
+    Check: one measurement in the game, then one correction.
+15. **Say what a small sample can prove.**
+    Why: a new rule changed a rare fault from 2 to 0 in six pairs of runs: too few to prove a cure. A second value, 602 to 599, did show that the rule costs nothing. (*measured*)
+    Check: the count stands beside each claim.
+16. **Write down the state of the test machine first.**
+    Why: a freeze after a minute was the monitor waking up. Another program held 14.3 of 16 GB of video memory during a slow run (suspected, not proven). (*measured*)
+    Check: print free video memory, power limit and state of the screen.
+17. **Create only the copies the camera can need.**
+    Why: 796 active copies became 34 to 44 on average and 108 at most, and none appeared in view close to the camera. (*simulated*)
+    Check: the same place gives the same object; nothing pops up in sight. For example the trees of a forest.
