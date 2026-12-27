@@ -29,8 +29,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: without such a control view you cannot tell a gain from noise. Averages of frame rates are wrong, and the first second after a jump measures the jump. (*seen*)
    Check: a difference counts only when it is clearly larger than the control's.
 9. **Find out which effect you see before you repair it.**
-   Why: what looked like one effect in the picture was a different one. (*seen*)
-   Check: switch off one feature at a time, or draw the places of both effects over the picture.
+   Why: what looked like one effect in the picture was a different one. (*seen*) Of four known freezes of a game only one was real. One was the robot saving its own photo, and two were the start of the game counted again, because the worst picture was counted from the first one on. (*measured* once, in old logs)
+   Check: switch off one feature at a time, or draw the places of both effects over the picture. Before you measure, write down what you will do for each possible result, "undecided" included.
 10. **Judge pictures from the second start or the second picture.**
     Why: the first start after an import shows unfinished surfaces. A wall looked blank and was fine one picture later. (*measured*)
     Check: save two pictures some seconds apart, and after an import or a rebuild of materials play the scene in two starts; repair only what all of them show.
@@ -52,12 +52,15 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 16. **Write down the state of the test machine first.**
     Why: a freeze after a minute was the monitor waking up. Another program held 14.3 of 16 GB of video memory during a slow run (suspected, not proven). (*measured*)
     Check: print free video memory, power limit and state of the screen.
-17. **Create only the copies the camera can need.**
-    Why: 796 active copies became 34 to 44 on average and 108 at most, and none appeared in view close to the camera. (*simulated*)
-    Check: the same place gives the same object; nothing pops up in sight. For example the trees of a forest.
+17. **Create only the copies the camera can need, and never all of them in one picture.**
+    Why: 796 active copies became 34 to 44 on average and 108 at most, and none appeared in view close to the camera. (*simulated*) The longest picture at the start of a game took 0.78 s (middle of 135 starts). One part of it was 17 people made at once; another part is not explained yet. (*measured* once, in old logs; making two for each picture behind a short black is written, not run)
+    Check: the same place gives the same object; nothing pops up in sight. For example the trees of a forest. The log names the longest picture after the start and how much was made in it.
 18. **Let a check print what it left out, and fail when it measured nothing.**
     Why: a watcher for jumps of the camera reported 0 jumps, largest 0 cm, while the camera jumped into a table. It left out every jump marked as a cut, and the game marked the largest jumps as cuts by itself. (*measured*)
     Check: the last line names pictures counted, cases left out and the largest value; exactly 0 while the camera moves means that nothing was measured: fail. A check that breaks off half way says "broken off", never "0 problems". Switch the check off once: the run must turn red (ours did).
 19. **Test a measuring tool against something it cannot have made itself, and test that something too.**
     Why: a tool finds the time of each spoken word in a recording. It was tried on voices from a program that knows from inside when it says each word: half of the words were right within 0.02 s, 90 of 100 within 0.04 s. But the program's own times were 0.05 s late, which only a third and simpler measurement showed, the loudness. (*measured* once)
     Check: name the source of the truth beside the result. It is not the tool, not its author's guess, and not an earlier output of the tool. Shift the truth by a known amount: the tool must see it.
+20. **Let a tool that measures a model cut through its surfaces, not read its points.**
+    Why: a new table had the same shape as the old one, but no points along its long edges. The tool read only points, and a cloth laid over that table came out wrong by up to 34 mm. It was noticed only because the numbers of somebody else did not fit. (*measured* once)
+    Check: the same shape with many and with few points gives the same number. The tool stops when an edge that it needs is missing.

@@ -37,6 +37,8 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 | People stand stiff with arms out | a clip is missing; the log only whispers | fail the round on every "missing" line |
 | Clothes that follow a body lose small movements after the skin under them was deleted | the engine works out only the joints that the mesh of the body uses (read in its code, not measured) | keep the skin, cut it into sections and hide the covered ones |
 | Rooms nobody can enter | walk map cells too coarse: 19 cm cells closed openings up to 1.10 m | about 5 cm; ask for a whole path from the start to the room |
+| Somebody walks into a wall that was put up while playing | the walk map is static and saved with the level, so a modifier on the new wall does nothing (seen once) | set its runtime generation to dynamic and build it again, or give known points before and behind each gap |
+| A picture that holds a number (a time, a height, a mask) shows steps on a soft edge | DXT1 keeps 5 or 6 bits of it (seen once, in a preview outside the engine) | BC7, or no compression; look at a smooth ramp |
 | Out of memory while making digital humans | every opened one stays in memory: nine used 32 GB | one or two per start, print free memory |
 
 ## Scripts and builds
