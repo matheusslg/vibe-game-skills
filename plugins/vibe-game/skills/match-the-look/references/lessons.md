@@ -46,3 +46,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 14. **Give dark leather, plastic and paint a roughness of about 0.4 to 0.55.**
     Why: a black jacket turned grey-brown under strong lamps. Its colour was dark enough (0.02 to 0.035), but its roughness was 0.86 to 0.94. Whatever their colour, such materials [reflect about 4%](https://google.github.io/filament/Filament.md.html), here as much as the colour itself, and a rough surface spreads that over everything. (*measured*; the new value has not been seen in a game yet)
     Check: something black under the strongest lamp of the game, before and after. Cloth such as cotton stays at 0.8 to 0.95.
+15. **Let what spreads grow while the camera looks at it.**
+    Why: a pool of liquid was there at once and whole. Then the camera looked at it for 5.6 s, and nothing changed. (*seen* once; the repair is written, not run)
+    Check: at the first moment there is only what flies. The rest grows for as long as the shot lasts, and what stays behind comes in under a cut. For example spilled paint, a fire or fog.

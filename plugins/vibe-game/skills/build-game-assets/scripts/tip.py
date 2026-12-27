@@ -3,6 +3,7 @@
 Your engine or your script writes one line for each clip and body, anywhere in a line, all six numbers in the unit of the limit:
   TIP <clip> <second> <x y z of the tool's end> <x y z of the target>
 The second is the moment of the hit. Measure the END of the tool in the finished pose, on the body and in the place the player sees, not the hand and not the point the clip was aimed at.
+A target worked out from the same clip shows only that the game plays the clip in the right place, not that the clip touches: take the target from the other body.
 --expect CLIP (as often as you like): red if no line measures this clip. A clip that nobody measured is the usual reason why a miss is seen late."""
 import json, math, re, sys
 

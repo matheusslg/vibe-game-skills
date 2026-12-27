@@ -29,7 +29,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a person missed both sound and tension in the most dramatic moment: no voice, no breath, no sound of the things that moved. Another film looked like a pointless stop, because its only clue was a sound and the recording was silent. (*seen* once each, in one game)
    Check: the game writes the name and time of each sound into the log, and a script lays them under the recording. For the strongest moment four entries: breath, voice, things, the quiet after it.
 9. **Write beside each spoken line who may say it, and let a test compare the speaker with the voice.**
-   Why: men in the street called out with a woman's voice. While that was repaired, two more wrong pairs turned up in the code, one of them a guard with a line written for a passer-by. (*seen* once; the test is written and has not run yet)
+   Why: men in the street called out with a woman's voice. While that was repaired, two more wrong pairs turned up in the code, one of them a guard with a line written for a passer-by. (*seen* once) The test has run now: 60 calls in one run and no wrong pair. We have not seen it turn red yet.
    Check: the log names speaker, line and voice for every call in the street; a wrong pair is red.
 10. **Never choose a sound by the best score of a classifier. Look at its spectrogram, and let a person hear it.**
     Why: two recordings that a classifier liked best as "squeak" were shoes on a floor, with people talking softly behind them. The spectrogram showed the voices, the score did not. (*seen* once)
