@@ -33,7 +33,7 @@ Found one fault? Measure all things made the same way. "The others look right" i
 - Collision shape as large as what you see, and walkable only where a person should walk (not on furniture).
 - Leaves and cloth need two visible sides.
 - Mirror a texture only if its pattern has no writing or grain.
-- A new export that never reached the game: compare dates of source and imported copy before every build.
+- A new export that never reached the game: before every build compare the dates of source and imported copy, then the list and the content. Dates find old copies, not missing ones.
 
 For people and animals: test clothes and hair **in every movement**, not standing still. Count skin showing through, then look, because a crumpled hem shows no skin. Measure the clips on the bare body first; arms that go through the body cannot be hidden by any jacket.
 

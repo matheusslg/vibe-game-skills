@@ -88,7 +88,7 @@ What changed, why, and what it is based on.
 
 **Fixed:** `lessons.py`, `listen.py`, `playlog.py`, `starts.py` and `targets.py` stopped with a Python error when the last switch had no value (`playlog.py game.log --version`). They now say which one needs a value. The exit code was and is 1.
 
-**No skill was changed.** A change to a skill needs at least six test runs here, and this round had three. So the line "compare dates of source and imported copy before every build" in `build-game-assets` stays. It is right, but not enough by itself; the lesson says what comes after it.
+**Corrected:** one line in the skill `build-game-assets`. It said that comparing dates finds an export that never reached the game. It does not: the 47 voices had old dates. It now says dates, then list and content, as the lesson does. This corrects a fact and was not tested on an agent; no other skill was changed, because a change to what a skill asks for needs at least six test runs, and this round had three.
 
 **Read by two test agents** who were asked to guess the game and to name what they did not understand. They found giveaways and seven faults in rules or checks, all repaired. The reading was not blind: their session showed the name of the project's folder.
 
