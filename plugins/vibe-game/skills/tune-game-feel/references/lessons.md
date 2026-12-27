@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a hint named an action with almost no effect: 1% of the goal in 28 s. Another alone gave 4%, both together half. (*measured*)
    Check: before, after and seconds for every action that a hint names, on a scale that ends at the highest value ever seen.
 4. **Offer an action only where it works, and let hint and limit read one number.**
-   Why: a hint named an action that worked within 15 m; its target was 17.3 m away. (*measured*)
-   Check: stand in the farthest corner; every action in the hint can be used. For example a spell or a rope.
+   Why: a hint named an action that worked within 15 m; its target was 17.3 m away. It came back: a marker stood 1.5 m from a door whose prompt began at 1.25 m, so whoever stood on the marker saw nothing. (*measured*)
+   Check: stand in the farthest corner; every action in the hint can be used. For example the range of a spell. The map tool stops when a marker lies outside the reach of its prompt.
 5. **Keep a chaser from braking at the end of its path.**
    Why: path following slows down at the end, which in a chase is where the player just was. The chaser stayed 2.5 m behind at the player's exact speed, for ever. (*measured*)
    Check: write distance and both speeds into the log twice a second.
@@ -31,3 +31,12 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 9. **Go through every window with a gamepad before you write "gamepad supported".**
    Why: a shop read only number keys, so gamepad players could not buy. No test had noticed. (*seen*)
    Check: all menus, shop and pause with the keyboard unplugged.
+10. **Let a chaser go straight at its goal only where its own body fits through, not wherever no wall is in between.**
+    Why: a car drove straight at a place on the pavement and stood behind a row of parked cars for ever. So nobody ever arrived, and the search never ended. (*measured* once) Sent 20 times from that side to the same place, it arrived 0 times; with the width of the car checked, and its lane as the other way, 20 times. (*simulated*)
+    Check: send it to places on both sides of the way and from both directions; all arrive. For example a cart, a boat or a dragon.
+11. **Let an alarm begin with somebody who saw something, and send the hunters to the reported place, never to the player.**
+    Why: by the code, a forbidden act raised the alarm at once, the hunters knew where the player was without seeing them, and all of them forgot in the same second. After the change the call was through 13.8 s after the act, the searchers looked at 9 places, on average 21 m from the reported place and 33 m from the player, and two people with their backs turned noticed nothing. (*measured* once; 10 of 12 test scenes passed, and no player has said yet whether it is more fun)
+    Check: no witness, no alarm. With one: nothing happens until the call is through, then the hunters go to the reported place. Only what they see themselves gives them a newer one. A camera is a witness only while somebody looks at its screen; otherwise it leaves evidence that counts later. It records forbidden acts only, never somebody walking past, or nobody can play a clean run.
+12. **Try your guards with four simulated players: careless, careful on the first try, careful with the rounds learned, and a robot that knows everything.**
+    Why: the robot always got through and proved nothing about people. The first aim was 85 to 95% for a careful player; easier rules brought 84. Then a person saw a film of the older version and wanted the guards harder, so the aim became 60 to 75% and guards who notice more came in instead. Now a careful first try gets through 63 times in 100, the same player with the rounds learned 99 times, and somebody who walks straight on is noticed about 85 times, before 48. So learning pays, and carelessness does not. (*simulated* once; nobody has played it yet)
+    Check: hundreds of runs that begin at different moments of the rounds. Write down one band for each player before you change a rule; the bands are your own choice.

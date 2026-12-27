@@ -55,6 +55,7 @@ if __name__ == "__main__":
     if a == ["--test"]: test(); sys.exit()
     opt = lambda n, d: a[a.index(n) + 1] if n in a else d
     if not a or a[0].startswith("--") or any(x.startswith("--") and x not in ("--state", "--wait", "--min", "--skip") for x in a): sys.exit(__doc__)
+    if a[-1].startswith("--"): sys.exit(f"{a[-1]} needs a value")
     path = os.path.abspath(os.path.expanduser(opt("--state", "~/.game-lessons/heard.json"))); state = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}; end = time.time() + 60 * float(opt("--wait", 0)); skip = tuple(opt("--skip", "").split(","))
     while True:
         out, new = read(os.path.expanduser(a[0]), state, skip)

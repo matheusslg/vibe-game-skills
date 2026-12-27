@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: two separate runs differed by 24 pictures per second in a room where nothing had changed. (*measured*)
    Check: switch every few seconds, change the order, print the uncertainty (95%); inside it, say nothing.
 4. **Break something on purpose to prove that a check can fail.**
-   Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*)
-   Check: the planted fault is reported, known bad files fail, a good file passes.
+   Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*) Later 17 broken versions of one tool were tried, and its self-test caught all 17. (*measured* once)
+   Check: the planted fault is reported, known bad files fail, a good file passes. A new feature gets a switch, and its test has to fail while the feature is off.
 5. **Look at test pictures at full size, and check that they differ.**
    Why: on small sheets, see-through parts and a floating background went unnoticed for hours. Seven pictures with seven names showed only two poses. (*measured*)
    Check: one written yes or no for each picture; a script finds identical ones.
@@ -57,4 +57,4 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Check: the same place gives the same object; nothing pops up in sight. For example the trees of a forest.
 18. **Let a check print what it left out, and fail when it measured nothing.**
     Why: a watcher for jumps of the camera reported 0 jumps, largest 0 cm, while the camera jumped into a table. It left out every jump marked as a cut, and the game marked the largest jumps as cuts by itself. (*measured*)
-    Check: the last line names pictures counted, cases left out and the largest value; exactly 0 with a moving camera is red. Switch the check off once: the run must turn red.
+    Check: the last line names pictures counted, cases left out and the largest value; exactly 0 while the camera moves means that nothing was measured: fail. A check that breaks off half way says "broken off", never "0 problems". Switch the check off once: the run must turn red (ours did).

@@ -11,7 +11,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: 3 of 7 starts crashed on the first frame; after the repair 0 of 44. The counter itself had been wrong twice. (*measured*)
    Check: stop the game once by force; the counter must see it.
 3. **Reach every cutscene once by playing the step before it.**
-   Why: an ending was perfect in the film test and cut off for players, because the step before it had already started the next chapter. (*seen*)
+   Why: an ending was perfect in the film test and cut off for players, because the step before it had already started the next chapter. Another time a thing from an earlier scene was still alive and would have answered a command meant for a later one; only a reader of the code found it. (*seen*)
    Check: play the last step before each scene; the scene runs its full length.
 4. **Start the game at every step, not only at the first.**
    Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*)
@@ -49,3 +49,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 15. **Offer a switch for flashes.**
     Why: full-screen flashes can hurt photosensitive players. (*seen*)
     Check: with the switch off, no full-screen flash is left.
+16. **Let a passing test name the things it counted, not only how many.**
+    Why: a test for closed roads passed with "2 streets were closed". Only one was: it had also counted a place that somebody had searched. (*measured* once)
+    Check: the line of a pass names each thing, so that somebody can compare it with a picture or a map.
+17. **Let a robot say when only its own time limit ended the run.**
+    Why: a robot that plays the silent player was reported as "stuck". Its limit was 320 s, and the scene takes 340 s for somebody who says nothing. It looked like a fault of the game. (*measured* once)
+    Check: the last line is one of three: done, stuck with a reason, out of time with the limit. After "out of time" run it once with double the limit before you search for a fault. And let the robot know every rule that your simulated player knows.

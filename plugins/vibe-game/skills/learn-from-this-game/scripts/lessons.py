@@ -61,7 +61,7 @@ def export(B, path, ids):
 def main(a):
     B = load(); o, rest = {}, []; i = 1
     while i < len(a):
-        if a[i].startswith("--"): o[a[i][2:]] = a[i + 1]; i += 2
+        if a[i].startswith("--"): i + 1 < len(a) or sys.exit(f"{a[i]} needs a value"); o[a[i][2:]] = a[i + 1]; i += 2
         else: rest.append(a[i]); i += 1
     if bad := set(o) - {"add": {"rule", "why", "check", "scope", "from", "auto", "game", "force"}, "again": {"game"}}.get(a[0], set()): sys.exit(f"{a[0]} does not know --" + ", --".join(sorted(bad)))
     c = a[0]; one = lambda: next((x for x in B if rest and x["id"] == rest[0]), None) or sys.exit("no such lesson")
@@ -79,7 +79,7 @@ def main(a):
 def test():
     global BOOK, KEEP
     import tempfile; d = tempfile.mkdtemp(); BOOK, KEEP = d + "/l.jsonl", d + "/private.txt"; main(["add", "--rule", "Count twenty starts of the game, not one", "--why", "it crashed in 4 of 10 starts", "--check", "20 starts, 0 crashes", "--scope", "any game", "--from", "measured"])
-    for bad in (["add", "--rule", "Make things nicer", "--why", "ugly", "--check", "look", "--scope", "any", "--from", "measured"], ["add", "--rule", "Count twenty starts of a game", "--why", "3", "--check", "3", "--scope", "any", "--from", "measured"], ["export", d + "/x.md"], ["again", "L001", "--what", "lost text"], ["again", "L001", "short", "--what", "lost text"]):
+    for bad in (["add", "--rule", "Make things nicer", "--why", "ugly", "--check", "look", "--scope", "any", "--from", "measured"], ["add", "--rule", "Count twenty starts of a game", "--why", "3", "--check", "3", "--scope", "any", "--from", "measured"], ["export", d + "/x.md"], ["again", "L001", "--what", "lost text"], ["again", "L001", "short", "--what", "lost text"], ["find", "door", "--game"]):
         try: main(bad); raise AssertionError(bad)
         except SystemExit: pass
     main(["again", "L001", "crashed again"]); open(KEEP, "w").write("Secret Game\n"); main(["export", d + "/x.md"]); assert "4 of 10" in open(d + "/x.md").read() and private("in secret game, /Users/bob/x, a@b.co") and len(near(load(), "game crashes at the start")) == 1 and "came back: 1" in "\n".join(report(load()))

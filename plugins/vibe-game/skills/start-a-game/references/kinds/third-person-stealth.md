@@ -17,6 +17,8 @@ Trust: **S** = published in the developer's own code, talk, paper or guideline, 
 | When the enemy loses the player | Moved more than 5 m from the believed spot; one enemy goes to check after 10 s or more unseen | Break line of sight, log distance and time to the search | [The Last of Us, human enemy AI chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter34_Human_Enemy_AI_in_The_Last_of_Us.pdf) | S |
 | When a guard misses a silent partner | After 10 s of hearing them, then 5 s of silence (Splinter Cell Blacklist) | Remove one of two guards, log when the other reacts | [Splinter Cell Blacklist, perception chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter28_Modeling_Perception_and_Awareness_in_Tom_Clancy%27s_Splinter_Cell_Blacklist.pdf) | S |
 | From being seen until enemies start to search, when the player has slipped away | About 30 s; at nearly 2 minutes the enemies seemed not to react | First alert to the first enemy that searches | [The Last of Us, human enemy AI chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter34_Human_Enemy_AI_in_The_Last_of_Us.pdf) | S |
+| From a forbidden act that a person sees until the alarm | 8 to 15 s, a visible call for help (our choice; 12.3 and 13.8 s measured in two test scenes of our own game) | Let one person see it, log act and alarm; without a witness no alarm may come. A camera is a witness only while somebody looks at its screen | - | G |
+| How often a careful player gets past the guards on the first try | 60 to 75% (our aim; 63% in a simulation, not played yet) | Simulated player who does not know the rounds, hundreds of starts | - | G |
 | Camera distance and view angle in shipped big-budget games | no source found | Measure a reference game yourself from a capture with a known object size | no source found | - |
 
 ## First grey-box test that proves the fun
@@ -24,6 +26,8 @@ Trust: **S** = published in the developer's own code, talk, paper or guideline, 
 Build one room of boxes with two patrolling guards that need 1 to 2 s of sight to react, a 20 m view and a camera 2.4 m back, and show the detection level as a plain bar. It passes when a tester who is caught can say why in 9 of 10 cases, and gets back to hidden by moving more than 5 m out of sight.
 
 The pass marks in this test are our proposals (trust G); the build values come from the table unless marked.
+
+Witnesses, hunters and guards: lessons 10 to 12 in [tune-game-feel](../../../tune-game-feel/references/lessons.md).
 
 ## Three most common mistakes
 

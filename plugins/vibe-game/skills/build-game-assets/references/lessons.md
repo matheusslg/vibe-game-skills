@@ -14,9 +14,9 @@ Sound has its own page: [sound.md](sound.md).
 2. **Never ship a raw picture-to-3D model.**
    Why: smeared paint, cracked glass, lumpy clothes. Objects built by script with real sizes, or professional free models, looked better every time. (*seen*)
    Check: four sides and one close-up at full size, approved by eye.
-3. **For things everybody knows by heart (people, hair, trees, everyday objects), look for a professional asset first.**
-   Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. (*measured* once)
-   Check: the asset list says for each of them: looked for, found or not, and why.
+3. **Look for each object among your own finished ones first, then in the free professional libraries. Model yourself only what you found nowhere.**
+   Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. It came back with a small floor part. Everything self-made that the player sees from less than 5 m was then looked at: models built from real sizes were mostly good, parts put together from plain boxes looked cheap. For 12 of these 15 weak kinds there was a free professional one, for 2 a partly fitting one, for 1 none. A finished, approved door had never been put into the game. (*measured*, came back)
+   Check: the asset list says for each of them: looked for, found or not, why, licence, and whether the author must be named.
 4. **Build from real sizes, and distrust the old placeholder box.**
    Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*)
    Check: compare each size with one real measurement before you model.
@@ -59,27 +59,30 @@ Sound has its own page: [sound.md](sound.md).
 16. **Count skin seen through clothes in every pose, and then still look.**
     Why: the count fell from 337 pixels to 1, but it missed a crumpled hem in the sitting pose, because no skin showed there. (*measured*)
     Check: 24 views, 5 mm pixels, all real clips, and pictures at full size.
+17. **Let every movement clip pass a check of joint limits before it enters the game.**
+    Why: a person called self-made movements weird, and nobody could say why. A script that needs 3 s turned every clip into joint angles: 116 of 133 failed, and those recorded from real people all passed. One cause for most: the tool put hand and foot in the right place and never turned upper arm and thigh round their own length, so a knee bent 164 degrees the wrong way. An hour and a half later 83 passed. (*measured* once, on the clips; few of the repaired ones have been seen in the game yet)
+    Check: clips recorded from real people pass, the clips the person disliked fail. First limits: knee or elbow bent backwards by 10 to 12 degrees, or sideways by 12 to 14. Healthy men bend the knee to 138 and the elbow to 145 ([source](https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html)). Also look for a joint that flips between two neighbouring frames: a first version wanted the fault in two frames in a row and missed a wrist in three clips.
 
 ## World
 
-17. **Ask the walk map for a way from the start to every room.**
+18. **Ask the walk map for a way from the start to every room.**
     Why: every test that began inside a room passed, yet the doorways stood 2 m away from the rooms behind them. (*measured*)
     Check: the whole path and not a part of it, after each build of the map. For example to every cell of a castle.
-18. **Choose fine walk-map cells for rooms.**
+19. **Choose fine walk-map cells for rooms.**
     Why: cells of 19 cm closed every opening up to about 1.10 m for a person of 35 cm radius; cells of 4.75 cm opened them. (*measured*)
     Check: the tile size is a whole number of cells, or gaps appear at every seam (10 cm in one case).
-19. **Use named marks from the map file, never coordinates in the code of a level.**
+20. **Use named marks from the map file, never coordinates in the code of a level.**
     Why: every change of the map broke fixed positions. (*seen* several times)
     Check: after each change of the map, start every step once; it takes minutes.
-20. **Prove that the player can get away from every place where a scene leaves them.**
+21. **Prove that the player can get away from every place where a scene leaves them.**
     Why: one scene ended where only about half of the needed room was free. One place in 48 was a trap. (*measured*)
     Check: a script prints free and needed room for every such place. For example beside a sleeping dragon.
-21. **Write every entrance into the map data, and treat standing obstacles as walls.**
+22. **Write every entrance into the map data, and treat standing obstacles as walls.**
     Why: 11 of 53 automatic path tests failed. With entrances and obstacles in the data, 298 of 300 arrived. (*simulated*)
     Check: enter and leave each area from three directions. For example the pens of a farm.
-22. **Test scenery as obstacles, and keep it out of the way.**
+23. **Test scenery as obstacles, and keep it out of the way.**
     Why: nobody had noticed that some of it was not solid. The first full count found about 90 pieces too close to something and 144 that reached into a path. (*measured*)
     Check: write down the free space that each kind of path needs; a script reports what reaches into it.
-23. **Scan the ground everywhere, along paths and at random.**
+24. **Scan the ground everywhere, along paths and at random.**
     Why: 35,875 random points and every path in short steps are done by a script after each build; eyes cannot do that. (*measured*)
     Check: 0 holes, and no step higher than the player can climb.

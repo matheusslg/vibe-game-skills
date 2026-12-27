@@ -25,6 +25,7 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 | Decals lie on their side | width runs along their Z axis | test with a decal that has writing on it |
 | Dashes along seams on Nanite models | texture detail guessed in a custom node | pass `DDX`/`DDY`, sample with gradients |
 | Blank or grey surfaces in a test picture | materials still loading | judge the second picture, some seconds later |
+| A lamp or model that you added to the game mode changes nothing, not one step of brightness | the game mode is an `AInfo`: hidden in the game, with everything that hangs on it | give it an actor of its own. A lamp that changes nothing at all is not weak, it is not there |
 | `? :` between vectors does not compile | shader language | `select(condition, a, b)` |
 
 ## People and movement
@@ -34,6 +35,7 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 | Computer players glide | stock walk needs acceleration, path following has none | `bUseAccelerationForPaths`; measure that feet move when the body does |
 | A chaser never catches anybody | path following brakes at the end, which is where the player just was | `SetFixedBrakingDistance(20)` while chasing |
 | People stand stiff with arms out | a clip is missing; the log only whispers | fail the round on every "missing" line |
+| Clothes that follow a body lose small movements after the skin under them was deleted | the engine works out only the joints that the mesh of the body uses (read in its code, not measured) | keep the skin, cut it into sections and hide the covered ones |
 | Rooms nobody can enter | walk map cells too coarse: 19 cm cells closed openings up to 1.10 m | about 5 cm; ask for a whole path from the start to the room |
 | Out of memory while making digital humans | every opened one stays in memory: nine used 32 GB | one or two per start, print free memory |
 

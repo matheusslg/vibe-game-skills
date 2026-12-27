@@ -36,6 +36,7 @@ if __name__ == "__main__":
         print("ok"); sys.exit()
     i = sys.argv.index("--") if "--" in sys.argv else 0; a, cmd = sys.argv[1:i], sys.argv[i + 1:]
     if not i or not cmd or not a or not a[0].isdigit() or any(x.startswith("--") and x not in ("--timeout", "--ok-text", "--json") and a[k - 1] != "--ok-text" for k, x in enumerate(a)): sys.exit(__doc__)
+    if a[-1] in ("--timeout", "--ok-text"): sys.exit(f"{a[-1]} needs a value")
     if not shutil.which(cmd[0]): sys.exit(f"{cmd[0]}: there is no such program, or it may not be started")
     opt = lambda n, d: a[a.index(n) + 1] if n in a else d; n = int(a[0]); n > 0 or sys.exit("0 starts prove nothing"); R = [one(cmd, float(opt("--timeout", 60)), opt("--ok-text", None)) for _ in range(n)]; bad = [f"start {k + 1}: {r}" for k, r in enumerate(R) if r != "ok"]
     print(json.dumps({"starts.count": n, "starts.failed": len(bad)}) if "--json" in a else "\n".join(bad + [f"{n - len(bad)} of {n} starts were good." + (f" With 0 failures in {n}, the true rate can still be up to {100 * (1 - .05 ** (1 / n)):.0f} %." if not bad else "")])); sys.exit(bool(bad))

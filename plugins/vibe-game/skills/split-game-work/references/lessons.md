@@ -19,14 +19,14 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a shared folder returned 2,422 files that belonged to others. Another copy put 87 old models back for 20 s. (*measured*, came back twice)
    Check: the list of returned files is the list you asked for.
 5. **Deliver a change as a patch that applies fully or not at all.**
-   Why: exact replacements that refuse a second run and a changed base went in cleanly for several rounds, while the owner went on working. (*seen*)
-   Check: try it on a copy, run it twice; the second run is refused.
+   Why: exact replacements that refuse a second run and a changed base went in cleanly for several rounds, while the owner went on working. A patch that replaced everything "from here to there" would have deleted three functions that somebody had added in between. (*seen*)
+   Check: try it on a copy, run it twice; the second run is refused. Compare the names of all functions before and after: none is lost.
 6. **Write decisions with their time into one shared file.**
    Why: three messages never reached a helper, who went on with work that had been dropped. One feature got two opposite orders. (*measured*)
    Check: when two orders disagree, stop and ask which is newer.
 7. **Use a real lock for heavy jobs, always taken in the same order.**
-   Why: a compile beside a model converter ran out of memory and killed both. Later a render held the lock for 7 minutes while it waited for itself. (*measured*)
-   Check: own turn first, then the big lock.
+   Why: a compile beside a model converter ran out of memory and killed both. Later a render held the lock for 7 minutes while it waited for itself. It came back: a script held the big lock and started itself again, so it asked for its turn a second time, and the next job stood in between. Nothing ran for 11 minutes. (*measured*, came back)
+   Check: own turn first, then the big lock, and no script that starts itself again inside a lock.
 8. **Keep background jobs under ten minutes, or wait for them.**
    Why: a "finished" message got lost and a helper sat idle for six hours. (*measured*)
    Check: ask for a sign of life after one silent hour.
@@ -43,11 +43,11 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a flat strip in an empty level took 15 s instead of 20 minutes, a picture without light 1 minute instead of 25. (*measured*)
     Check: one round takes under a minute before you start tuning.
 12. **Fail the round on every "missing" line.**
-    Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. (*measured*, came back)
-    Check: every name in the code exists in the project; 0 "missing" lines.
-13. **Compare the dates of source and game copy before every build, and ship code and data with one command.**
-    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. (*measured*, came back twice)
-    Check: no source newer than its copy; code and data print one version.
+    Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. Three spoken lines that the code calls had no words and no voice, and nothing said so. (*measured*, came back twice)
+    Check: a script compares every name the code uses (clips, models, spoken lines) with what exists; 0 "missing" lines.
+13. **Compare the dates of source and game copy before every build, then the list and the content too, and ship code and data with one command.**
+    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. Then 47 voices of one scene were missing: they had been copied with their old dates, and the script took only what was newer than the last round. Dates find old copies, only a list finds missing ones. (*measured*, came back three times)
+    Check: no source newer than its copy, every file that the game names is there, and its checksum is that of the source; code and data print one version.
 14. **Print a count and stop at zero.**
     Why: a script reported "True" for a walk map that was empty, so the game built it again at every start. (*measured*)
     Check: the number of built things, with the expected number beside it.
@@ -75,3 +75,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 22. **Ask an image AI for one mood picture of the screen, then for part sheets in that style.**
     Why: front view, flat light, plain background and wide gaps let a script cut the parts out. Sheets with four views were enough for eight models. (*measured*)
     Check: the cutting script finds the expected number of parts.
+23. **Stop the round when the compile fails, and prove that the test ran the new code.**
+    Why: the compile ran through a remote command that always reported success. After a failed one the old game was tested for 10 minutes, and its result nearly counted for the new code. (*measured* once)
+    Check: decide by the compiler's own result line, and fake a failure once: the round stops. In the log of the test, look for one line that only the new code can write.

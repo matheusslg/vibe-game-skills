@@ -56,7 +56,7 @@ def test():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")      # an arrow in a text must not stop the tool on a computer with an older character set
-    a = sys.argv[1:]; note = a.pop(a.index("--note") + 1) if "--note" in a else ""; a = [x for x in a if x != "--note"]
+    a = sys.argv[1:]; a[-1:] == ["--note"] and sys.exit("--note needs a value"); note = a.pop(a.index("--note") + 1) if "--note" in a else ""; a = [x for x in a if x != "--note"]
     if a == ["--test"]: test()
     elif len(a) >= 3 and a[0] == "check": sys.exit(check(a[1], a[2:], note) > 0)
     elif len(a) >= 2 and a[0] == "history" and not any(x.startswith("--") for x in a): history(*a[1:3])
