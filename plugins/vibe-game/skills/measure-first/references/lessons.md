@@ -55,3 +55,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 17. **Create only the copies the camera can need.**
     Why: 796 active copies became 34 to 44 on average and 108 at most, and none appeared in view close to the camera. (*simulated*)
     Check: the same place gives the same object; nothing pops up in sight. For example the trees of a forest.
+18. **Let a check print what it left out, and fail when it measured nothing.**
+    Why: a watcher for jumps of the camera reported 0 jumps, largest 0 cm, while the camera jumped into a table. It left out every jump marked as a cut, and the game marked the largest jumps as cuts by itself. (*measured*)
+    Check: the last line names pictures counted, cases left out and the largest value; exactly 0 with a moving camera is red. Switch the check off once: the run must turn red.

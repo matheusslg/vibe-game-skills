@@ -17,6 +17,7 @@ Trust: **S** = published in the developer's own code, talk, paper or guideline, 
 | Data per tile | About 2 MB compressed for a 200 m tile (Ghost of Tsushima; the article's wording of the size is unclear) | File size of each tile | [Automaton on Ghost of Tsushima (Japanese)](https://automaton-media.com/articles/newsjp/20200718-130952/) | P |
 | Frame rate floor on a handheld | 30 fps at 1280 x 800 (Steam Deck) | Worst 1% of frames on the fastest route | [Steam Deck compatibility rules](https://partner.steamgames.com/doc/steamdeck/compat) | S |
 | World size, share of the map that players see, fast travel wait | no source found | Log a heat map of positions and every loading time | no source found | - |
+| Share of the way on which the goal or its landmark is in the picture | no source found | Robot walks the way and logs it, see the runs in `robot-playtest` | no source found | - |
 
 ## First grey-box test that proves the fun
 

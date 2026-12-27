@@ -63,3 +63,15 @@ What changed, why, and what it is based on.
 **Not proven:** only the written work orders were judged, no picture and no game. The points were written and given by the author of the text, and six of them ask for the word itself; the other six alone give 2 and 2 without the text, 5.5 and 6 with it. Five runs with snow and two with 2D are few. Sizes and costs in the table are first guesses. The effects and their limits were checked in the documentation of Godot, Unreal, Unity or three.js; the page has the links and names what is only our own advice. After the last run only two costs (contact shade and screen-space reflection, both too low before) and the notes on sources changed.
 
 **Fixed:** `lessons.py add` takes `--force 1` again, with a line in the self-test. *Why:* when the scripts learned to refuse unknown switches, this one was forgotten: the tool recommended it for a lesson that only looks known, and then refused it.
+
+## 2026-12-27
+
+**Added:** in `match-the-look` step 5 an order for building a new place, and the gain of an effect beside its cost. *Why:* the skill had an order for repairing only, and weather was in neither. The numbers (17, 14, 2) come from one film, one picture for each step; its camera moves a little, it is not a game, and each step was measured on top of the one before.
+
+**Added:** a row about rain, snow and dust in `words.md`, and a warning about unlit materials. *Why:* rain lay over a dark street like white scratches. The drops did take the light of the lamps, but weak light counted almost as much as strong. The repair changed two things at once, the weight of weak light and the length of the streaks (0.63 times), so the numbers belong to both. Clear streaks are those more than 10% brighter than what lies behind them; three places in one game, one of them at 3.9 and so just under our aim of 4. The cost in the row is a guess.
+
+**Added:** five lessons: dark materials that turn grey (`match-the-look`), things made at the moment of a cut, leftovers of the other ending, a camera for a pose that is held (`write-game-scenes`), a check that measured nothing (`measure-first`). They stand at the end of their pages, not in order of use. *Why:* each was found by looking at recordings, not by a test. Seen repaired in the running game: rain and coarse small models. Not seen yet: the new roughness, the ten earlier starts, the clean second ending, the camera for the held pose, and the camera check turning red.
+
+**Added:** in `robot-playtest` a run that logs whether the goal or a landmark can be seen on the way, and one player without markers; in `open-world.md` a row for it, without a number. *Why:* nothing here measured it. The idea comes from a list of tips in a post, not from a measurement, and we found no source with a number.
+
+**Not proven:** none of this has been tested on an agent. Apart from two sentences from documentation (unlit materials, 4%), it comes from one game, one film and one post.
