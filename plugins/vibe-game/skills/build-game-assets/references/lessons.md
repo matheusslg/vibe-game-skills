@@ -18,8 +18,8 @@ Sound has its own page: [sound.md](sound.md).
    Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. It came back with a small floor part. Everything self-made that the player sees from less than 5 m was then looked at: models built from real sizes were mostly good, parts put together from plain boxes looked cheap. For 12 of these 15 weak kinds there was a free professional one, for 2 a partly fitting one, for 1 none. A finished, approved door had never been put into the game. (*measured*, came back)
    Check: the asset list says for each of them: looked for, found or not, why, licence, and whether the author must be named.
 4. **Build from real sizes, and distrust the old placeholder box.**
-   Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*)
-   Check: compare each size with one real measurement before you model.
+   Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*) Later a new holder of another shape would have covered four small things on the same table; a drawing showed it in time. (*seen*)
+   Check: compare each size with one real measurement before you model. When one thing replaces another, go through everything that lies on the same surface.
 5. **Test that neighbouring faces agree, and look from below.**
    Why: small round objects passed "no holes, not inside out" and still had see-through bottoms: single caps were wound against their neighbours. (*measured*)
    Check: two faces run along their shared edge in opposite directions; 0 breaks.
@@ -51,8 +51,8 @@ Sound has its own page: [sound.md](sound.md).
     Why: knees bent 26 to 30 degrees at mid-step, and leans of 6.6, 5 and 5 degrees from three sources added up: a zombie. After the repair the knee is at 11 degrees. (*measured*)
     Check: print the knee at mid-step and the total lean for each kind of walk.
 14. **Aim the thing in the hand, not the wrist, and measure from the body part it touches.**
-    Why: held things sat up to 15 cm off on other bodies, folded hands 4 to 11. Aimed from head or elbow: at most 1.6. (*measured*)
-    Check: play each clip on every body and print the distance.
+    Why: held things sat up to 15 cm off on other bodies, folded hands 4 to 11. Aimed from head or elbow: at most 1.6. It came back: at the moment of a hit the end of the tool was 33 cm beside the other body, because the figure stood where its arm does not reach. A low camera hid it. (*measured*, came back)
+    Check: play each clip on every body and print the distance, at a hit also from the end of the tool. Only then place marks, drops, sounds and cameras.
 15. **Measure movement clips on the bare body before you make clothes.**
     Why: folded forearms ran 2.9 to 3.7 cm into each other, a walking hand 7 to 8 cm into the thigh. No cloth hides that. (*measured*)
     Check: print the deepest overlap of limbs for each clip; repair the clip first.

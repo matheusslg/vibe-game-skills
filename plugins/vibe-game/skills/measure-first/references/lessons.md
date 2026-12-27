@@ -58,3 +58,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 18. **Let a check print what it left out, and fail when it measured nothing.**
     Why: a watcher for jumps of the camera reported 0 jumps, largest 0 cm, while the camera jumped into a table. It left out every jump marked as a cut, and the game marked the largest jumps as cuts by itself. (*measured*)
     Check: the last line names pictures counted, cases left out and the largest value; exactly 0 while the camera moves means that nothing was measured: fail. A check that breaks off half way says "broken off", never "0 problems". Switch the check off once: the run must turn red (ours did).
+19. **Test a measuring tool against something it cannot have made itself, and test that something too.**
+    Why: a tool finds the time of each spoken word in a recording. It was tried on voices from a program that knows from inside when it says each word: half of the words were right within 0.02 s, 90 of 100 within 0.04 s. But the program's own times were 0.05 s late, which only a third and simpler measurement showed, the loudness. (*measured* once)
+    Check: name the source of the truth beside the result. It is not the tool, not its author's guess, and not an earlier output of the tool. Shift the truth by a known amount: the tool must see it.
