@@ -1,0 +1,14 @@
+{
+  "name": "vibe-game-skills",
+  "owner": {
+    "name": "vibe-game-skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "vibe-game",
+      "source": "./plugins/vibe-game",
+      "description": "Skills, reference packs and small tools for building games with AI agents, for any engine and any kind of game."
+    }
+  ],
+  "description": "Skills, reference pages and small tools for building better games with AI agents: numbers, checks that can fail, and a loop that learns."
+}

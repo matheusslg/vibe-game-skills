@@ -1,0 +1,51 @@
+# Lessons: robots, crashes, release
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+1. **Write every skip into the log and count it as a failure.**
+   Why: "skip after 55 s" had hidden a room that nobody could enter. (*measured*)
+   Check: skips in the last full run: 0, or each one explained.
+2. **Count crashes over at least 20 starts, and test the counter first.**
+   Why: 3 of 7 starts crashed on the first frame; after the repair 0 of 44. The counter itself had been wrong twice. (*measured*)
+   Check: stop the game once by force; the counter must see it.
+3. **Reach every cutscene once by playing the step before it.**
+   Why: an ending was perfect in the film test and cut off for players, because the step before it had already started the next chapter. (*seen*)
+   Check: play the last step before each scene; the scene runs its full length.
+4. **Start the game at every step, not only at the first.**
+   Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*)
+   Check: one start for each step after each build, all ends clean.
+5. **Write one small test for each "what if the player ...", with pass or fail per point.**
+   Why: robots that do the normal thing never leave the planned way. One such test had 8 points, and one of them could not fail. (*measured*)
+   Check: break each point once and see it fail.
+6. **Leave the game alone in its menu for three minutes in every round.**
+   Why: an engine clears unused memory about every 60 s; a menu picture vanished and the game crashed. All robots had started to play after 5 s. (*measured*)
+   Check: three idle minutes in menu and pause without a crash.
+7. **Suspect the robot's position before you blame an action.**
+   Why: the same action scored 58% from one fixed place and 0% from a bad one. Choosing among 24 places gave 94%. (*simulated*)
+   Check: write down how much of each action takes effect.
+8. **Try every route in a small simulation before a full build.**
+   Why: 23 of 90 failed, all for one reason that a small simulation showed. After the repair 90 of 90 passed, each alone. (*simulated*)
+   Check: all routes, then again with everything else moving. For example the rounds of the guards in a castle.
+9. **Play the ending as the fastest possible player.**
+   Why: a player who ran ended the level before a figure that the ending needs had arrived. (*measured*)
+   Check: rush every last step; everyone who matters is there.
+10. **Give one place the right to change steps of a mission.**
+    Why: "change step" and "end mission" called each other without end: a crash for every player at the end of one mission. Only a reader of the code found it. (*measured*)
+    Check: no circle between functions that change state; finish each mission once.
+11. **Test keys and mouse apart from the robot, on the real screen.**
+    Why: a robot that calls the game's functions never proves that the keyboard works. Blind key presses once answered a system question instead. (*seen*)
+    Check: each key once, by hand, in the front window.
+12. **Simulate whole games to set the difficulty.**
+    Why: 300 whole games with a sensible player run without a screen, and the test fails when the difficulty leaves its band. (*measured*)
+    Check: wins for each section inside the band you wrote down.
+13. **Give players the release build, never the developer build.**
+    Why: a developer build can open a network port, and the system asks the player about it at the first start. (*seen*)
+    Check: the first start on a clean computer shows no system question.
+14. **Protect the saved game from "New game" and from test switches.**
+    Why: "New game" beside "Continue" erased progress without asking, and test options could write into the player's real save. (*seen*)
+    Check: "New game" asks first; tests use their own file.
+15. **Offer a switch for flashes.**
+    Why: full-screen flashes can hurt photosensitive players. (*seen*)
+    Check: with the switch off, no full-screen flash is left.

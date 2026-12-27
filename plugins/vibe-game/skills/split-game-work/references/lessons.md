@@ -1,0 +1,77 @@
+# Lessons: several agents, tools, pipeline
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+## Working together
+
+1. **Name one owner for each file, and for how long.**
+   Why: two helpers changed the same two lines within a minute. (*measured*)
+   Check: each file in the brief has one name; only that one saves it.
+2. **Give the whole change to a reader who did not write it.**
+   Why: reading alone found one certain crash and 9 faults. Another review: 1 blocker, 13 faults and 12 gaps in the story, all with green tests. (*measured*)
+   Check: one review for each milestone; every finding is reproduced or rejected.
+3. **Let one agent install, and only after reading all new messages.**
+   Why: a map was installed against a newer "wait". The game read one half at once and the other only after import, so all robot runs were worthless. (*seen*)
+   Check: a fresh "go" in the inbox, then compare every installed file by content.
+4. **Bring back only the files a job names, from its own folder.**
+   Why: a shared folder returned 2,422 files that belonged to others. Another copy put 87 old models back for 20 s. (*measured*, came back twice)
+   Check: the list of returned files is the list you asked for.
+5. **Deliver a change as a patch that applies fully or not at all.**
+   Why: exact replacements that refuse a second run and a changed base went in cleanly for several rounds, while the owner went on working. (*seen*)
+   Check: try it on a copy, run it twice; the second run is refused.
+6. **Write decisions with their time into one shared file.**
+   Why: three messages never reached a helper, who went on with work that had been dropped. One feature got two opposite orders. (*measured*)
+   Check: when two orders disagree, stop and ask which is newer.
+7. **Use a real lock for heavy jobs, always taken in the same order.**
+   Why: a compile beside a model converter ran out of memory and killed both. Later a render held the lock for 7 minutes while it waited for itself. (*measured*)
+   Check: own turn first, then the big lock.
+8. **Keep background jobs under ten minutes, or wait for them.**
+   Why: a "finished" message got lost and a helper sat idle for six hours. (*measured*)
+   Check: ask for a sign of life after one silent hour.
+9. **Keep heavy work off the computer that somebody is using.**
+   Why: four helpers ran simulations and renders there until its owner could not work. (*measured*, came back)
+   Check: the brief says where heavy jobs run; look at free disk space before you copy.
+10. **Start heavy jobs on few cores; a temperature guard is only the second net.**
+    Why: a processor went from 70 to 89 degrees in 5 s, too fast for any guard. (*measured*)
+    Check: two to six cores for each job, a guard well below the limit.
+
+## Tools and pipeline
+
+11. **Build the smallest bench that shows the fault.**
+    Why: a flat strip in an empty level took 15 s instead of 20 minutes, a picture without light 1 minute instead of 25. (*measured*)
+    Check: one round takes under a minute before you start tuning.
+12. **Fail the round on every "missing" line.**
+    Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. (*measured*, came back)
+    Check: every name in the code exists in the project; 0 "missing" lines.
+13. **Compare the dates of source and game copy before every build, and ship code and data with one command.**
+    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. (*measured*, came back twice)
+    Check: no source newer than its copy; code and data print one version.
+14. **Print a count and stop at zero.**
+    Why: a script reported "True" for a walk map that was empty, so the game built it again at every start. (*measured*)
+    Check: the number of built things, with the expected number beside it.
+15. **Compare each generated build with the last one, item by item.**
+    Why: a generator can move thousands of things. A comparison proved that one lamp changed and nothing else. (*measured*)
+    Check: only the intended items differ.
+16. **Run every user of a shared script after you change it.**
+    Why: a repair for one model broke another model's script. Building all again showed eight of nine identical in every point. (*measured*)
+    Check: old and new output of every user; the difference is 0 except where you meant it.
+17. **Run formulas and shader text outside the engine first.**
+    Why: 38 shader texts compiled in a small stand-in. It caught a missing input that would have turned most models grey. (*measured*)
+    Check: the preview and the real formula agree; 0 compile errors.
+18. **Read the odd number in a tool's log.**
+    Why: a cutting tool painted the wrong area on 2 of 13 models, unnoticed for a day. Its log had said 22.6 for one and 4 to 9 for the others. (*measured*)
+    Check: the script marks values far from the family's middle.
+19. **Build the unchanged version first on a new machine.**
+    Why: another system changed line ends and rounding, and whole numbers were 32 bit there and overflowed without a word. (*measured*)
+    Check: old and new machine give the same output before you change anything.
+20. **Count memory for each asset you open in a batch job.**
+    Why: nine detailed characters opened in one run used 32 GB; all scenes checked at once took 5.4 GB; a forgotten server held 8. (*measured*)
+    Check: two or three heavy assets for each start; print free memory before each job.
+21. **Never name a script like a standard module.**
+    Why: a library imported the file by accident, ran it, and it overwrote another helper's model. (*seen*)
+    Check: look for the name in the standard library before you save.
+22. **Ask an image AI for one mood picture of the screen, then for part sheets in that style.**
+    Why: front view, flat light, plain background and wide gaps let a script cut the parts out. Sheets with four views were enough for eight models. (*measured*)
+    Check: the cutting script finds the expected number of parts.

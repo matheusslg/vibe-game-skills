@@ -1,0 +1,46 @@
+# Unreal: traps with a check
+
+Measured with 5.8 and 5.9. Test again in your version; names of settings change.
+
+## Speed and crashes
+
+| what you see | why | check or cure |
+|---|---|---|
+| Crash on the first frames, not always | async compute with some cards and drivers: 3 of 7 starts, 0 of 44 after `r.RDG.AsyncCompute=0` | count 20 starts before and after |
+| Crash after about a minute in the menu | memory is cleaned about every 60 s; a picture in a Slate brush is not held by the engine | leave the menu alone for 3 minutes; hold such pictures with `TStrongObjectPtr` |
+| Crash that moves around inside the engine | your own code damaged memory earlier | compare several reports, search for your own function names |
+| Two runtime pictures show the same content, then a crash | `UTexture2D::CreateTransient` twice with one name rebuilds the first | leave the name out |
+| Stutter in the first seconds of every start | walk map was empty and is built again (4 s at 15 fps) | print the number of built tiles; 0 stops the build |
+| Stutter only in hidden or remote windows | nothing paces the game there | judge on a real screen |
+| Slow with one far, large light (sun, moon) | shadow sharpness: `r.Shadow.Virtual.ResolutionLodBiasDirectional` from -1.5 to -0.5 gave about 18% | same view, two pictures |
+| MegaLights seems to do nothing | needs `r.RayTracing=True`, says so only in red text on the screen | switch on before the first big import: all shaders are built again |
+
+## Light and picture
+
+| what you see | why | check or cure |
+|---|---|---|
+| No shadows although lamps cast them | light source radius of 60 to 70 cm | 10 cm: shadows at once, same speed |
+| Dark smudges with one straight edge | old pieces in the shadow cache | `r.Shadow.Virtual.Cache=0` (cost about 5%) |
+| Thin details (grass, hair, ropes) break up into dots | thinner than 1 pixel after upscaling | at least 2 pixels of the *render* size, dimmed by true width / drawn width |
+| Decals lie on their side | width runs along their Z axis | test with a decal that has writing on it |
+| Dashes along seams on Nanite models | texture detail guessed in a custom node | pass `DDX`/`DDY`, sample with gradients |
+| Blank or grey surfaces in a test picture | materials still loading | judge the second picture, some seconds later |
+| `? :` between vectors does not compile | shader language | `select(condition, a, b)` |
+
+## People and movement
+
+| what you see | why | check or cure |
+|---|---|---|
+| Computer players glide | stock walk needs acceleration, path following has none | `bUseAccelerationForPaths`; measure that feet move when the body does |
+| A chaser never catches anybody | path following brakes at the end, which is where the player just was | `SetFixedBrakingDistance(20)` while chasing |
+| People stand stiff with arms out | a clip is missing; the log only whispers | fail the round on every "missing" line |
+| Rooms nobody can enter | walk map cells too coarse: 19 cm cells closed openings up to 1.10 m | about 5 cm; ask for a whole path from the start to the room |
+| Out of memory while making digital humans | every opened one stays in memory: nine used 32 GB | one or two per start, print free memory |
+
+## Scripts and builds
+
+- `-ExecCmds="r.X 0"` needs its quotes, or the game gets a name without a value. Read the value back in the log.
+- A Python script in the editor gets no next frame. Something you just placed may not be known yet (walk areas: tick the navigation system once before you build).
+- A commandlet dies on functions that end with a pop-up. Run these in the full editor with `-RenderOffscreen` and quit at the end.
+- Give players the Shipping build. The developer build opens a network port and the system firewall asks about it.
+- Check the version list of every plugin and asset pack **before** planning with it. Many stop two or three versions behind.

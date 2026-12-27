@@ -1,0 +1,65 @@
+# Changelog
+
+What changed, why, and what it is based on.
+
+## 2026-12-26
+
+**Added:** pages with lessons for eight skills (`references/lessons.md`) and one page for sound (`build-game-assets/references/sound.md`): 128 lessons, at most 25 on a page, each with its reason and a check.
+
+**Why:** the skills say what to do; these pages show what happened to those who did not, with the number.
+
+**Based on:** our own work with AI agents. Treat every number as coming from a single game: a starting point, not a law. Each lesson says whether it was measured, simulated, only seen, or taken from a source.
+
+**Not proven:** no lesson has been tested on an agent yet, with it against without it. Each page says so at the top.
+
+**Added:** pages for twelve kinds of game and one for all games (`start-a-game/references/kinds/`), with 154 numbers that have a source: 129 from developers, papers or guidelines, 25 from press, reports or fan wikis. *Why:* a first number from a finished game is better than a random one. Where nobody published a number, the page says so.
+
+**Made clearer:** the "40 seconds between sights" row for open worlds now says that it is reported: a developer said it in a video interview, which we have not seen ourselves. The source is still one article, label `P`.
+
+**Changed:** `lessons.py add` compares a new rule only with other rules. *Why:* it called 6 of 133 lessons "known already" that were not; now 0. It still found 65 of 69 lightly reworded repeats (68 before); a freely worded one is missed more often, so use `find` first.
+
+**Added:** `lessons.py tested` marks a lesson only if an agent did better with it than without it. All others show as "untested".
+
+**Fixed:** `listen.py` took messages of helpers for words of the person (5 of 5 in one round). It now leaves them out.
+
+**Changed:** `sheet.py` stops if files with different names show the same picture. *Why:* seven test pictures with seven names had shown only two poses. It compares the picture, not the file, because render programs write the time into the file: among 400 renders a comparison of files would have missed 17 of 22 groups. One different pixel already counts as a different picture.
+
+**Changed:** `measure-first`, "too dark": with people in the picture, faces, hands and their edge against the background are measured by themselves. *Why:* a picture had an average brightness of 8%, and a light from the front was planned; the faces were already at 23 to 48%.
+
+**Changed:** `match-the-look`, "nearly black area too high": measure the faces before adding fill light. *Why:* the same case. By calculation the front light would have pushed the faces to 60% and more. Light from behind instead has not been seen in a running game yet.
+
+**Changed:** `build-game-assets` names plants among the things to look for as a professional asset first. *Why:* a person rejected bushes built by script from one scan, and flat lawns, by eye.
+
+**Added:** a row "Known by heart" with the source of each in the plan template. *Why:* the rule "look for a professional asset first" was known, and the mistake still came back.
+
+**Added:** a section "State of the builds" in the plan template, and a sentence about it in rule 6 of `split-game-work`: one file, one keeper, what is in which build and what is frozen until when. *Why:* messages between helpers crossed three times within 12 minutes, and two files were reported as missing that were already there. With the file in use, messages crossed two more times in 1 h 45, and one helper started a job 2 to 3 minutes after the order to stop; so it is also read right before every heavy job. That this is enough is not shown yet.
+
+**Changed:** `split-game-work`, rule 4: the script that starts heavy jobs reads the state file itself. *Why:* the rule to read it was missed twice within an hour. One helper's scripts refuse now, and that was tested; whether it holds for all is not shown yet.
+
+**Added:** a row in the table of runs in `robot-playtest`: every use that opens a fixed view, from where a person would stand. *Why:* at a keypad the player's own back filled the picture. An earlier test had passed because the robot stood elsewhere.
+
+**Changed:** `measure-first`, lesson 10: after an import or a rebuild of materials the scene is played in two starts. *Why:* an object stayed completely black for more than 6 seconds of a film and was right in the second start of the same build. Two pictures some seconds apart would both have shown the fault.
+
+**Added:** a first line under "What the robot cannot see" in `robot-playtest`: whether a thing can be seen at all. *Why:* clues that a mission depends on had never been visible in the game, and the robot passed that mission every time, because it finds them by position.
+
+**Changed:** `playlog.py` also fails on "Default Material will be used". *Why:* six posters hung in a city as grey default material, and the log had said so. The tool would have caught that line only because it also contains the word "missing"; the same warning without that word passed as green in a small test log.
+
+**Added:** `playlog.py --expect TEXT`, as often as you like: red if a text is not in the log. *Why:* a run was started with the switch for the other ending and played the usual one, with exit code 0 and seven good pictures; from that starting point the switch did nothing. An empty text is red too, because an empty variable in a script would otherwise check nothing.
+
+**Fixed:** six of the ten small scripts passed over a switch they did not know: `playlog.py`, `starts.py`, `listen.py`, `lessons.py`, `ab.py` and `targets.py history`. They refuse it now. *Why:* on a log of build 12, `playlog.py --version=13` was green, because only `--version 13` was understood. The other four already stopped with an error.
+
+**Added:** a sentence about `--expect` in `robot-playtest`. *Why:* a switch that nobody reads about is not used.
+
+**Added:** a line in `robot-playtest`, "What the robot cannot see": whether a thing is drawn where it really is. *Why:* dirt on a floor was drawn a quarter turn away from the cells the tool cleans. In a simulation only 43% of the real dirt lay under dirt that could be seen. No run of the robot noticed it, because it aims by the cells.
+
+**Added:** a row in the table of runs in `robot-playtest`: every cutscene and every action of the hands as a recording. *Why:* one evening with recordings showed four faults that nobody had noticed in pictures taken every 6 seconds, among them a body that came down from the ceiling and a tool held the wrong way round.
+
+**Added:** `match-the-look/references/words.md`: 21 rows from what one sees ("the car floats") to the word, the request, the check and the cost; four of them for 2D. `match-the-look` step 5 points there. *Why:* the skill said in which order to repair a picture, but not what the missing thing is called.
+
+**Added:** in step 5: placeholder models first, every effect as a switch in the running game, and "too strong is a fault as well". *Why:* in three demonstration videos about such words, models or landscapes changed as well under the name of an effect, and one light effect looked like two clouds.
+
+**Tested:** the same request ("my snow level looks like white paper") to fresh agents, 12 points fixed beforehand. Two runs without the text: 4.5 and 5. Two with it: 11.5 and 12. Without it nobody replaced the models first, asked for a switch for every effect or for its cost switched on and off. The text also did harm: one of the two took a frozen lake for open water, because the row said so. Repaired; one more run: 12, lake frozen. A 2D request, one run each: 7.5 and 8 of 8, so the 2D rows have not been shown to help.
+
+**Not proven:** only the written work orders were judged, no picture and no game. The points were written and given by the author of the text, and six of them ask for the word itself; the other six alone give 2 and 2 without the text, 5.5 and 6 with it. Five runs with snow and two with 2D are few. Sizes and costs in the table are first guesses. The effects and their limits were checked in the documentation of Godot, Unreal, Unity or three.js; the page has the links and names what is only our own advice. After the last run only two costs (contact shade and screen-space reflection, both too low before) and the notes on sources changed.
+
+**Fixed:** `lessons.py add` takes `--force 1` again, with a line in the self-test. *Why:* when the scripts learned to refuse unknown switches, this one was forgotten: the tool recommended it for a lesson that only looks known, and then refused it.

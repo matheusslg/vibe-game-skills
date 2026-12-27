@@ -1,0 +1,9 @@
+{
+  "name": "vibe-game",
+  "version": "0.1.0",
+  "description": "Build better games with AI agents: numbers instead of adjectives, a robot that plays every build, and a loop that turns each mistake into a check.",
+  "license": "MIT",
+  "author": {
+    "name": "vibe-game-skills contributors"
+  }
+}

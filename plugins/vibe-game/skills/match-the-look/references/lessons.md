@@ -1,0 +1,45 @@
+# Lessons: look and light
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+1. **Compare your picture with a target picture in numbers before you change a light.**
+   Why: "too hard and too warm" became colour strength 20 against 11, nearly black area 9% against 1.7%, cold colour in one area 0.1% against 3.9%: a list in order. (*measured*)
+   Check: the same script on both pictures; ignore differences under about 15%.
+2. **Touch global saturation last.**
+   Why: the slider reached the number and turned the strongest colours grey. Paler light sources, softer contrast and lighter shadows brought colour strength from 20 to 11.5 with those colours alive. (*measured* on screenshots)
+   Check: the strongest colours keep their strength while the average falls.
+3. **Make the light source smaller when shadows are missing.**
+   Why: a source radius of 60 to 70 cm blurs every shadow away. At 10 cm, things and people cast shadows, at the same frame rate. (*measured*)
+   Check: put one person beside the lamp; a shadow with an edge appears.
+4. **Read the exposure and the light on a face before you touch a lamp.**
+   Why: a face burnt out at 182 to 198 of 255. The face lamp gave nothing; automatic exposure had opened up, because the rest of the picture was dark. (*measured*)
+   Check: write exposure and light into the log for each shot.
+5. **Put dirt, cracks, patches and small loose things into the first test of a place.**
+   Why: clean surfaces look unreal however good the large shapes are. Fine detail measured 3.4 against 5.5 in the target. (*measured*)
+   Check: fine detail near the target in the same script; look from far, from the middle and from 1 m. For example leaves on a forest floor, or scratches in a spaceship corridor.
+6. **Let a lamp shine in a cone, not as a glowing ball.**
+   Why: cones gave pools of light, darker walls and about 15% more frames per second. (*measured*)
+   Check: the same view before and after, inside one run. For example the lanterns of a mine.
+7. **Measure the brightness of your reference, its middle value and its share of bright spots, and aim for both.**
+   Why: moods lie far apart. Bright, from the look page [bright arcade](../../start-a-game/references/looks/bright-arcade.md): middle 118 and 142 of 255, with 9 and 13% of the picture above 200. Dark, from compressed pictures: middle 14 to 43, about 1% above 200. (*measured*)
+   Check: both values on your own screenshots, against your own reference.
+8. **Vary repeated details in groups, not one by one.**
+   Why: with 42% of the copies varied at random it read as noise; with 20 to 25% in groups it did not. (*measured*)
+   Check: count them in each group; copies of a group differ. For example flowers in a meadow.
+9. **Give each shot one soft light for the face, stronger for darker skin.**
+   Why: the light of the place left faces black; one more lamp lifted a face from 54 to 82 of 255. Skin that returned half as much light (0.28 against 0.55) needed twice the light. (*measured*)
+   Check: face between 60 and 110 of 255, the surroundings unchanged.
+10. **Let particles take their light from the place they are in.**
+    Why: particles with their own lamps, without shadows, looked pasted on. Lit from the picture around them, the brightest fell from 66 to 7 of 255. (*measured*)
+    Check: brightness of a particle divided by that of the surface beside it: about 0.6 to 1.1, not 15 to 25. For example dust in a cave, or bubbles under water.
+11. **Give every "never brighter than ..." rule a floor.**
+    Why: "never brighter than its background" cured a glow and made the effect invisible in the darkest places. A low floor brought it back: 19 to 23 grey steps over a background of 12 to 15. (*measured*)
+    Check: look at the effect in the darkest and in the brightest place of the game.
+12. **Draw nothing thinner than 2 pixels of the layer it is drawn in.**
+    Why: details meant to be 1.25 pixels wide came out at 0.62, because their layer ran at 67% size, and broke up into dots. (*measured*)
+    Check: read size and view angle from the view itself; dim by true width divided by drawn width. For example grass, hair, ropes.
+13. **Raise contrast on brightness, never by squaring each colour.**
+    Why: warm light (1, 0.6, 0.3) squared is (1, 0.36, 0.09): every warm light turned red. (*measured*)
+    Check: the hue is the same before and after. Multiply the colour by a factor made from its brightness.
