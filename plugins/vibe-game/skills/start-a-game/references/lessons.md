@@ -28,3 +28,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 8. **Check the name in the stores first, and plan the dates backwards from the release.**
    Why: a first name was already taken. Steam asks [100 dollars for each game](https://partner.steamgames.com/doc/gettingstarted/appfee), a [public page for at least two weeks](https://partner.steamgames.com/doc/store/releasing) and, for your first few games, [21 days between fee and release](https://partner.steamgames.com/doc/gettingstarted/onboarding).
    Check: search the name in every store you plan for; read the rules again before you pay.
+9. **Write each word that carries the plan with its meaning in one line, and let the person confirm it.**
+   Why: a plan was divided into eight chapters, one for each place. The person had meant a whole mission with many places, so all eight were parts of one chapter, and the plan was written again. Nothing had been built from it yet. (*seen* once)
+   Check: chapter, mission, level, world, day: one sentence for each that the plan uses, in the person's own words, and a yes to it before the first list is made.

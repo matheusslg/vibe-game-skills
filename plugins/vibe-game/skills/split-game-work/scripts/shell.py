@@ -6,6 +6,7 @@
 A line that is right as it is gets a comment at its end:  # ok: why . These lines are counted.
 Not seen: code inside quotes or a here-document (what ssh runs elsewhere), a function that asks a question, a pattern with ^ in only one of its halves. shellcheck finds many other things, but does not read zsh."""
 import json, os, re, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 FINE = re.compile(r"(echo|printf|print|:|true|test|\[\[?|\(\(|exit|return|break|continue|local|export|shift|set)(\s|$)|grep\s+-\w*q|command\s+-v|[A-Za-z_]\w*\+?=(?![^\s]*(\$\(|`))\S*\s*$")
 ASKS = re.compile(r"(test|\[\[?|\(\(|command\s+-v|type|which|cmp|diff|pgrep)(\s|$|_)|grep\s+(-\w+\s+)*-\w*q")

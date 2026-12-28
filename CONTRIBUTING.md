@@ -11,6 +11,6 @@
 3. Run it at least three times without and three times with the change, and put the output of `evals/grade.py` for both into the pull request (not the result files: they contain paths of your computer). Also run the other tasks: none may get worse.
 4. Skills stay under 120 lines. Something new comes in, something weaker goes out.
 
-**A tool.** One file, standard Python (numpy and Pillow at most), `--test` runs its own check, `--json` prints flat numbers, exit code 1 when something is wrong.
+**A tool.** One file, standard Python (numpy and Pillow at most), `--test` runs its own check, `--json` prints flat numbers, exit code 1 when something is wrong. `--help` and `-h` print its first lines and end with 0. No argument prints them too, but ends with 1: a script that passes an empty list must not turn green. `python3 check.py` tests this for all tools.
 
 **Never:** names of unpublished games, people, firms or computers; text copied from other libraries or books; models, pictures or sounds without a licence that allows it.

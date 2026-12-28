@@ -7,6 +7,7 @@ The game writes one line for each event, anywhere in a line:
 Lines may begin with a time in seconds, "[123.4]", so that the length of each step is known. --version V: a log that another build wrote is red.
 --expect TEXT (as often as you like): red if no line contains TEXT. Name what the game writes when the variant you ordered really runs, not the switch itself: a log may repeat its own start line."""
 import json, re, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 L = re.compile(r"(?:^\[(\d+(?:\.\d+)?)\])?.*?\bROBOT (START|STEP|DONE|END|SKIP|FORCED|TELEPORT|STUCK)\b\s*(\S*)\s*(.*)"); 
 BAD = re.compile(r"\b(fatal|assert(ion)? failed|missing|traceback|segmentation fault|core dumped|panicked|default material will be used)\b|\berror\s*:|\bscript error\b|(?-i:[a-z]Error\b|\bERROR\b|\bSIG(SEGV|ABRT|BUS|ILL)\b)|\berror [A-Z]+\d+\b|\bsignal \d+ caught\b|(?<!the )\b\w*exception\b", re.I)
 NONE = re.compile(r"\b(no|without( any)?)\s+(\w+\s+)?(missing|fatal|errors?|exceptions?)\b|\b0\s+(\w+\s+)?(missing \w+s|fatal \w+s|errors|exceptions)\b|\b(missing|errors?|exceptions?)( \w+)?\s*[:=]\s*(0|none)\b", re.I)

@@ -3,6 +3,7 @@
 With --target: target, ours, the difference, and the largest differences first. Pictures without menus or text on them, the same kind of place in both.
 Trust large differences; one target picture proves little below 15 %. The numbers show the direction, the eye decides."""
 import json, os, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()      # before numpy is asked for
 import numpy as np
 from PIL import Image
 HUES = [("red", 335, 18), ("orange", 18, 40), ("yellow", 40, 65), ("green", 65, 140), ("mint", 140, 175), ("teal", 175, 215), ("blue", 215, 260), ("violet_pink", 260, 335)]

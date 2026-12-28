@@ -3,6 +3,7 @@
 A start counts as good if the program ends with 0, or prints the ok text (then it is stopped). Without an ok text a time-out counts as bad: a frozen game also "does not crash".
 The counter is tested on two fake games, one that crashes and one that freezes, before the real one runs."""
 import json, os, shutil, signal, subprocess, sys, tempfile, time
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 def stop(p):
     """The game AND everything it started: many games begin with a small launcher that is gone long before."""

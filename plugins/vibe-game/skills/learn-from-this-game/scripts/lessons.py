@@ -10,6 +10,7 @@
   export FILE.md [ID ...]                          lessons for a public library; refuses private things (words to refuse: ~/.game-lessons/private.txt, one a line)
 A lesson has a number in WHY or CHECK, or says --from seen."""
 import json, os, re, sys, time
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 BOOK = os.path.abspath(os.path.expanduser(os.environ.get("GAME_LESSONS", "~/.game-lessons/lessons.jsonl"))); KEEP = os.path.expanduser("~/.game-lessons/private.txt")      # never beside a book inside a project: it would be committed
 PRIVATE = [(r"[\w.+-]+@[\w-]+\.\w+", "e-mail address"), (r"(/Users/|/home/|/Volumes/|~/|\b[A-Za-z]:[\\/])\S+", "path on a computer"), (r"(?i)\b(password|passwd|secret|token)\s*=\s*\S+", "password"), (r"\b\d{1,3}(\.\d{1,3}){3}\b", "network address"), (r"\b[\w-]+\.(local|internal|ts\.net)\b", "computer name"), (r"\b(gh[pousr]_|github_pat_|sk-|AKIA|AIza|xox[a-z]-)[\w-]{8,}|-----BEGIN [A-Z ]*PRIVATE KEY-----", "key")]
 words = lambda s, n=4: {w[:6] for w in re.findall(r"[a-z0-9]{%d,}" % n, s.lower())} - {*"a an the is are was be been do does did of to in on at by as or and no not if so it its we you he she they i me my our your for from can has had have but out off up all any how why who what one two per than then".split(), "with", "that", "this", "from", "when", "never", "always", "before", "after", "every", "must", "than", "have", "into"}

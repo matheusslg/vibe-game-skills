@@ -6,6 +6,7 @@ flipped     the same for edges between a face that looks out and one that looks 
 loose       tiny pieces that float beside the model
 It cannot judge shape or beauty: look at the model from front, back, both sides, above and below as well. A model made of open sheets on purpose (leaves, cloth) fails "holes": say so in your notes."""
 import json, os, struct, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()      # before numpy is asked for
 import numpy as np
 LIMIT = {"inside_out": .5, "holes": 1.0, "flipped": .1, "loose": 25}
 

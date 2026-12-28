@@ -49,3 +49,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 15. **Let what spreads grow while the camera looks at it.**
     Why: a pool of liquid was there at once and whole. Then the camera looked at it for 5.6 s, and nothing changed. (*seen* once; the repair is written, not run)
     Check: at the first moment there is only what flies. The rest grows for as long as the shot lasts, and what stays behind comes in under a cut. For example spilled paint, a fire or fog.
+16. **Draw a changed screen over a real picture of the running game before you build it.**
+    Why: a short script put the new texts and buttons on a screenshot, in minutes and without a build. Two mistakes showed at once: a text lay over a face, and one line was not in the approved script. (*seen* once; the screen itself is not built yet)
+    Check: one picture for each state of the screen (choice, wrong, right), at full size and on the real background, and the person's yes before the first line of code.
