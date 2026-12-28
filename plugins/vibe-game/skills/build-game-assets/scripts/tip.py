@@ -6,6 +6,7 @@ The second is the moment of the hit. Measure the END of the tool in the finished
 A target worked out from the same clip shows only that the game plays the clip in the right place, not that the clip touches: take the target from the other body.
 --expect CLIP (as often as you like): red if no line measures this clip. A clip that nobody measured is the usual reason why a miss is seen late."""
 import json, math, re, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 LINE = re.compile(r"\bTIP\s+(\S+)((?:\s+\S+){7})(?=\s|$)")
 

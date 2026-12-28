@@ -4,6 +4,7 @@ targets.py history targets.json [name] : how each number moved over the rounds
 targets.json: {"targets": [{"name": "jump.delay_ms", "max": 50, "from": "source" | "measured" | "guess" | "choice", "how": "node measure_jump.js", "why": "..."}]}   use min, max or both
 numbers.json: a flat list {"jump.delay_ms": 33}. Every tool in this library prints it with --json. Rounds are kept in <targets>.history.jsonl beside the targets."""
 import json, math, os, sys, time
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 def verdict(t, v):
     if v is None: return "NOT MEASURED"

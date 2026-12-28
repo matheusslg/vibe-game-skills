@@ -3,6 +3,7 @@
 run.csv: one line per frame, "arm,ms" with arm off or on (other columns are ignored). Switch at least 8 times, better 16 to 30, 2 to 4 s each, and begin some rounds with "on", others with "off".
 The first fifth of each stretch is thrown away (things settle). Prints the difference with its uncertainty (95 %), or says that none can be shown. Two separate runs are refused: they differ by more than the thing you test."""
 import csv, json, random, statistics as st, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 T95 = {1: 12.71, 2: 4.30, 3: 3.18, 4: 2.78, 5: 2.57, 6: 2.45, 7: 2.36, 8: 2.31, 9: 2.26}      # few pairs know little: Student's t, not "twice the error"
 

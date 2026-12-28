@@ -5,6 +5,7 @@ at = the middle of the part, z up, ground at z = 0. "on" = what holds it. "insid
 Reports: outside its box, below the ground, not touching what holds it, held by nothing, two parts in the same place.
 Boxes only, not turned: give a slanted part the box around it and list its neighbours in "into"."""
 import json, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()
 
 def problems(d):
     try: json.dumps(d, allow_nan=False)

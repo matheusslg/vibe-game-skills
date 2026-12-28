@@ -3,6 +3,7 @@
 Keep each picture at least 600 px wide on the sheet and open the worst ones at full size: small sheets hide floating objects, wrong shadows and unreadable text.
 Stops if two files with different names show exactly the same picture: then one of the things you wanted to see was never drawn."""
 import hashlib, os, sys
+if __name__ == "__main__" and sys.argv[1:2] in (["-h"], ["--help"]): print(__doc__); sys.exit()      # before numpy is asked for
 from PIL import Image, ImageDraw
 
 def main(a):

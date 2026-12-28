@@ -26,7 +26,7 @@ Claude Code:
 
 Other agents that read `SKILL.md` folders (the [Agent Skills](https://agentskills.io) format): copy the folders from `plugins/vibe-game/skills/` to the place your agent reads.
 
-The tools need Python 3; the ones for pictures and models also numpy and Pillow. Nothing is sent anywhere.
+The tools need Python 3; the ones for pictures and models also numpy and Pillow. Each one explains itself with `--help`. Nothing is sent anywhere.
 
 ## Start
 

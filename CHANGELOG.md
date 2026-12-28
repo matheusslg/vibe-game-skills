@@ -152,3 +152,22 @@ What changed, why, and what it is based on.
 **No skill was changed.**
 
 **Not proven:** no lesson has been tested on an agent. Only calculated so far: the robot's new way at the corner, the help along the line, the change between three clips that overlap, and the hand-over of a thing. The rehearsal ran on files; no real voice has been recorded yet.
+
+## 2026-12-28
+
+**Added:** `--help` and `-h` for all 12 tools: they print the first lines of the tool and end with 0, also where numpy and Pillow are missing. *Why:* people who find a tool type that first. Three tools answered with a Python error and one with "only .glb and .obj". No argument prints the same lines and still ends with 1, on purpose: a script that passes an empty list must not turn green.
+
+**Added:** `check.py`, one check over all tools: help, no argument, and each tool's own `--test`. Before the change 0 of 12 tools passed it, now 12 of 12.
+
+**Added:** six lessons from one game. `robot-playtest` 22: test the player who does nothing and the one who does not know the answer. `measure-first` 21: save test pictures without compression. `write-game-scenes` 15: show the claim and let the player choose what the hero says. `match-the-look` 16: draw a changed screen over a real picture first. `start-a-game` 9: confirm the words that carry the plan. Sound 13: one fixed gain and a limiter instead of an automatic leveller.
+
+**Moved:** "Prove that every upgrade changes a number" from `write-game-scenes` 15 to `tune-game-feel` 17, where it fits better. No lesson was dropped.
+
+**Changed:** eight lessons.
+- Results from the running game: the robot's new way along the edge works, 4 of 4 edges and 0 alarms instead of 18 (`robot-playtest` 21), and the alarm stayed silent on that good run (`robot-playtest` 19).
+- Corrected: a mark on a cover belongs where the tool goes through it, not at the tool's end (`build-game-assets` 14). The lesson had read as if target, end and mark should be one place.
+- New cases or sharper checks: `measure-first` 2 and 18, `write-game-scenes` 1, 3 and 4.
+
+**No skill was changed.**
+
+**Not proven:** no lesson has been tested on an agent. Only drawn or planned so far: the new form of the talk in `write-game-scenes` 15 and the test for a prompt within 3 s in `robot-playtest` 22. What a person does not understand comes from one player.

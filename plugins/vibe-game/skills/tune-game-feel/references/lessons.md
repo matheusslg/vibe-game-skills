@@ -52,3 +52,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 16. **Help a player who walks along something with a thing in the hand, and end the help where the arm ends.**
     Why: after a limit was made tighter, somebody who walked 7 m straight on kept the thing only up to 6 degrees beside the line, before 19. Now the game takes away only the part of the input that leads off the line: softly from 45 cm on, all of it at 62. Up to 30 degrees nobody lost the thing, and walking along the line kept 97% of its speed. From 60 degrees on it lets go as before, because that player means it. Somebody who takes the thing while already walking off can still lose it. The first plan ended the help at 100 cm; from 10 degrees on the hand would have been off the thing for more than half of the way. (*simulated* once; nobody has played it yet)
     Check: 5, 10, 20, 30, 60 and 90 degrees, to both sides, at 30 and at 144 pictures a second: kept up to 30, gone from 60. A player who stands is not moved. Print the gap between hand and thing. Calculate the next number you would try at the same time.
+17. **Prove that every upgrade changes a number.**
+    Why: an upgrade was sold for 300 and no code ever read it. A reader of the code found it, no test had. (*measured*)
+    Check: the value before and after each purchase; equal values fail.

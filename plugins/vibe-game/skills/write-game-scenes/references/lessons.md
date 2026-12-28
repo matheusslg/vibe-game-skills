@@ -5,17 +5,17 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
 1. **Ask of every scene: why is this person here, who told them, and why does nobody act on what they know?**
-   Why: these questions found four gaps. A separate reader found 12 in other scenes, while all tests were green. It came back: a passer-by came for a chat right after something alarming that they must have seen, and the person who watched the film asked why they did not call for help. (*measured*)
-   Check: a table with one row for each scene and no empty answer, also for people who only pass by.
+   Why: these questions found four gaps. A separate reader found 12 in other scenes, while all tests were green. It came back: a passer-by came for a chat right after something alarming that they must have seen, and the person who watched the film asked why they did not call for help. (*measured*) Later the hero got another job, late in the project. The same questions, asked of everything that hung on the old one, found four holes, among them two people who now had to know each other. (*seen* once, on paper)
+   Check: a table with one row for each scene and no empty answer, also for people who only pass by. After a late change of who somebody is, search all texts for the words of the old role: lines, tools, clothes, keys, reasons to be there.
 2. **Give each character one want, one secret and one way of talking before you write a line.**
    Why: two people called the first dialogues dull. Polishing the text repaired sentences, never the scene. (*seen*)
    Check: hide the names; a reader can tell who speaks. Start with at most 120 characters a line, four or five lines a talk.
 3. **Add up every second in which the player cannot act.**
-   Why: six panels of 4.5 s cost 27 s, and two talks ran 26.5 and 41 s. After the cut, watching was 15% of the story. (*measured*)
-   Check: no stretch over 60 s without control, no talk over 25 s.
+   Why: six panels of 4.5 s cost 27 s, and two talks ran 26.5 and 41 s. After the cut, watching was 15% of the story. (*measured*) Do not guess the length from the number of words: that said 2 minutes for one scene. A computer voice that read every line, scaled to the pace of a real recording, said up to 3:25. (*simulated* once, no actor has read it yet)
+   Check: no stretch over 60 s without control, no talk over 25 s. Let a computer voice read a scene before you plan its length.
 4. **Let the game save one picture for each shot, and look at all of them.**
-   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*) Another film, with its tests green, showed text across a face and a dark tool in front of a dark wall. (*seen*) Asked for the five moments that look least like a real actor, with second, cause and who can repair it, a colleague came back with five, and three more beside them. (*seen* once)
-   Check: every shot has a picture from the current build, seen at full size, with the text on. For a film ask that question, not "is it good?".
+   Why: five minutes showed a tool held upside down, a burnt face and a back hiding the speaker. The log had no error. (*measured*) Another film, with its tests green, showed text across a face and a dark tool in front of a dark wall. (*seen*) Asked for the five moments that look least like a real actor, with second, cause and who can repair it, a colleague came back with five, and three more beside them. (*seen* once) Two films lay for a day with "0 jumps of the camera" and nobody had looked at them. They showed a pole across the picture for 25 s, two texts on top of each other and a hero who stood still for 6 s. (*seen* once)
+   Check: every shot has a picture from the current build, seen at full size, with the text on. For a film ask that question, not "is it good?". A film counts as a test only when the name of whoever looked at it stands beside it.
 5. **Stop the clock and all enemies while a film runs, and afterwards give back everything the player had.**
    Why: watching cost points, enemies noticed a hero who could not move, and after one scene something the player had been using was gone. (*seen*)
    Check: play and skip each scene; clock, camera, place and everything in use are as before.
@@ -46,9 +46,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 14. **Reset a counter only after its last reader.**
     Why: a step set a counter to zero on entry, so a penalty of 18% was charged even for a perfect run. (*measured*)
     Check: play one perfect run; the grade is perfect.
-15. **Prove that every upgrade changes a number.**
-    Why: an upgrade was sold for 300 and no code ever read it. A reader of the code found it, no test had. (*measured*)
-    Check: the value before and after each purchase; equal values fail.
+15. **When the player answers in a talk, show what was claimed and let them choose what the hero will say.**
+    Why: in one scene the player had to answer false claims with things they had found. The claim stood in a subtitle and was gone. The things were numbers on keys, and what each one proves could be read only with the thing in the hand. A wrong one taught nothing. The first real person had 8 of 11 wrong and called it random. (*measured* once, one person) The new form has only been drawn: the claim stays on the screen, two or three whole sentences to choose from, one press, and a wrong one is answered and struck out. Nobody has played it yet.
+    Check: after the first round somebody who has never seen the scene can say what they are doing. Count the wrong answers in each round: they fall.
 16. **Have everything that a cut shows for the first time ready before the cut: 0.3 s, effects 2 s.**
     Why: started 0.1 s before the cut, a wet floor showed as a pale slab; a tool and a car, made at the cut itself, were missing for one picture. A script found ten such late starts in six films. Small models were coarse for 1 to 3 pictures, until all but the biggest stayed whole in memory. (*measured*; 0.3 and 2 s are our choice, and the ten new starts have not been seen yet)
     Check: a script over all film lines refuses late starts, except for whoever is still in view before the cut. Then look at the first 3 pictures after each cut.
