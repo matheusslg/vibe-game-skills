@@ -8,8 +8,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: three guesses at a stutter failed. One trace named the cause at once: a map was built again at every start, 4 s at 15 pictures per second. (*measured*)
    Check: the trace names a function and its milliseconds before you change anything.
 2. **Prove that size and settings arrived before you compare anything.**
-   Why: three tests of a setting looked the same, because the start script cut the option at a space. Another time saved settings had quietly overruled the picture size. (*measured*) A script had a height for each of 13 figures, and it never took effect: they came out 1 to 15 cm off, and nobody had noticed. (*measured* once)
-   Check: the log prints values, width, height and scale, read from the running game. For a figure or an object, measure the finished one and compare it with the number you asked for.
+   Why: three tests of a setting looked the same, because the start script cut the option at a space. Another time saved settings had quietly overruled the picture size. (*measured*) A script had a height for each of 13 figures, and it never took effect: they came out 1 to 15 cm off, and nobody had noticed. (*measured* once) It came back: switches of an engine were set while the game ran and called useless. The engine ignores that for settings marked read-only, so such a test proves nothing. (*seen* once)
+   Check: the log prints values, width, height and scale, read from the running game. Before you write "it made no difference", read the value back. For a figure or an object, measure the finished one and compare it with the number you asked for.
 3. **Measure a cost inside one run, switching the thing on and off.**
    Why: two separate runs differed by 24 pictures per second in a room where nothing had changed. (*measured*)
    Check: switch every few seconds, change the order, print the uncertainty (95%); inside it, say nothing.
@@ -17,8 +17,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*) Later 17 broken versions of one tool were tried, and its self-test caught all 17. (*measured* once) The other way round, a check ended as an error although nothing was wrong: in Python `sys.exit(bad > 0)` ends with 1 even for "no" when `bad` is a numpy value. (*measured*)
    Check: the planted fault is reported, known bad files fail, a good file passes, and the exit code says the same as the text (`sys.exit(int(bad > 0))`). A new feature gets a switch, and its test has to fail while the feature is off.
 5. **Look at test pictures at full size, and check that they differ.**
-   Why: on small sheets, see-through parts and a floating background went unnoticed for hours. Seven pictures with seven names showed only two poses. (*measured*)
-   Check: one written yes or no for each picture; a script finds identical ones.
+   Why: on small sheets, see-through parts and a floating background went unnoticed for hours. Seven pictures with seven names showed only two poses. (*measured*) A cure for a fault that lasts half a second was called confirmed from single enlarged pictures, and it was none. (*seen* once)
+   Check: one written yes or no for each picture; a script finds identical ones. For a short fault, look at every picture of the first second after the event.
 6. **Write build number and time into every test picture.**
    Why: a repair was judged on two pictures that came from the build before it. (*measured*)
    Check: the number in the picture is the build under test.
@@ -67,3 +67,12 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 21. **Save test pictures without compression, and compress them after the run.**
     Why: a film of 1,850 single pictures took 400 s with .png and at most 140 s with .bmp, start of the game included. The engine (Unreal 5.9) packs each .png in the game's own thread. Meanwhile the graphics card idled at 210 MHz, which looked like a fault of the card and was none. (*measured* once each; whether the .png run waited a moment for its turn is not known)
     Check: the same short film both ways, with the time of each. The price is space on the disk until the film is made: by calculation 6 to 8 MB for each picture of 1920 x 1080, so 11 to 15 GB for 1,850 of them. The script that makes the film has to accept both endings.
+22. **When you join single pictures to a film, keep their numbers and fill each gap with the picture before it.**
+    Why: of 5,400 pictures 30 never arrived, in two films alike. The script numbered the rest anew, so the film became shorter than its sound: a voice came 0.1 s after its words on the screen near the beginning and 0.95 s after them at the end of three minutes. (*measured*, 63 lines in two films) The repair was tried with five small files, not on a long film yet.
+    Check: the script prints how many gaps it has filled, and the film is as long as its last number says. Compare the first and the last spoken line with their words on the screen. Do not stretch the film by one factor: that hides that pictures are missing.
+23. **Before each trial put everything back to the original, changed files too, and change one thing for each film.**
+    Why: one fault of hair had two looks. With its physics on, the hair came half a second late; with the physics off, it stayed behind. One film was made with, the next without, and each "cure" was judged against the wrong picture. So causes were named and taken back several times in one night. With one switch for each film, six suspects were ruled out for good. (*seen* once)
+    Check: a film of the untouched original lies beside each trial: the same seconds, the same camera. The name of a film says the one thing that is different. Before you try a switch in the code, compare the files of the thing itself with their originals.
+24. **When the cause stays hidden after several clean tests, look for a way to build it that does not need the failing part, and write down that the cause is unknown.**
+    Why: six suspects for hair that did not turn with the head were ruled out, one film each. Then the short hair was hung on the bone of the head instead of the skin, which it never had to follow, and in a film of the same scene the fault was gone. What fails inside the engine is still not known. (*seen* once)
+    Check: ask what the failing part is needed for, and who can do without it. Whoever needs it keeps it and is looked at again. The note names what was ruled out, says "cause unknown", and says where the new way has not been tried.

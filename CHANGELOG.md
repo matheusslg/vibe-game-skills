@@ -198,3 +198,17 @@ What changed, why, and what it is based on.
 **Result:** the hair that was missing at some distances is there in the game since the repair (Unreal page, `match-the-look` 17). The first cure for its white back had made it worse from the front.
 
 **No lesson was dropped and no skill was changed.** No lesson has been tested on an agent. For one fault of hair there is no cure yet; its row says what was tried.
+
+## 2026-12-29, second round
+
+**Corrected, our mistake:** `tune-game-feel` 18 said that a test of the line had stopped a lamp from finding things through a shut door. It had not: the line began at the lamp, and the hand was already through the door. The lesson now says where the line has to begin, with the repair that was seen to work.
+
+**Corrected, with a cure now:** the open row about hair on the Unreal page. It named the wrong trigger. The hair stays behind whenever a look-at turns the head, not only after the person was hidden. Short hair that hangs on the head bone instead of the skin stays on the head; the cause inside the engine is still not known, and the row says so.
+
+**Added:** four lessons. `measure-first` 22: joining single pictures to a film without making it shorter than its sound. `measure-first` 23: everything back to the original before each trial, one change for each film. `measure-first` 24: when the cause stays hidden, build it without the failing part and write down that the cause is unknown. `robot-playtest` 25: a script walks through every order of choices and counts the endings.
+
+**Added:** two lines on the Unreal page: settings marked read-only, and a local variable with the name of a class member.
+
+**Changed:** new cases or sharper checks in `measure-first` 2 and 5, `split-game-work` 14 (a list of defaults that is one word in zsh) and `write-game-scenes` 15 (say what a second mistake costs, and turn grey what can no longer be chosen).
+
+**No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.
