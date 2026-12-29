@@ -212,3 +212,17 @@ What changed, why, and what it is based on.
 **Changed:** new cases or sharper checks in `measure-first` 2 and 5, `split-game-work` 14 (a list of defaults that is one word in zsh) and `write-game-scenes` 15 (say what a second mistake costs, and turn grey what can no longer be chosen).
 
 **No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.
+
+## 2026-12-29, third round
+
+**Why this round:** a build had passed all its films and tests, and faults still turned up in places that nobody had looked at.
+
+**Added:** five lessons. `robot-playtest` 15: list every prompt and everybody whom a scene lays, seats or carries, and tick only what a test or a film has shown. `measure-first` 25: look at the thing itself before you write "built" or "repaired". `tune-game-feel` 19: hide the hero's own head while the camera stands right beside it, with two limits. Page about sound, 14: when a line sounds too soft, check first that both its ends are there; 15: make everything anew that came from an old recording.
+
+**Moved:** the switch for flashes from `robot-playtest` 15 to `match-the-look` 19, word for word. *Why:* the page about robots was full, and the switch belongs to the look.
+
+**Added:** three rows on the Unreal page: a page fault whose log names the wrong texture, the cost of hit lighting in the reflections of Lumen, and a face that stays smooth for a second after a cut. The last one is compiled and not seen yet.
+
+**Changed:** new cases or sharper checks in `robot-playtest` 4 (the last whole run starts what the player starts), `measure-first` 15 (how many good runs a rare crash needs) and 18, `split-game-work` 2, 12 (an importer refuses a name it does not know) and 13, `write-game-scenes` 4 and `build-game-assets` 16 (cloth of one trouser leg that hangs on the other).
+
+**No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.

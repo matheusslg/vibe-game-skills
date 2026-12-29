@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: an ending was perfect in the film test and cut off for players, because the step before it had already started the next chapter. Another time a thing from an earlier scene was still alive and would have answered a command meant for a later one; only a reader of the code found it. (*seen*)
    Check: play the last step before each scene; the scene runs its full length.
 4. **Start the game at every step, not only at the first.**
-   Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*) The other way round, a build had passed the film and the test of each step and a reviewer. The first run from the first step to the last, two times 13 minutes, never got on at two places. One was a fault of the robot. The other stopped players too: two people stood talking in a gateway and never moved for a car. (*measured* once)
-   Check: one start for each step after each build, all ends clean, and one run through all steps before a person gets the build. The game refuses a step that it does not know: one start asked for a step of a later version, stood still and looked like a fault.
+   Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*) The other way round, a build had passed the film and the test of each step and a reviewer. The first run from the first step to the last, two times 13 minutes, never got on at two places. One was a fault of the robot. The other stopped players too: two people stood talking in a gateway and never moved for a car. (*measured* once) The next build passed its whole run, but that run had been started with two test switches that the player's shortcut does not have. Started from the copy as the player gets it, one of its three parts ended in a crash of the graphics card. (*measured* once; whether the switches have to do with it is not known)
+   Check: one start for each step after each build, all ends clean, and one run through all steps before a person gets the build. The game refuses a step that it does not know: one start asked for a step of a later version, stood still and looked like a fault. The last whole run starts the copied build itself, with the arguments of the player's shortcut and only what the robot needs beside them.
 5. **Write one small test for each "what if the player ...", with pass or fail per point.**
    Why: robots that do the normal thing never leave the planned way. One such test had 8 points, and one of them could not fail. (*measured*)
    Check: break each point once and see it fail.
@@ -46,9 +46,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 14. **Protect the saved game from "New game" and from test switches.**
     Why: "New game" beside "Continue" erased progress without asking, and test options could write into the player's real save. (*seen*)
     Check: "New game" asks first; tests use their own file.
-15. **Offer a switch for flashes.**
-    Why: full-screen flashes can hurt photosensitive players. (*seen*)
-    Check: with the switch off, no full-screen flash is left.
+15. **List every prompt, and everybody whom a scene lays, seats or carries. Tick only what a test has asked or a film has shown.**
+    Why: somebody who had been laid into a car stood beside it afterwards. An old film, three builds back, showed it already. Tests and films had passed, because nobody had asked "does this person lie?". And the most important prompt of a scene, which lives for one moment at the top of a movement, was in no film and no test: the robot was faster than the prompt. Someone who watched the films as a stranger noticed both. (*seen* once each; the cause of the first is still open)
+    Check: one row for each prompt, with the film and the second in which it can be read; an empty row gets a film made on purpose. The robot writes one line whenever the state of such a person changes: lies, sits, is carried, stands. "Stands" where somebody has to lie is red (ours has printed "lies" so far; we have not seen it turn red yet).
 16. **Let a passing test name the things it counted, not only how many.**
     Why: a test for closed roads passed with "2 streets were closed". Only one was: it had also counted a place that somebody had searched. With the rule switched off the same test was red, as it should be, so that run did not show the wrong count either. The repaired test names both streets. (*measured* once)
     Check: the line of a pass names each thing, so that somebody can compare it with a picture or a map.
