@@ -38,7 +38,15 @@ Known by heart: people, hair, trees, plants, street objects. Source of each (pro
 | download size (MB) | | |
 
 ## 7. The slice
-One piece at final quality: place, people, task, length in minutes. **Gate** in numbers: what must be true before anything else is started.
+One piece: place, people, task, length in minutes. Nothing else is started before gate C.
+
+| gate | what must be true | opened by, date |
+|---|---|---|
+| A. It can be played | the whole slice from start to end in grey boxes, with stand-in bodies and placeholder voices; the robot gets through 3 times without help | |
+| B. It plays well | **you** have played the grey slice with your own hands and said yes to: movement, jump and climb, camera, what the others notice and do, clear goals, waiting, length | |
+| C. It is finished | real models, faces, clothes, light, textures, sound; in numbers: | |
+
+Before gate B there is no work on looks, except one picture or short clip that settles the style:
 
 ## 8. The robot player
 A script that plays the slice from start to end through the same inputs as a person. It writes one log line for each step. **A skipped, forced or teleported step is a failure**, and so is a step that never ends. What it cannot judge (fun, feel, beauty) and who judges that instead.
