@@ -62,27 +62,30 @@ Sound has its own page: [sound.md](sound.md).
 17. **Let every movement clip pass a check of joint limits before it enters the game.**
     Why: a person called self-made movements weird, and nobody could say why. A script that needs 3 s turned every clip into joint angles: 116 of 133 failed, and those recorded from real people all passed. One cause for most: the tool put hand and foot in the right place and never turned upper arm and thigh round their own length, so a knee bent 164 degrees the wrong way. An hour and a half later 83 passed. (*measured* once, on the clips; few of the repaired ones have been seen in the game yet) Joints do not show the way of a hand: three clips passed, and in each a hand went 9 to 17 cm through the figure's own chest, on all 13 bodies, because the tool led it in a straight line. (*measured* once, on the clips)
     Check: clips recorded from real people pass, the clips the person disliked fail. First limits: knee or elbow bent backwards by 10 to 12 degrees, or sideways by 12 to 14. Healthy men bend the knee to 138 and the elbow to 145 ([source](https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html)). Also look for a joint that flips between two neighbouring frames: a first version wanted the fault in two frames in a row and missed a wrist in three clips. A second check compares the hand with the outline of trunk and thighs in every frame.
+18. **After you exchange a body, work out every number again that was fitted to the old one.**
+    Why: a hero got a new body. Their clips came along, but not the numbers in the code that place things in the hand, so these stood 3 to 7 cm beside the fingers. The film had been looked at and its close-ups called excellent. A script that plays the clips on the new body and reads the numbers out of the code found eight places at once; with the new numbers it is green, and in the next film nothing floated beside the hand. (*measured* once) It knows only what somebody wrote into it: three more things were found later, one of them never drawn in the hand at all. (*seen* once)
+    Check: list everything that the body holds, touches or carries, from the code and not from the film. Print the distance for each one on the new body: red with the old numbers, green with the new ones.
 
 ## World
 
-18. **Ask the walk map for a way from the start to every room.**
+19. **Ask the walk map for a way from the start to every room.**
     Why: every test that began inside a room passed, yet the doorways stood 2 m away from the rooms behind them. (*measured*)
     Check: the whole path and not a part of it, after each build of the map. For example to every cell of a castle.
-19. **Choose fine walk-map cells for rooms.**
+20. **Choose fine walk-map cells for rooms.**
     Why: cells of 19 cm closed every opening up to about 1.10 m for a person of 35 cm radius; cells of 4.75 cm opened them. (*measured*)
     Check: the tile size is a whole number of cells, or gaps appear at every seam (10 cm in one case).
-20. **Use named marks from the map file, never coordinates in the code of a level.**
+21. **Use named marks from the map file, never coordinates in the code of a level.**
     Why: every change of the map broke fixed positions. (*seen* several times) Names need marks too: a small map showed the name of the nearest road, and on large private grounds that was the wrong street. (*seen* once)
     Check: after each change of the map, start every step once; it takes minutes. Read the shown address at every place that has one.
-21. **Prove that the player can get away from every place where a scene leaves them.**
+22. **Prove that the player can get away from every place where a scene leaves them.**
     Why: one scene ended where only about half of the needed room was free. One place in 48 was a trap. (*measured*)
     Check: a script prints free and needed room for every such place. For example beside a sleeping dragon.
-22. **Write every entrance into the map data, and treat standing obstacles as walls.**
+23. **Write every entrance into the map data, and treat standing obstacles as walls.**
     Why: 11 of 53 automatic path tests failed. With entrances and obstacles in the data, 298 of 300 arrived. (*simulated*) A walk map that is saved with the level also knows nothing of a wall put up while playing: a robot player pushed against one until the recording ended. (*seen* once) With one known point before and one behind each gap, 12 of 2,500 invented ways failed instead of 759. (*simulated* once)
     Check: enter and leave each area from three directions, and again when everything that can be put up stands. For example the pens of a farm.
-23. **Test scenery as obstacles, and keep it out of the way.**
+24. **Test scenery as obstacles, and keep it out of the way.**
     Why: nobody had noticed that some of it was not solid. The first full count found about 90 pieces too close to something and 144 that reached into a path. (*measured*)
     Check: write down the free space that each kind of path needs; a script reports what reaches into it.
-24. **Scan the ground everywhere, along paths and at random.**
+25. **Scan the ground everywhere, along paths and at random.**
     Why: 35,875 random points and every path in short steps are done by a script after each build; eyes cannot do that. (*measured*)
     Check: 0 holes, and no step higher than the player can climb.
