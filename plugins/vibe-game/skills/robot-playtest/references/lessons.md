@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: an ending was perfect in the film test and cut off for players, because the step before it had already started the next chapter. Another time a thing from an earlier scene was still alive and would have answered a command meant for a later one; only a reader of the code found it. (*seen*)
    Check: play the last step before each scene; the scene runs its full length.
 4. **Start the game at every step, not only at the first.**
-   Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*)
-   Check: one start for each step after each build, all ends clean.
+   Why: twenty perfect starts at step 0 said nothing about step 1. (*measured*) The other way round, a build had passed the film and the test of each step and a reviewer. The first run from the first step to the last, two times 13 minutes, never got on at two places. One was a fault of the robot. The other stopped players too: two people stood talking in a gateway and never moved for a car. (*measured* once)
+   Check: one start for each step after each build, all ends clean, and one run through all steps before a person gets the build. The game refuses a step that it does not know: one start asked for a step of a later version, stood still and looked like a fault.
 5. **Write one small test for each "what if the player ...", with pass or fail per point.**
    Why: robots that do the normal thing never leave the planned way. One such test had 8 points, and one of them could not fail. (*measured*)
    Check: break each point once and see it fail.
@@ -73,3 +73,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 23. **Keep the test of a special case red until the game itself writes that the case happened.**
     Why: a film was to show what happens when the player comes too late. The robot waits on purpose in one step only, and the run had been started one step after it. So the robot was in time, the film looked right, and it was passed. A reader of the code found it. Started one step earlier, the case ran for the first time, and two of its texts were wrong. (*seen* once)
     Check: the line is written where the case begins in the code, never where the switch is read, because a log repeats its own switches. `python3 scripts/playlog.py game.log --expect "<that line>"` is red without it. Run it once without the switch: it has to be red.
+24. **Before a key that has two meanings, let the robot ask for the same state that the game asks for.**
+    Why: the mouse wheel zooms while a camera is at the hero's eye, and at any other moment it changes the tool. The robot turned it while the camera was still on its way up. So the tools changed to and fro, one of them, a lamp, clicked more than a thousand times, and the robot never got on. (*measured* once)
+    Check: list every key with more than one meaning. For each, the robot reads the condition from the game itself, not "I have pressed the other key before". A tool that changes more than a few times within one step is an alarm.
