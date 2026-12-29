@@ -93,7 +93,7 @@ What this does **not** show:
 - `match-the-look`, `split-game-work` and `learn-from-this-game` were not tested in this table, and no single lesson page has been tested yet.
 - Nobody has measured whether the finished games are more fun. Only players can say that.
 
-All eleven tasks are in `plugins/vibe-game/evals/`. To repeat the measurement (it uses your own plan; ours cost about 32 dollars in all):
+These eleven tasks, and one that came later, are in `plugins/vibe-game/evals/`. To repeat the measurement (it uses your own plan; ours cost about 32 dollars in all):
 
 ```
 claude plugin eval plugins/vibe-game --runs 3 --scaffold --allow-tools Bash Write Edit --trust-plugin --keep-temp --no-publish --json result.json

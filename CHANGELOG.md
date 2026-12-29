@@ -266,3 +266,15 @@ What changed, why, and what it is based on.
 **Confirmed since the last rounds:** `match-the-look` 22 and 23: folds that run on over the edge and the painted collar have been seen in the game, and a reviewer accepted both.
 
 **Not proven:** the start at any part for testers and the strip of pictures are written, not used yet. The painted shadows on the old face and the single gate for blinks have not been seen in the game.
+
+## 2026-12-29, seventh round
+
+**Why this round:** the owner of this library asked for a rule about characters: the body is generated apart from the face, and the head is an asset of its own.
+
+**Added:** `build-game-assets/references/character-sheets.md`: a body sheet without a head and a head sheet, with one prompt for each, what to do when the tool draws a head all the same, and a check. Step 1 of the skill leads there.
+
+**Based on:** the way of working of a film maker, linked on the page. Not measured by us on 3D characters yet; the page says so.
+
+**Tested:** a new task, `character-sheets`, three runs with the skill as it was and three with the change (Claude Sonnet 5.6 as agent and as judge). The body is asked for without a head: 0 of 3 before, 3 of 3 after. The head alone from three sides: 3 of 3 both times. One of the three new answers still begins with a picture of the whole person to settle the design. The test shows that an agent follows the rule, not that the characters get better. The other tasks were not run again.
+
+**Changed:** `robot-playtest` 22: the strip of pictures has been used once and found five places that a green log did not show.
