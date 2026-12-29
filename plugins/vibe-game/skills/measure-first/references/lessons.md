@@ -5,7 +5,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
 1. **Take one trace before the second guess.**
-   Why: three guesses at a stutter failed. One trace named the cause at once: a map was built again at every start, 4 s at 15 pictures per second. (*measured*)
+   Why: three guesses at a stutter failed. One trace named the cause at once: a map was built again at every start, 4 s at 15 pictures per second. (*measured*) It came back: each test picture of a model took 25 s. First the job was said to hang, then the number of samples was cut from 48 to 12, and nothing changed. The times of the single steps showed it: the picture took 0.5 s on the graphics card, and cleaning it of noise on four cores of the processor 6 to 25 s. Without the cleaning, with 160 samples, the whole job took 29 s instead of over 200. (*measured* once)
    Check: the trace names a function and its milliseconds before you change anything.
 2. **Prove that size and settings arrived before you compare anything.**
    Why: three tests of a setting looked the same, because the start script cut the option at a space. Another time saved settings had quietly overruled the picture size. (*measured*) A script had a height for each of 13 figures, and it never took effect: they came out 1 to 15 cm off, and nobody had noticed. (*measured* once) It came back: switches of an engine were set while the game ran and called useless. The engine ignores that for settings marked read-only, so such a test proves nothing. (*seen* once)

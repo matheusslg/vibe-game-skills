@@ -50,7 +50,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a pool of liquid was there at once and whole. Then the camera looked at it for 5.6 s, and nothing changed. (*seen* once; the repair is written, not run)
     Check: at the first moment there is only what flies. The rest grows for as long as the shot lasts, and what stays behind comes in under a cut. For example spilled paint, a fire or fog.
 16. **Draw a changed screen over a real picture of the running game before you build it.**
-    Why: a short script put the new texts and buttons on a screenshot, in minutes and without a build. Two mistakes showed at once: a text lay over a face, and one line was not in the approved script. (*seen* once; the screen itself is not built yet)
+    Why: a short script put the new texts and buttons on a screenshot, in minutes and without a build. Two mistakes showed at once: a text lay over a face, and one line was not in the approved script. (*seen* once; the screen itself is not built yet) An idea for a prop was first tried as test pictures of a rough shape. They showed that it looked like something quite different from what was meant, and it was dropped before any of the real work. (*seen* once)
     Check: one picture for each state of the screen (choice, wrong, right), at full size and on the real background, and the person's yes before the first line of code.
 17. **Accept a person first in the view the player has all the time, then in close-up.**
     Why: a new hero was approved on sheets and in close-ups, and there the face is excellent. While playing, the camera is behind them. From there the back of the head was a light, spotted patch, and in one wide shot the person was bald. Nobody had looked from behind, or from that distance. Hair often has a model of its own for each step of distance: here some were empty and others nearly white. The first cure for the white back made a black wig of the hair in front. The one chosen from both sides also held in the game. (*seen* once; for the empty ones see the [Unreal page](../../start-a-game/references/engines/unreal.md))
@@ -61,3 +61,15 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 19. **Offer a switch for flashes.**
     Why: full-screen flashes can hurt photosensitive players. (*seen*)
     Check: with the switch off, no full-screen flash is left.
+20. **Judge a finished shape from every camera the player gets, against the owner's own sentence, and let somebody do it who did not build it.**
+    Why: a wrapping that was to look tight was accepted from close pictures. A reviewer looked at the whole of it from afar and from its end: it lay there like a tablecloth, one side was bare, and the answer was no. An earlier version had met its written plan, four bands, and the owner saw at first sight that it would not hold. Another time the bands were clear in the preview and gone in the light of the game. (*seen* once each)
+    Check: before you build, write down what a stranger is to say at first sight ("that holds"), not only measures. Then one picture from each camera of the scene, the farthest one included, in the light of the game and at the player's resolution. Whoever says yes has not built it.
+21. **Draw folds one by one: each begins, ends, and has one steep and one wide side. Stretched noise looks like wood.**
+    Why: the folds of a clear sheet were drawn along the zero lines of a long, stretched noise. From above they were dense, parallel, endless and white, like wood or agate. Then they were drawn as single folds, only a few of them white, over soft waves 3 to 6 cm wide that catch the lamp. In the next pictures of the game the grain was gone. (*seen* once)
+    Check: follow one line with your finger: it ends. Look at it from straight above, under the lamp of the scene.
+22. **Let folds, dirt and shine run on over every edge and round it.**
+    Why: on the same sheet the folds stopped at the edge of the table, so it looked laid on instead of wound round. (*seen* once; the repair has not been seen yet)
+    Check: one picture along each edge: what is drawn on top goes on at the side. For example snow on a roof, or moss on a stone.
+23. **Paint shade and a seam into pale cloth that lies close to skin.**
+    Why: the inside of a white collar looked like a strip of skin. We think that hardly any other light gets there than what the skin throws back, and white cloth then takes exactly the colour of the skin. (*seen* once; the cause is not measured, the painted collar has not been seen yet)
+    Check: a close picture in the light of the scene: a stranger can say where the skin ends and the cloth begins.
