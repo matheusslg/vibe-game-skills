@@ -203,9 +203,9 @@ What changed, why, and what it is based on.
 
 **Corrected, our mistake:** `tune-game-feel` 18 said that a test of the line had stopped a lamp from finding things through a shut door. It had not: the line began at the lamp, and the hand was already through the door. The lesson now says where the line has to begin, with the repair that was seen to work.
 
-**Corrected:** the open row about hair on the Unreal page. The fault comes without hiding the person too, two more attempts did not help, and four switches that it called useless had been tested in a way that proves nothing.
+**Corrected, with a cure now:** the open row about hair on the Unreal page. It named the wrong trigger. The hair stays behind whenever a look-at turns the head, not only after the person was hidden. Short hair that hangs on the head bone instead of the skin stays on the head; the cause inside the engine is still not known, and the row says so.
 
-**Added:** two lessons. `measure-first` 22: joining single pictures to a film without making it shorter than its sound. `robot-playtest` 25: a script walks through every order of choices and counts the endings.
+**Added:** four lessons. `measure-first` 22: joining single pictures to a film without making it shorter than its sound. `measure-first` 23: everything back to the original before each trial, one change for each film. `measure-first` 24: when the cause stays hidden, build it without the failing part and write down that the cause is unknown. `robot-playtest` 25: a script walks through every order of choices and counts the endings.
 
 **Added:** two lines on the Unreal page: settings marked read-only, and a local variable with the name of a class member.
 
