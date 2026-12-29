@@ -171,3 +171,15 @@ What changed, why, and what it is based on.
 **No skill was changed.**
 
 **Not proven:** no lesson has been tested on an agent. Only drawn or planned so far: the new form of the talk in `write-game-scenes` 15 and the test for a prompt within 3 s in `robot-playtest` 22. What a person does not understand comes from one player.
+
+## 2026-12-28, second round
+
+**Added:** three lessons from the first build with a new hero. `match-the-look` 17: accept a person first in the view the player has all the time. `build-game-assets` 18: after you exchange a body, work out every number again that was fitted to the old one. `robot-playtest` 23: keep the test of a special case red until the game itself writes that the case happened.
+
+**Added:** a row on the Unreal page: why a digital human can be bald at some distances and perfect from near.
+
+**Changed:** three lessons. `write-game-scenes` 8: when a thing has moved, look through every camera that looks at it. `split-game-work` 5: a repair that a later change can undo may run again, and the checks run at the end of the whole chain. `measure-first` 4: a good file has to pass in the exit code too.
+
+**New numbers:** the lessons about the world in `build-game-assets`, 18 to 24, are now 19 to 25. No lesson was dropped, and no skill was changed.
+
+**Not proven:** no lesson has been tested on an agent. The cure for the missing hair was seen in the workshop, not in the game yet.

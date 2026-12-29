@@ -14,8 +14,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: two separate runs differed by 24 pictures per second in a room where nothing had changed. (*measured*)
    Check: switch every few seconds, change the order, print the uncertainty (95%); inside it, say nothing.
 4. **Break something on purpose to prove that a check can fail.**
-   Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*) Later 17 broken versions of one tool were tried, and its self-test caught all 17. (*measured* once)
-   Check: the planted fault is reported, known bad files fail, a good file passes. A new feature gets a switch, and its test has to fail while the feature is off.
+   Why: checks were run first on a copy with one planted error, and on files that people had already rejected. A check that passes these is worthless. (*seen*) Later 17 broken versions of one tool were tried, and its self-test caught all 17. (*measured* once) The other way round, a check ended as an error although nothing was wrong: in Python `sys.exit(bad > 0)` ends with 1 even for "no" when `bad` is a numpy value. (*measured*)
+   Check: the planted fault is reported, known bad files fail, a good file passes, and the exit code says the same as the text (`sys.exit(int(bad > 0))`). A new feature gets a switch, and its test has to fail while the feature is off.
 5. **Look at test pictures at full size, and check that they differ.**
    Why: on small sheets, see-through parts and a floating background went unnoticed for hours. Seven pictures with seven names showed only two poses. (*measured*)
    Check: one written yes or no for each picture; a script finds identical ones.

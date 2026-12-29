@@ -39,6 +39,7 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 | Rooms nobody can enter | walk map cells too coarse: 19 cm cells closed openings up to 1.10 m | about 5 cm; ask for a whole path from the start to the room |
 | Somebody walks into a wall that was put up while playing | the walk map is static and saved with the level, so a modifier on the new wall does nothing (seen once) | set its runtime generation to dynamic and build it again, or give known points before and behind each gap |
 | A picture that holds a number (a time, a height, a mask) shows steps on a soft edge | DXT1 keeps 5 or 6 bits of it (seen once, in a preview outside the engine) | BC7, or no compression; look at a smooth ramp |
+| A digital human (MetaHuman) is bald at some distances and perfect from near | in 5.9 the builder takes the hair meshes out of steps 0, 2, 4 and 6 and leaves these steps switched on (read in its code). Epic's own actor skips them with its LODSync component; a game that takes over only the parts has none. Ours was bald while the head filled 4.3 to 8.5% of the height of the picture | photograph every step at one size, and let the import refuse hair with an empty step. After the repair all eight steps have hair in the workshop (seen once, not in the game yet) |
 | Out of memory while making digital humans | every opened one stays in memory: nine used 32 GB | one or two per start, print free memory |
 
 ## Scripts and builds
