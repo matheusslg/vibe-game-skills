@@ -58,3 +58,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 18. **Put a dark plate behind every text that lies over the moving picture.**
     Why: a yellow hint was easy to read until it stood in front of yellow wallpaper. White subtitles faded on light tiles. No colour of text is safe, because the picture behind it changes. With a dark plate the hints could be read in every room of the next film. (*seen* once)
     Check: one picture for each kind of text over the brightest place, over the darkest and over one in the text's own colour. The contrast is at least 4.5 to 1 ([source](../../start-a-game/references/kinds/shared.md)).
+19. **Offer a switch for flashes.**
+    Why: full-screen flashes can hurt photosensitive players. (*seen*)
+    Check: with the switch off, no full-screen flash is left.
