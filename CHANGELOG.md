@@ -183,3 +183,18 @@ What changed, why, and what it is based on.
 **New numbers:** the lessons about the world in `build-game-assets`, 18 to 24, are now 19 to 25. No lesson was dropped, and no skill was changed.
 
 **Not proven:** no lesson has been tested on an agent. The cure for the missing hair was seen in the workshop, not in the game yet.
+
+## 2026-12-29
+
+**Added:** three lessons. `robot-playtest` 24: before a key that has two meanings, the robot asks for the same state that the game asks for. `match-the-look` 18: a dark plate behind every text that lies over the moving picture. `tune-game-feel` 18: a rule such as "the light falls on it" asks for a free line too.
+
+**Added:** five rows on the Unreal page: small flat things that break up on a table top; a line test that asks too simple a shape; hair that stands beside the head after the person was hidden (open, no cure found); hair that stands out of the head after a jump; clips that are suddenly off after a person was imported again.
+
+**Changed:** new cases or sharper checks.
+- `robot-playtest` 4: one run through all steps before a person gets the build. The first one found two places where every single test had been green.
+- `split-game-work` 9, 13, 14, 17 and 20: a copy for the person who plays; an old script on another computer; "saved True" under a failed login; a preview of shader text; a job that saved more than it had made.
+- `measure-first` 9 and 19: draw the suspicion over the picture; repair one thing at a time; two things that fit each other can share one mistake.
+
+**Result:** the hair that was missing at some distances is there in the game since the repair (Unreal page, `match-the-look` 17). The first cure for its white back had made it worse from the front.
+
+**No lesson was dropped and no skill was changed.** No lesson has been tested on an agent. For one fault of hair there is no cure yet; its row says what was tried.

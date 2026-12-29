@@ -31,7 +31,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: a "finished" message got lost and a helper sat idle for six hours. (*measured*)
    Check: ask for a sign of life after one silent hour.
 9. **Keep heavy work off the computer that somebody is using.**
-   Why: four helpers ran simulations and renders there until its owner could not work. (*measured*, came back)
+   Why: four helpers ran simulations and renders there until its owner could not work. (*measured*, came back) Later the person who plays got a copy of the game of their own (6 GB, copied in 16 s), so building the next version changes nothing for them, and a small watcher holds the lock for heavy jobs as long as they play. (*seen* once)
    Check: the brief says where heavy jobs run; look at free disk space before you copy.
 10. **Start heavy jobs on few cores; a temperature guard is only the second net.**
     Why: a processor went from 70 to 89 degrees in 5 s, too fast for any guard. (*measured*)
@@ -46,11 +46,11 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: 12 movement clips were written but never exported, so people stood stiff. Two doors were invisible for days. The log only whispered. Three spoken lines that the code calls had no words and no voice, and nothing said so. (*measured*, came back twice)
     Check: a script compares every name the code uses (clips, models, spoken lines) with what exists; 0 "missing" lines.
 13. **Compare the dates of source and game copy before every build, then the list and the content too, and ship code and data with one command.**
-    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. Then 47 voices of one scene were missing: they had been copied with their old dates, and the script took only what was newer than the last round. Dates find old copies, only a list finds missing ones. (*measured*, came back three times)
-    Check: no source newer than its copy, every file that the game names is there, and its checksum is that of the source; code and data print one version.
+    Why: three objects, and later four more, were in the game in older versions. A changed list was missing because only the code script had run. Then 47 voices of one scene were missing: they had been copied with their old dates, and the script took only what was newer than the last round. Dates find old copies, only a list finds missing ones. (*measured*, came back three times) Then a job on another computer ran a script from the day before: the result looked good and was the wrong person. And bringing a person into the game took four commands. One evening the fourth was forgotten, although it stood in the document: every clip of the main character was off, by up to 22 degrees at the hand. (*measured* once each)
+    Check: no source newer than its copy, every file that the game names is there, and its checksum is that of the source; code and data print one version. Whatever starts a job on another computer sends the scripts itself, compares the checksums and otherwise says "NOT STARTED". Steps that belong together are one command, not a list in a document.
 14. **Print a count and stop at zero.**
-    Why: a script reported "True" for a walk map that was empty, so the game built it again at every start. (*measured*)
-    Check: the number of built things, with the expected number beside it.
+    Why: a script reported "True" for a walk map that was empty, so the game built it again at every start. (*measured*) It came back: a tool ended with "saved True", and above it stood "Login Failed" and "can build False". (*measured* once)
+    Check: the number of built things, with the expected number beside it. Look for the one line that proves the result, and let the script itself say FAILED when it is missing.
 15. **Compare each generated build with the last one, item by item.**
     Why: a generator can move thousands of things. A comparison proved that one lamp changed and nothing else. (*measured*)
     Check: only the intended items differ.
@@ -58,7 +58,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a repair for one model broke another model's script. Building all again showed eight of nine identical in every point. (*measured*)
     Check: old and new output of every user; the difference is 0 except where you meant it.
 17. **Test formulas, shader text and editor scripts outside the engine first.**
-    Why: 38 shader texts compiled in a small stand-in. It caught a missing input that would have turned most models grey. (*measured*) A script that builds materials inside the editor stopped on the test machine after 71 s, because of one name that did not exist, and the round had to start again. The trial compile covers only compiled code. (*measured* once)
+    Why: 38 shader texts compiled in a small stand-in. It caught a missing input that would have turned most models grey. (*measured*) Another preview draws the real shader text in seconds beside the target picture. It showed stains like a cow's hide and rain drops like stars before the engine had run once. (*seen* once; the light of the scene is not in it) A script that builds materials inside the editor stopped on the test machine after 71 s, because of one name that did not exist, and the round had to start again. The trial compile covers only compiled code. (*measured* once)
     Check: the preview and the real formula agree; 0 compile errors. A search for unknown names, for Python `python3 -m pyflakes`, takes a second; it sits in the one step through which every file is sent.
 18. **Read the odd number in a tool's log.**
     Why: a cutting tool painted the wrong area on 2 of 13 models, unnoticed for a day. Its log had said 22.6 for one and 4 to 9 for the others. (*measured*)
@@ -67,8 +67,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: another system changed line ends and rounding, and whole numbers were 32 bit there and overflowed without a word. (*measured*)
     Check: old and new machine give the same output before you change anything.
 20. **Count memory for each asset you open in a batch job.**
-    Why: nine detailed characters opened in one run used 32 GB; all scenes checked at once took 5.4 GB; a forgotten server held 8. (*measured*)
-    Check: two or three heavy assets for each start; print free memory before each job.
+    Why: nine detailed characters opened in one run used 32 GB; all scenes checked at once took 5.4 GB; a forgotten server held 8. (*measured*) A script that had built one character saved the folder of all. For that it loaded the finished ones again, 27 GB; the system ran out of memory and the build was lost. (*measured* once)
+    Check: two or three heavy assets for each start; print free memory before each job. A job saves only what it has made.
 21. **Never name a script like a standard module.**
     Why: a library imported the file by accident, ran it, and it overwrote another helper's model. (*seen*)
     Check: look for the name in the standard library before you save.
