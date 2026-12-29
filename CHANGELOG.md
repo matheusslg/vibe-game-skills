@@ -226,3 +226,17 @@ What changed, why, and what it is based on.
 **Changed:** new cases or sharper checks in `robot-playtest` 4 (the last whole run starts what the player starts), `measure-first` 15 (how many good runs a rare crash needs) and 18, `split-game-work` 2, 12 (an importer refuses a name it does not know) and 13, `write-game-scenes` 4 and `build-game-assets` 16 (cloth of one trouser leg that hangs on the other).
 
 **No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.
+
+## 2026-12-29, fourth round
+
+**Why this round:** a shape was accepted from close pictures, and somebody who had not built it said no from afar. Tests outside the engine were green while the game showed the fault.
+
+**Added:** four lessons in `match-the-look`. 20: judge a finished shape from every camera, against the owner's own sentence, by somebody who did not build it. 21: draw folds one by one. 22: let folds, dirt and shine run on over every edge. 23: paint shade and a seam into pale cloth close to skin. The cures of 22 and 23 have not been seen in the game yet.
+
+**Added:** on the Unreal page a row about joints that the body's own blueprint moves after the clip, and two notes: y counts to the right, and what an MCP server in the editor is good for.
+
+**Corrected:** two things that were open in the last round. `robot-playtest` 15: the line about somebody who has to lie has now been red before a repair and green after it. Unreal page: the pictures with and without hit lighting are compared.
+
+**Changed:** new cases or sharper checks in `robot-playtest` 3 (the same action after a different one), `build-game-assets` 1, 4 and 16, `measure-first` 1, `split-game-work` 5, 7 (stop the program on the other computer before you free the lock) and 9 (a rule with numbers), `write-game-scenes` 1 and 4, and `match-the-look` 16.
+
+**No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.
