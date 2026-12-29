@@ -278,3 +278,17 @@ What changed, why, and what it is based on.
 **Tested:** a new task, `character-sheets`, three runs with the skill as it was and three with the change (Claude Sonnet 5.6 as agent and as judge). The body is asked for without a head: 0 of 3 before, 3 of 3 after. The head alone from three sides: 3 of 3 both times. One of the three new answers still begins with a picture of the whole person to settle the design. The test shows that an agent follows the rule, not that the characters get better. The other tasks were not run again.
 
 **Changed:** `robot-playtest` 22: the strip of pictures has been used once and found five places that a green log did not show.
+
+## 2026-12-29, eighth round
+
+**Why this round:** one evening on one game: whole runs of the robot, and remarks of the person who ordered the game.
+
+**Added:** five lessons in `tune-game-feel`: a vehicle in four numbers before anybody changes it (20), signs on the screen of a game with a story (21), a camera measured from a picture of the game one wants to be like (22), hiding places, doors and carried bodies after every change of the camera (23), one route for a sign that shows the way (24).
+
+**Changed, lessons:** new cases or sharper checks in `robot-playtest` 1, 4, 15, 16 and 22, `write-game-scenes` 12 and 17, `split-game-work` 2, 16 and 25, `measure-first` 4, 10, 13, 18 and 25, `build-game-assets` 13, `tune-game-feel` 4. Three rules got wider: read every caller of a shared question before you widen it (`split-game-work` 16), a script writes only when it is told "write" (25), and a standing pose is measured too (`build-game-assets` 13).
+
+**Added, Unreal page:** collision boxes changed by a script and the walk map, a walk map that stays empty right after loading, lamps in lumens read as candela, how wide a passage has to be, sublevels in a commandlet, levels that are not really deleted, clearing ground by its pivot.
+
+**Based on:** our own work. Each lesson says whether it was measured, simulated or only seen.
+
+**Not proven:** the new numbers of the vehicle were calculated and then driven by a robot; how it feels to a person is open. The robot knows the way, so nobody has shown yet that a person finds it with signs that fade. The corrected standing pose has not been looked at in the game. No lesson of this round was tested on an agent.

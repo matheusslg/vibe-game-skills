@@ -19,7 +19,7 @@ Trust: **S** = published in the developer's own code, talk, paper or guideline, 
 | From being seen until enemies start to search, when the player has slipped away | About 30 s; at nearly 2 minutes the enemies seemed not to react | First alert to the first enemy that searches | [The Last of Us, human enemy AI chapter](http://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter34_Human_Enemy_AI_in_The_Last_of_Us.pdf) | S |
 | From a forbidden act that a person sees until the alarm | 8 to 15 s, a visible call for help (our choice; 12.3 and 13.8 s measured in two test scenes of our own game) | Let one person see it, log act and alarm; without a witness no alarm may come. A camera is a witness only while somebody looks at its screen | - | G |
 | How often a careful player gets past the guards on the first try | 60 to 75% (our aim; 63% in a simulation, not played yet) | Simulated player who does not know the rounds, hundreds of starts | - | G |
-| Camera distance and view angle in shipped big-budget games | no source found | Measure a reference game yourself from a capture with a known object size | no source found | - |
+| Camera distance and view angle in shipped big-budget games | no source found | Measure a reference game yourself from a capture with a known object size; it worked for us with one picture: lesson 22 in [tune-game-feel](../../../tune-game-feel/references/lessons.md) | no source found | - |
 
 ## First grey-box test that proves the fun
 
