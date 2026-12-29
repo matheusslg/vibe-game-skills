@@ -23,6 +23,7 @@ Paths such as `scripts/...` start at this skill's folder.
    - Make a grey guide first, true to size: simple shapes, the game's camera, the real light. Have the image generator draw the picture **on it**. Size, camera and light then stay, and the model can follow the picture line by line. A free picture gives you a mood, not a plan.
    - The text says what each thing is and in what state (worn, wet, repaired), what must not move, and what must not appear.
    - Seen from more than one side? Front first, then the back with the front attached. For single parts ask for sheets: front, side, back and top, flat light, plain background, wide gaps.
+   - A character gets two sheets, never one: the **body without a head** and the **head alone**. Recipe with a prompt for each: [references/character-sheets.md](references/character-sheets.md).
    - Show the person the picture **before** you build. A new picture takes minutes, a new model hours.
    - Write down what is **not** to be copied. Drawings invent things that cannot stand or work.
    - No image generator? Give the person the guide and the text. If they want the model without a picture, build it and say in your report that it has no approved target.
