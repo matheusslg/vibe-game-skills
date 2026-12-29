@@ -8,27 +8,27 @@ Sound has its own page: [sound.md](sound.md).
 
 ## Objects
 
-1. **Show each object alone from every side, with wrong-way faces painted in a loud colour.**
+1. **Picture first, model second: have a reference picture made before you build anything from scratch.**
+   Why: a wrapping was built from words. It met its written plan, and the owner saw at first sight that it would not hold. The picture was made only then. The next version was refused too: it had a picture, but had been compared with it only from near. (*seen* once) For three rooms and a coat the picture came first. A drawing took about one to two minutes (*measured*, times of the files), and the first one was accepted each time. One of the rooms is built so far; beside its picture, seen from the same camera, walls, furniture and shadows are in the same places. (*seen* once) The bare shape comes before details: an outline met its reference within 8 to 21 mm, while the reference's own views disagreed by 4 cm. More precision was pointless. (*measured*)
+   Check: for everything you built yourself there is a picture older than the model, the owner's yes, and a list of what is not to be copied. Lay the outlines over each other and stop at the reference's own error. At the end picture and result side by side, same camera, same distance, judged by somebody who did not build it. How to get such a picture: lesson 24 in [match-the-look](../../match-the-look/references/lessons.md).
+2. **Show each object alone from every side, with wrong-way faces painted in a loud colour.**
    Why: at about one second a picture, ten minutes found one object that faced backwards, one in pieces and seven that did not exist. (*measured*) A viewer can hide the fault: ours drew both sides of every surface, so a collar looked whole. The engine leaves out the back sides, and in the game there was a black hole. (*seen* once)
    Check: the viewer leaves out back sides where the game does. No loud colour, right way round, nothing missing, for every object in the list.
-2. **Never ship a raw picture-to-3D model.**
+3. **Never ship a raw picture-to-3D model.**
    Why: smeared paint, cracked glass, lumpy clothes. Objects built by script with real sizes, or professional free models, looked better every time. (*seen*)
    Check: four sides and one close-up at full size, approved by eye. To prove that no raw one is left in the game, compare the exact number of triangles in the game's file with the finished source, for every suspect (ours: 19 of 19 equal). Names and dates do not prove it.
-3. **Look for each object among your own finished ones first, then in the free professional libraries. Model yourself only what you found nowhere.**
+4. **Look for each object among your own finished ones first, then in the free professional libraries. Model yourself only what you found nowhere.**
    Why: a person rejected objects, hair and trees by eye, one after the other within 11 hours. It came back with a small floor part. Everything self-made that the player sees from less than 5 m was then looked at: models built from real sizes were mostly good, parts put together from plain boxes looked cheap. For 12 of these 15 weak kinds there was a free professional one, for 2 a partly fitting one, for 1 none. A finished, approved door had never been put into the game. (*measured*, came back) One free piece was only the bare shape, 86 KB; its pictures were a second file of 41 MB on the same page. (*seen* once)
    Check: the asset list says for each of them: looked for, found or not, why, licence, and whether the author must be named. Before you call a piece fetched, read the list of files on its page, and look at it at full size beside its neighbours.
-4. **Build from real sizes, and distrust the old placeholder box.**
+5. **Build from real sizes, and distrust the old placeholder box.**
    Why: a placeholder was 107 cm wide, but its parts, added up, need about 123. Another object hung 22 cm off its wall. Arithmetic found both. (*measured*) Later a new holder of another shape would have covered four small things on the same table; a drawing showed it in time. (*seen*) On a soft cover guesses are worse: three of four flat things floated 1.3 to 2.1 cm above it. The first repair for a hand was wrong again by up to 7 cm, because it was measured with an older hand. (*measured* once, on the files) It came back when a shape only grew: a small thing that another scene sets down beside a cover sank into its new edge. All measured tests were green; the film, watched from beginning to end, showed it. (*seen* once)
    Check: compare each size with one real measurement before you model. When one thing replaces another or grows, go through everything that lies on the same surface, and everything that any scene sets down there. On something soft, take the height from the finished cover, at its highest point over all movements, and use the hands that the game uses.
-5. **Test that neighbouring faces agree, and look from below.**
+6. **Test that neighbouring faces agree, and look from below.**
    Why: small round objects passed "no holes, not inside out" and still had see-through bottoms: single caps were wound against their neighbours. (*measured*)
    Check: two faces run along their shared edge in opposite directions; 0 breaks.
-6. **Measure all siblings when one has a fault.**
+7. **Measure all siblings when one has a fault.**
    Why: a part of one object was 46.5 cm too low. "The others look right" was wrong: of nine, one was off by 8 cm upwards and one by 6 cm downwards. (*measured*)
    Check: the same check runs over the whole family, one line each.
-7. **Approve the bare shape before you cut details.**
-   Why: an outline met its reference within 8 to 21 mm, while the reference's own views disagreed by 4 cm. More precision was pointless. (*measured*)
-   Check: lay the outlines over each other; stop at the reference's own error.
 8. **Measure texture pixels per metre before objects share one sheet.**
    Why: one 2048 sheet for 15 small objects was blurry and had to be split in three. Large objects at 120 to 163 pixels per metre looked soft from near. (*measured*)
    Check: print pixels per metre beside the nearest distance the player gets to.
