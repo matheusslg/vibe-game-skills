@@ -38,8 +38,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: a supply was refilled only after a restart. Who had used it up earlier began the next step without it and had to fail after 17 s. (*measured*)
     Check: enter every step with empty pockets; it can still be finished.
 12. **Bind a state to the thing it belongs to, never to "the last one used".**
-    Why: a state was looked up through the last object used, not through its owner. A second object of the same kind could then finish the step wrongly. (*seen*)
-    Check: play each step once with a second object of the same kind, for example two keys or two chests.
+    Why: a state was looked up through the last object used, not through its owner. A second object of the same kind could then finish the step wrongly. (*seen*) Another state had two writers. The function that draws a thing also set "it is off" in every picture, from an old timer that nobody had ended, so the thing came back after the player had taken it away. (*measured* once)
+    Check: play each step once with a second object of the same kind, for example two keys or two chests. Search for every place that writes the state: one owner, and none of them in the code that draws. Whoever finishes an action also ends the timer that began it.
 13. **Let an interrupted action finish or start again, never end half way.**
     Why: a hit during "pick up" threw away the end of the action. The item never counted and the step could not go on. (*seen*)
     Check: interrupt every action once with a hit, a menu and a restart; the step still completes.
@@ -53,8 +53,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Why: started 0.1 s before the cut, a wet floor showed as a pale slab; a tool and a car, made at the cut itself, were missing for one picture. A script found ten such late starts in six films. Small models were coarse for 1 to 3 pictures, until all but the biggest stayed whole in memory. (*measured*; 0.3 and 2 s are our choice, and the ten new starts have not been seen yet)
     Check: a script over all film lines refuses late starts, except for whoever is still in view before the cut. Then look at the first 3 pictures after each cut.
 17. **For each choice in the story, list what must be gone in the other branch.**
-    Why: in the ending in which nobody was hurt, the blood of the other ending still lay on the floor. It stayed there for several builds. (*seen*)
-    Check: the same place in the first second after each branch, side by side: things, stains, sounds, clothes, words.
+    Why: in the ending in which nobody was hurt, the blood of the other ending still lay on the floor. It stayed there for several builds. (*seen*) Lines hang on each other in the same way: one changed its speaker, and a written message elsewhere still quoted it, so the message seemed to come from the wrong person. (*seen* once)
+    Check: the same place in the first second after each branch, side by side: things, stains, sounds, clothes, words. When a line changes its words or its speaker, search all texts for whoever quotes it or leans on it.
 18. **Give a pose that the player can hold a camera of its own.**
     Why: in half a second of film a raised arm hid half of the face and the tool. When the player can hold that moment, it is the picture they look at for as long as they like. (*seen*; the new camera is not built yet)
     Check: stop at the held moment: face, hand and tool are free. After 20 s the body still breathes.

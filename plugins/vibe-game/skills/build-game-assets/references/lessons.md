@@ -47,9 +47,9 @@ Sound has its own page: [sound.md](sound.md).
 
 ## People
 
-13. **Straighten the standing knee, and add up all lean angles.**
-    Why: knees bent 26 to 30 degrees at mid-step, and leans of 6.6, 5 and 5 degrees from three sources added up: a zombie. After the repair the knee is at 11 degrees. (*measured*)
-    Check: print the knee at mid-step and the total lean for each kind of walk.
+13. **Straighten the standing knee, add up all lean angles, and measure the pose of somebody who only stands.**
+    Why: knees bent 26 to 30 degrees at mid-step, and leans of 6.6, 5 and 5 degrees from three sources added up: a zombie. After the repair the knee is at 11 degrees. (*measured*) A standing pose written by hand had the hips 7.6 cm beside the middle and 8.5 degrees out of level. A person saw it at once: crooked. Corrected to 1.8 cm and 2 degrees. (*measured* in the clip, not looked at in the game yet)
+    Check: print the knee at mid-step and the total lean for each kind of walk. For a standing clip: hips over the middle between the feet, and level, before it goes in. Take a recorded person where you can.
 14. **Aim the thing in the hand, not the wrist, and measure from the body part it touches.**
     Why: held things sat up to 15 cm off on other bodies, folded hands 4 to 11. Aimed from head or elbow: at most 1.6. It came back: at the moment of a hit the end of the tool was 33 cm beside the other body, because the figure stood where its arm does not reach. A low camera hid it. (*measured*, came back) After the repair the script below was red in the first film, 5.1 cm. (*measured* once) The target had been taken from a body 14 cm taller than the one in the game. The mark is a place of its own: a tool that comes in tilted stops 12 to 19 cm deeper than the point where it goes through a cover, so a mark at the tool's end is wrong too. (*simulated* once, on the files) When a thing goes from one hand to another, fit it to the skin of both hands first and work both wrists out from it: it jumped 0.01 cm. An older check had reported 15 cm, because it used the standard skeleton and not the two real bodies. (*simulated* once)
     Check: play each clip on every body and print the distance, at a hit also from the end of the tool: `python3 scripts/tip.py hits.txt --limit 2 --expect <clip>` is red for a miss and for a clip that nobody measured. Give it the end of the tool and a point on the other body, both read in the game. Only then place drops, sounds and cameras, and put the mark on a cover where the tool crosses it, not where the tool ends.
