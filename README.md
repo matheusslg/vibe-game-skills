@@ -32,7 +32,7 @@ The tools need Python 3; the ones for pictures and models also numpy and Pillow.
 
 > Use start-a-game. I want a small game about a lighthouse keeper, playable in the browser.
 
-You get at most three questions, then a `PLAN.md` with ten to twenty targets that can be measured, one small piece to finish first, and a condition in numbers for going on.
+You get at most three questions, then a `PLAN.md` with ten to twenty targets that can be measured, and one small piece to build first: grey, for you to play, and only after your yes with its final looks.
 
 ## The skills
 

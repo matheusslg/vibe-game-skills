@@ -250,3 +250,19 @@ What changed, why, and what it is based on.
 **Added:** lesson 1 in `build-game-assets` (picture first) and lesson 24 in `match-the-look` (the grey guide). The old lesson 7 of `build-game-assets`, approve the bare shape before details, went into the new lesson 1 with its numbers; the old lessons 1 to 6 moved down by one.
 
 **Not proven:** the change to the two skills was not tested on an agent, although CONTRIBUTING.md asks for that. It is the owner's decision. Of the three rooms and the coat behind the new lessons only one room is built so far.
+
+## 2026-12-29, sixth round
+
+**Why this round:** the owner of this library asked for a rule that a new game reads first: build the prototype without textures, play it, and only when it plays as expected begin with the looks.
+
+**Changed, one skill:** `start-a-game` says it at the top, and step 4 is now one slice with three gates. A: it can be played from start to end in grey. B: the person who ordered it has played it with their own hands and said yes. C: it is finished. Before, the first slice was to have "real art, sound and menus" at once. The plan template has a row for each gate, with a place for who opened it and when.
+
+**Tested:** the task `first-plan`, three runs with the skill as it was and three with the change (Claude Sonnet 5.6, one after the other). A stronger model (Claude Opus 5.6) then read all six plans without labels, in random order. The person has to play the grey version and say yes before work on looks begins: 0 of 3 before, 3 of 3 after. The small judge that the task uses by itself said 0 of 3 and 1 of 3; its votes disagreed with each other, and it also took the mark "one small piece first" from one plan that has it. A grey version from start to end was in all six plans already, so that half of the rule was not what was missing. The other tasks were not run again.
+
+**Added:** lesson 1 in `start-a-game` (let the owner play in grey first; the old lessons 1 to 9 moved down by one) and lesson 25 in `match-the-look` (an old face under a lamp from the front).
+
+**Changed, lessons:** new cases or sharper checks in `split-game-work` 5 (the compile that counts comes after the last merge) and 15 (repair the generator, not the file it writes), `robot-playtest` 4, 18 and 22 (choose the part to begin with; a switch that brings a fault about; a strip of pictures for a reader), `match-the-look` 20 (a yes that was taken back), `write-game-scenes` 24 and 25 (what reaches the face in the game; a pull inside a loop; blinks from four sources), sound 15 (a line made shorter needs a new mouth clip). On the Unreal page C4458 came back.
+
+**Confirmed since the last rounds:** `match-the-look` 22 and 23: folds that run on over the edge and the painted collar have been seen in the game, and a reviewer accepted both.
+
+**Not proven:** the start at any part for testers and the strip of pictures are written, not used yet. The painted shadows on the old face and the single gate for blinks have not been seen in the game.
