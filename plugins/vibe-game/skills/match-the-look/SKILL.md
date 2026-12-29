@@ -11,7 +11,7 @@ The eye says *that* something is wrong. The numbers say *what*, and in which ord
 
 Paths such as `scripts/...` start at this skill's folder.
 
-1. **Get a target.** One to five pictures of the look you want, without text or menus on them. No picture yet? Make or find one before touching a light. Two or three pictures of the same kind of place make the numbers far more reliable than one.
+1. **Get a target.** One to five pictures of the look you want, without text or menus on them. No picture yet? Make or find one before you build a model or touch a light, and let the person say yes to it. For a place or a thing of your own have it drawn on a grey guide, true to size (step 1 of "Build from numbers" in `build-game-assets`). Two or three pictures of the same kind of place make the numbers far more reliable than one.
 2. **Take your own pictures** of the same kind of place, from fixed cameras, always the same ones. Write the build number into the file name. Use the second picture after loading, not the first.
 3. **Measure both.** `python3 scripts/look.py --target target1.png,target2.png shot1.png shot2.png` prints target, ours and the largest differences first. (Needs numpy and Pillow.)
 4. **Look at the pictures at full size** and match each large difference with a cause you can see. Ignore what is under 15%.
@@ -24,7 +24,7 @@ Paths such as `scripts/...` start at this skill's folder.
 
    Make every effect a switch in the running game: one walk or drive then shows the same place with and without it, and the same switch gives the cost (`ab.py` in `measure-first`). It also gives the gain: the mean difference between the two pictures, same camera, 0 to 100. In one film built in eight steps, light changed the picture by 17, fog by 14, the rain by 2. Drop what costs much and changes little. The mean says little about thin or moving things: judge those in motion. Too strong is a fault as well: stop where you just see the difference.
 
-   Building a new place instead of repairing one? Shapes, colour, dirt, wet or dry, light, fog, weather, finish. Judge the place before rain or snow goes on.
+   Building a new place instead of repairing one? The picture first, then shapes, colour, dirt, wet or dry, light, fog, weather, finish. Judge the place before rain or snow goes on.
 
    Somebody sees what is wrong but has no word for it? [references/words.md](references/words.md) leads from what one sees to the word, the request, the check and the cost.
 6. **Show before, after and target side by side**: `python3 scripts/sheet.py out.jpg 3 900 before.png after.png target.png`.

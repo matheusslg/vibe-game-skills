@@ -240,3 +240,13 @@ What changed, why, and what it is based on.
 **Changed:** new cases or sharper checks in `robot-playtest` 3 (the same action after a different one), `build-game-assets` 1, 4 and 16, `measure-first` 1, `split-game-work` 5, 7 (stop the program on the other computer before you free the lock) and 9 (a rule with numbers), `write-game-scenes` 1 and 4, and `match-the-look` 16.
 
 **No lesson was dropped and no skill was changed.** No lesson has been tested on an agent.
+
+## 2026-12-29, fifth round
+
+**Why this round:** the owner of this library asked for a fixed rule: whenever a new 3D model is built from scratch, a reference picture is made first.
+
+**Changed, two skills:** `build-game-assets` now says it before anything else: picture first, model second, always. Its step 1 was "pictures first" already; it now says how: a grey guide true to size, the picture drawn on it, the person's yes before building, the back drawn with the front attached, a list of what is not to be copied, and what to do without an image generator. Step 5 ends with picture and result side by side. `match-the-look` asks for the target before a model is built, not only before a light is touched.
+
+**Added:** lesson 1 in `build-game-assets` (picture first) and lesson 24 in `match-the-look` (the grey guide). The old lesson 7 of `build-game-assets`, approve the bare shape before details, went into the new lesson 1 with its numbers; the old lessons 1 to 6 moved down by one.
+
+**Not proven:** the change to the two skills was not tested on an agent, although CONTRIBUTING.md asks for that. It is the owner's decision. Of the three rooms and the coat behind the new lessons only one room is built so far.
