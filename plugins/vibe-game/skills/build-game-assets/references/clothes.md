@@ -26,10 +26,16 @@ Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](l
    Check: the floor is the highest point of everything below, for each cell of 2.5 mm, with gaps closed and a limit for the slope. The ceiling is the underside of what presses. The cloth starts between them and falls on the floor only. Push cloth in one direction only. A sheet that falls over things starts as a loose tent over their tops, never flat through them, and a push carries the cloth around it along, or a fingertip leaves a round pit. Then look at the picture, not only at the number.
 7. **Build a taut bandage from the outline of the body, without a simulation.**
    Why: cloth that is pulled tight follows the outer outline of a slanting cut through the hand and bridges the hollows. Layer on layer this took less than a second and had exactly the thickness that was wanted. (*seen* once)
-   Check: agree on the greatest thickness for each place first (ours: 3 mm in the palm, where another hand lies) and print it. Real threads wander, swell and differ in tone: a first cloth passed every check and looked like graph paper. (*seen* once)
+   Check: agree on the greatest thickness for each place first (ours: 3 mm in the palm, where another hand lies) and print it. Real threads wander, swell and differ in tone: a first cloth passed every check and looked like graph paper. (*seen* once) A strip that hangs between two moving hands: lesson 11.
 8. **Paint the damp. A number for wetness alone hardly shows on white cloth.**
    Why: it changed the brightness by 3%. (*measured* once, in the engine) Painted darker and greyer, with warm skin in the gaps, the same cloth read as damp.
    Check: one dry piece and one damp piece side by side, in the light of the scene.
 9. **Make one finished piece for each state of a thing, and cut away what is hidden.**
    Why: so nothing of a lower layer can come through the upper one. A hand in four states, from the old bandage to the new one, read well in the engine. (*seen* once)
    Check: ask "does it go into any of the hands that touch it?", not "is it 7 mm above the skin?". The second one was our question, and it was the wrong one.
+10. **When a garment arrives, look again at every clip in which a hand touches clothes.**
+    Why: a hand in a pocket had been posed on the bare body. On the finished garment it went through the cloth 15 cm below the opening. (*measured* once, on the files)
+    Check: find the line at which the skin goes through the cloth, and measure how far it lies from the nearest real opening. How deep a point lies says nothing: a hand that is properly inside is deep. Count only skin that one can see. To show that somebody reaches inside a jacket, the other hand holds its edge, thumb in front.
+11. **Build cloth between two moving things from three parts: what lies already, what hangs free, and what is still on the roll.**
+    Why: one flat piece between two moving points always looks like a board. It is straight, its end hangs loose, and its weave stretches. (*seen* once, in the workshop)
+    Check: the free part leaves the surface in the direction of the surface. A row lies as soon as the other end is below the straight line that goes on from it, and it never stands up again. For a fixed clip no simulation is needed: one ready-made shape for each sixtieth of a second, picked by the time of the clip and loaded before it starts. Check the length of the weave against the length of the cloth.

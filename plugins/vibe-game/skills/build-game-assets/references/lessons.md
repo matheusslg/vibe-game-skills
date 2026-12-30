@@ -43,7 +43,7 @@ Sound has its own page: [sound.md](sound.md). How clothes and cloth fall and fit
     Check: outline area against a scan from four sides (0.99 to 1.03 is possible); never scale a tree up.
 12. **Keep one row for each asset: source, licence, whether AI made it, and whether its page forbids use with AI.**
     Why: stores ask about AI-made content that players see or hear, and free models carried brand names that had to be painted over. ([source](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/)) Some pages carry a mark such as "NoAI". We looked for it on new pieces only, and one that had it was already built in. (*seen* once) Later the rule stood in a document, and one pack whose page says no was downloaded all the same. It was noticed and deleted unopened. (*seen* once)
-    Check: a script counts files without a row: 0. A new column is filled for the old pieces too. The tool that downloads reads the field for use with AI itself and stops at everything that is not an explicit yes. When a rule is new, go through what was taken before it: that is how we found one old trial.
+    Check: a script counts files without a row: 0. A new column is filled for the old pieces too. The tool that downloads reads the field for use with AI itself and stops at everything that is not an explicit yes. When a rule is new, go through what was taken before it: that is how we found one old trial. Open the pictures inside a bought or free model: two of ours had writing on them, one the name of a maker, which no list of parts shows. (*seen* once)
 
 ## People
 

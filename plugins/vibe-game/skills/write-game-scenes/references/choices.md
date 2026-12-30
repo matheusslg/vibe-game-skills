@@ -1,0 +1,29 @@
+# Lessons: choices inside a film
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+How to build a film in which the player decides something while it runs. Most of this was checked with the game's own code outside the engine and in drawings, not in the running game. What a choice has to change later: lesson 17 of [lessons.md](lessons.md). Trying every order of choices: lesson 25 of [robot-playtest](../../robot-playtest/references/lessons.md).
+
+1. **Let one film wait and then jump. Do not cut it into several films.**
+   Why: light, a ringing telephone and the sound of the room go on while the film waits, and no film has to begin in the state in which another one ended. (*seen* once, in the code and in drawings)
+   Check: a new picture begins at every place to which one can jump. What a cut shows is made ready 0.3 s before it (lesson 16 of [lessons.md](lessons.md)). After a jump that moment is not played, so look at what stands in the picture then.
+2. **Write everything that has to be true after a jump once into each way that leads there.**
+   Why: a third answer was added, and one row moved behind its jump. Whoever gave the old answer would have found an empty page. Reading did not find it. A check that plays every way with the game's own code did. (*measured* once)
+   Check: for each way the check prints what holds at its end: which things lie where, who stands where, what the player knows. Compare the ways with each other.
+3. **Let "skip" stop at the next question.**
+   Why: whoever skips a film that has a choice in it loses the decision and never learns that there was one. (found by reading, before it was built)
+   Check: press skip at every second of the film. It ends at a question or at the end, never behind a question.
+4. **Let doing nothing be an answer, and show that it happens.**
+   Why: a player who hesitates has decided too, if one sees it: a screen gets dim and then dark. (*seen* once, in drawings) Without a sign it looks as if the game had stopped.
+   Check: wait it out once. Does the picture say that time runs, and what has been decided at the end?
+5. **Look at what the picture already shows before you write words beside a key.**
+   Why: the thing on the screen had a green button of its own, so the key beside it needed no text. (*seen* once) A key without words also gives less away.
+   Check: make a drawing at the moment at which the choice stands there. A drawing from a second earlier, while somebody still spoke, showed a fault that the game does not have.
+6. **Before new words are recorded, let a script list everything that hangs on a word that goes away.**
+   Why: cuts, gestures and looks hang on single words. The words of one scene changed twice while its film was being built. (*seen* once)
+   Check: the script names the missing word and stops. It never guesses. Try the whole film once with a made-up recording, one hiss for each word with estimated times. Build, compile and film what has no words while the lines are still being written.
+7. **Take the seconds after a voice from the voice, never from a number.**
+   Why: a scene has to go on when nobody has spoken for two seconds. A fixed second is wrong as soon as the recording changes. (*simulated* once)
+   Check: play the scene with a call of 0, 4, 13 and 21 seconds.
