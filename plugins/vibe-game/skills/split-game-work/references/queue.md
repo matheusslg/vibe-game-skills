@@ -24,3 +24,6 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
 6. **Keep a script that is copied only when its turn comes runnable at every moment.**
    Why: a job waits in the queue and takes its files at the start. That is useful, because one turn can then answer three questions instead of one. It also takes whatever half-finished state is there. (*seen* once)
    Check: test the script after every edit, and switch an unfinished part off by a word instead of leaving it open.
+7. **When code and sounds are ready, compile before a pause and not after it.**
+   Why: errors then show hours earlier, and the pause can be used to repair them. (*seen* once)
+   Check: before the computer is given away, ask what is ready to compile.

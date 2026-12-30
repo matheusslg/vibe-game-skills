@@ -69,3 +69,9 @@ How guards search, how hard they are and how long the player waits: lessons 11, 
 21. **When the player is caught, show who saw them, with a face or with the lamps on.**
     Why: the first shot after being caught showed the dark back of a guard. Another one was to show a car, and the hero stood exactly in the line to it, so one saw only the hero. Now the first shows hero and guard, and the second begins as a cut in front of the hero and shows the car with its lights. (*seen* once each, in the game)
     Check: draw the line from the camera to whoever saw the player: nobody stands in it, the hero neither. Ours lasts 1.4 s, the guard stands still in it, and no sign for a key is drawn over it. A stranger who sees only this shot can say who it was.
+22. **When two rules share a number, write down from where to where each of them measures.**
+    Why: a guard hears the foot within 5 m and has to see the body within 5 m. The foot comes down 35 cm earlier, so the guard called out where nobody was meant to be noticed. The model used one point for both and could not show it; the film did. With the foot in the model the times of film and model agreed within 0.1 s. (*measured* once)
+    Check: when a film and a calculation differ, look for the reason even if the film was accepted. The model then has to give the numbers of the film.
+23. **When something that moved evenly begins to move unevenly, check left and right first.**
+    Why: two tests turned the same guard opposite ways for a day. Nobody could notice, because the guard swung evenly to both sides, and an even motion hides a mirrored axis. (*seen* once)
+    Check: one test with a turn to one side only, compared with a picture of the game.

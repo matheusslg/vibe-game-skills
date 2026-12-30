@@ -470,3 +470,13 @@ What changed, why, and what it is based on.
 **Tried and left out:** the eight things from old books as a part of the guide (one of two scenes borrowed a person from them), and a sentence "after an answer that surprises, the next line is about that answer" (it worked in two of three talks, and we had asked for all three beforehand).
 
 **Not proven:** one brief and one judge for each count, and writers and judges were all AI models. The first judge of the talks asked the same two questions that the page teaches. The guide and its page on talk were never run together. It is not shown that it makes plots better or more different. There is no task for it in `evals/` yet. After the tests two expressions were reworded, and the notes on tests, links and sources were added; nothing else in the guide.
+
+## 2026-12-30, twenty-first round
+
+**Why this round:** a day of repairs before a new version: new solid things in finished places, hands at a lock and in a drawer, new voices for finished scenes, and several checks that had been green for the wrong reason.
+
+**Added:** two pages. `measure-first/references/checks.md`: checks that can be trusted (15 lessons). `build-game-assets/references/tools.md`: hands at work on doors, drawers and tables (11). On the older pages: `sound` 20 to 22, `clues` 16 to 18, `play-camera` 12 to 14, `patches` 14 to 16, `hiding` 22 and 23, `choices` 9, `queue` 7, and one row on the Unreal page about names that end in a number.
+
+**Changed, lessons:** new cases or sharper checks in `readers` 11, `film-camera` 1, 13 and 20, `write-game-scenes` 6, 10 and 20, `clues` 5, `sound` 7, 15 and 19, `measure-first` 5, 9 and 16, `robot-playtest` 3 and 17, `split-game-work` 5, 10, 16 and 17, `patches` 1 and 8, `light` 4, 11 and 15, `match-the-look` 18, `start-a-game` 15, `build-game-assets` 1 and 5, `play-camera` 7.
+
+**Not proven:** most of the hands at work, the camera at the shut door and the lamps were checked on files, by calculation, in trials or in test runs, not judged in the finished game. That slow pictures in one window come from another program is a suspicion. No lesson of this round was tested on an agent, and no skill was changed.
