@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](lessons.md). Folds, seams and pale cloth beside skin: lessons 21 to 23 of [match-the-look](../../match-the-look/references/lessons.md). Lessons 5 to 9 are about loose cloth, a towel and a bandage on a hand. They come from trials in the workshop, and none has been seen in the game yet.
+Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](lessons.md). Folds, seams and pale cloth beside skin: lessons 21 to 23 of [match-the-look](../../match-the-look/references/lessons.md). Lessons 5 to 9 are about loose cloth, a towel and a bandage on a hand. They come from trials in the workshop. Of these only the bandage has been in a film of the game so far, on a hand it was not made for and in too little light to judge the cloth.
 
 1. **Look at every garment in the deepest bend that its person makes, not only standing.**
    Why: a jacket looked right on a man who stood. Under it the shirt hung 4 to 6 cm off the small of the back. When he bent over a bag, that air came along, and his back puffed out like a pillow. (*seen* once, in the game) Taken in to 26 mm of air at the back and the sides, it had no hole in twelve poses and looked right in a picture from the engine; at 18 mm the trousers came through. (*seen* once, not in the game yet)

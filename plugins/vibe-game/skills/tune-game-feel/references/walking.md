@@ -60,3 +60,6 @@ Most of these numbers come from a small test stand outside the engine (lesson 1)
 18. **Remember a key that is pressed while a movement of the whole body runs.**
     Why: a hero with a load goes down on one knee, which takes 1.2 s. The key to stand up again was lost when it came on the way down, and the author's own test had called that right. A question from somebody else found it. (*simulated* once)
     Check: pressed once during the movement: it is carried out when the movement ends. Pressed twice: cancelled. A film in between: forgotten. Play it at 30, 60 and 144 pictures a second. Tests repeat what their author believes, so let somebody else ask "what if".
+19. **Let somebody who points or looks far to the side turn the shoulders too.**
+    Why: a guard held a lamp 65 degrees to the side while walking. With head and arm alone the figure looked like a board. Now the shoulders take 26 of the 65 degrees and neck and head the rest, and the feet slide at most 0.3 cm. (*simulated*, not seen in the game yet)
+    Check: print how the angle is shared (ours: about 40% chest, 60% neck and head), and see that the feet keep to the way.

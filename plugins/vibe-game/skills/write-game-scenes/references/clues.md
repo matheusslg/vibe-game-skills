@@ -36,3 +36,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 10. **When a stretch of a scene is empty, search the later lines for something that is told and never shown.**
     Why: in one stretch the player had nothing to do but wait and look for about half a minute. (*seen* once) A later line spoke of something that nobody had ever seen. Shown there, it fills the stretch without a new word. (accepted on paper, not in the game yet)
     Check: list everything that somebody in the story only tells. Each of it is shown before, or is doubtful on purpose.
+11. **When a clue lies in a line and in a thing, look at the thing before you say that the player can find it.**
+    Why: somebody says in passing that something was done for everybody. On a list the player was to find the one for whom it was not done, and the list had no column for it. (*seen* once, on the drawing)
+    Check: for each such line: where does the player see it? One column that is full, with one gap in it (lesson 1).

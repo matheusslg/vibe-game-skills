@@ -422,3 +422,17 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `build-game-assets` 4, 5, 6, 12 and 17, `film-camera` 1 and 13, `hiding` 8, 9 and 12, `light` 12, `match-the-look` 1, `measure-first` 4, 5, 9, 10, 18, 23 and 25, `robot-playtest` 7, `split-game-work` 5, 7, 9 and 11, `start-a-game` 4, `write-game-scenes` 1 and 17.
 
 **Not proven:** everything on the page about hands and the new lessons about cloth was checked on files or in the workshop, not in the running game. The outer walls of the house are planned, not built. The new rule for "seen", the guard's light and the hero on one knee are built and have not been played. The grey checkerboard still shows for one picture when a test begins at that step. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, eighteenth round
+
+**Why this round:** the first scenes of the next version were filmed in the running game, a house and a hedge were finished as a trial, and many clips for hands were made and measured.
+
+**Corrected:** `light` 22. A hidden hero glowed orange, and by calculation two warm lamps were the cause. With whiter lamps the back is as orange as before at the same spot, so that was not the cause, or not alone. `write-game-scenes` 16 and one row on the Unreal page: the grey checkerboard lasts exactly one picture, not half a second. Half a second had been the distance between our test pictures.
+
+**Confirmed in the running game:** a key is shown before somebody uses it (`film-camera` 21), a bank note changes hands in view (`film-camera` 16, `hands` 6), the lamp of a guard goes first and then the guard (`hiding` 15), one near lamp stands out from a terrace, no longer two equal ones (`light` 12; whether it leads a player is not tested).
+
+**Added:** `hands` 10 to 17 (showing a sheet, a telephone at the ear, a greeting, limits for a search, the shape of fingers, from hand to hand, speaking with a thing in the hand, what is in the air), `outside` 5 to 7 (dirt, a new skin before an old wall, a hedge with depth), `patches` 7 to 9 (numbers from the one who makes the thing, old checks, a frozen copy), `hiding` 16 and 17 (eyes and lamp of a guard, ways that the player should not take), `film-camera` 23 and 24 (the last movement of a near shot, the place of a watcher), `walking` 19 (shoulders), `clues` 11 (a clue in a line and in a thing).
+
+**Changed, lessons:** new cases or sharper checks in `film-camera` 20, `hands` 4, 8 and 9, `light` 1, 3, 11 and 13, `measure-first` 4, 5, 11 and 18, `outside` 1, `split-game-work` 12, 14, 16, 17 and 21.
+
+**Not proven:** most of the page about hands was checked on files. The house and the hedge are a trial, and their cost has not been compared. The faster lamp of the guard, the guard at the gate, the two black pictures and the resting hand before a cut are written or built, not seen in the game. No lesson of this round was tested on an agent, and no skill was changed.
