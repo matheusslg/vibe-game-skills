@@ -1,0 +1,53 @@
+# Lessons: checks that can be trusted
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+A check is a script or a robot that says pass or fail about the game. This page is about checks that stay green, or turn red, for the wrong reason, and about handing their findings on. Breaking something on purpose: lesson 4 of [lessons.md](lessons.md). What a check left out: lesson 18 there. Rules switched off one by one: lesson 18 of [robot-playtest](../../robot-playtest/references/lessons.md).
+
+1. **Make the base clean before you plant faults in it, and count only what the base does not have.**
+   Why: a check reported 20 of 20 planted faults as seen. The base had one real fault of its own, so every copy was red whatever had been planted, and the 20 meant nothing. (*measured* once)
+   Check: run the check on the unchanged version first: 0 findings. Each planted fault then has to add a finding of its own.
+2. **Let a planted fault look for a row by its words, never by a typed number.**
+   Why: planted faults that searched the data of a film for a number of seconds all died with the next recording of the voices, because it moved every time. (*seen* once)
+   Check: the check prints how many faults it could plant. One that finds no place to go is red, not left out.
+3. **Let a test read its numbers from the game's own files.**
+   Why: a test with a copy of the numbers says nothing about the game after the next change. Another one took the lengths of clips from the source they were once made of, not from the files that the game plays. (*seen* once each)
+   Check: change a number in a copy of the game's file only: the test has to notice it.
+4. **Before you believe "no difference", move something that must make a difference, and see that the test notices.**
+   Why: "the same with and without the lamp" was an empty result. The lamp had been taken away inside one program, but the test starts further programs, and they read the file again with the lamp in it. It came out only because the result also stayed the same with the lamp in a clearly wrong place. (*seen* once)
+   Check: one run with the thing in an absurd place. Ask too whether any of the simulated players comes past the changed place: here none did, so one was added.
+5. **Test a large surface with points all over it, not at its corners.**
+   Why: a check for "is there something solid where one sees something?" looked at corners only and wrote "all good". With points all over, two real faults came up at once: window sills that ran as bars of 5 m through the rooms next door, and masonry that one could walk through. (*measured* once) A picture had not shown the bar, because from there it lay almost exactly on the lower edge of the window.
+   Check: when a test is silent about something you know, look at the test first. That is how this gap was found: somebody had written "only seen, not solid".
+6. **Write limits as shares, not as counts.**
+   Why: "at most 5 of 12" broke when the 12 plays became 39. (*seen* once)
+   Check: the limit is a percentage, and the number of cases stands beside the result.
+7. **Let a drawing or a search hit a real picture of today, with its fault, before it may judge the cure.**
+   Why: in a calculated picture with guessed sizes the things lay 52 to 59 points beside their real places. With sizes measured in a picture of the game they lay 5 beside them. (*measured* once)
+   Check: draw today's faulty picture from your numbers first. Only when the fault shows in it as well do you believe what the search says about a better place.
+8. **Run a new test on every state on the way: before the cure, after its first part, after all of it.**
+   Why: three states of one cure were run, and the one in the middle showed that the first part alone was not enough. (*seen* once)
+   Check: a test that is green before the cure does not test the cure.
+9. **Go through all the exits of an action, not only its normal end.**
+   Why: a work of the hands was tested when it was done, broken off, begun again at once, called away, interrupted by a fall, and followed by the next one straight after. The normal way showed the smallest fault. (*seen* once)
+   Check: make the list of exits from the code, with one test for each. A neighbour's fault that turns up on the way is reported, not slipped into a change that was allowed for one thing only.
+10. **List the states that no run ever reaches.**
+    Why: a robot that plays well is never caught at a lock. What happens then came up only when a switch for the test made it happen. (*seen* once)
+    Check: for each state in the code: which run enters it? The others get a switch, and the game itself writes that the state has begun (lesson 23 of [robot-playtest](../../robot-playtest/references/lessons.md)).
+11. **Prove "only the look has changed" by running the old and the new code side by side.**
+    Why: the functions were cut out of the source, old and new, put into empty shells and given the same input. All numbers that the rules use were equal in every picture, which is worth more than a careful reading. (*measured* once)
+    Check: name the numbers that may differ before the run. All others are equal to the last digit.
+12. **Lay a new film beside the same picture numbers of the round before.**
+    Why: a reviewer called a film good, because each picture looked fine alone. In a close-up of two hands one hand had slid out of the picture, and only the comparison showed it. (*seen* once)
+    Check: two rows with the same numbers, and for each pair the question: what is gone, what is new? After a new recording of the voices the numbers have shifted: then pair the pictures by the word that is being spoken.
+13. **Check a list of what to look at against the list of changes, not only against the scenes.**
+    Why: a good list of 20 points for a test film still lacked one whole change and the end of several others. (*seen* once)
+    Check: three questions for each change: its main moment, the first picture after it (is something left behind, there twice, does it jump?), and the second thing of a pair, because a list usually names only the first of two tools or two hands.
+14. **Read the answer of a check before you write "done".**
+    Why: the check and the message "done" stood in one command. So a change was reported that would not have compiled. (*seen* once)
+    Check: the check is a command of its own. A "maybe" from a checker is looked up by hand and not waved through.
+15. **Hand over a fault with the numbers of its pictures, and mark your own guess as a guess.**
+    Why: a fault was handed on with its picture numbers and a guess at the cause. The guess was wrong, and the helper measured instead of believing it. (*seen* once)
+    Check: three lines: what one sees, in which pictures, and "I suspect".

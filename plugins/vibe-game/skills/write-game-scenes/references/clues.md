@@ -20,7 +20,7 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
    Check: for each clue write down the two things that have to be compared, and point at both in one picture of the game. In a table show the head of the column before the row.
 5. **Size and turn everything that has to be read for the place from which it is read.**
    Why: digits 10 cm high were lost at 20 m; at 21 cm, with a narrow, weak lamp on the plate alone, they could be read from there in the game, and the place stayed dark. Names and badges that were turned upright for the camera were the clearest gain of one round. (*seen* once each)
-   Check: one picture from the farthest place where the player needs it, at the size of their screen. Lay the old and the new one beside each other in the same scale: a text reported as "larger now" had the same size as before.
+   Check: one picture from the farthest place where the player needs it, at the size of their screen. Lay the old and the new one beside each other in the same scale: a text reported as "larger now" had the same size as before. On a table with a raised rim work out from the height of the camera what the rim hides: a flat book would have been invisible from two of three places. (*simulated* once)
 6. **Look at a clue made of colour in the darkest place where it can lie.**
    Why: a red stain was red in the light and blue-black in deep shadow, also in a brightened picture. A weak lamp of its own made the thin stains red again; a deep, wet pool stayed blue-black. (*seen* once; we guess that its shine mirrors the coloured wall, and that less shine would help more than more light)
    Check: one picture of each clue in light and in shadow: a stranger gives it the same name in both.
@@ -51,3 +51,12 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 15. **Change one word in a drawn handwriting with letters from the same page.**
     Why: a word on a page had to change. A new drawing of the page would have been another hand and other paper. Put together from its own letters the word looks the same as its neighbours. (*seen* once, in the picture; not in the game yet)
     Check: take each letter from a word in which it has the same neighbours, and take the paper around it along. Then look at the page at the size at which the player reads it.
+16. **Before you change how a thing looks, search the spoken lines for it.**
+    Why: an order asked for a thing that is shut. Four lines and the point of the scene need it open. One question saved a wrong model. (*seen* once)
+    Check: search lines, notes and tasks for the thing and for everything that is said about it, and write its state into the order.
+17. **Look for forgotten stand-ins first at what the player has to photograph or pick up.**
+    Why: the worst one, a blank block in the place of a printed thing, lay in the middle of the viewfinder. (*seen* once)
+    Check: go through the tasks and look at one picture for each thing they ask for, at the size of the player's screen.
+18. **Make white paper 15 to 20% darker than real paper when it lies under a warm lamp.**
+    Why: the colour of real paper came out too light in the engine, and the writing on it washed out. (*seen* once)
+    Check: the 15 to 20% are our own value. Measure it in a picture: the paper is not brighter than the lit wall or blind beside it, and the writing is nearly black.

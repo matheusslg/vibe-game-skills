@@ -30,3 +30,6 @@ How to build a film in which the player decides something while it runs. Most of
 8. **Build a gesture that waits for the player from three clips: out, a loop, and the end.**
    Why: one long clip is always too long or too short, because nobody knows when the player presses. (*seen* once, in the workshop)
    Check: press at once, after 5 seconds and after a minute. In a list of orders the walk comes first and the pose after it, because an order to walk can end the pose.
+9. **When one part gets new words, read the scenes behind each branch, not only the lines beside it.**
+   Why: the clash lay one scene later, in the branch of a new answer: somebody spoke of a thing as still open that had been settled in this branch. (*seen* once)
+   Check: for each changed answer read on to the end of its branch and ask of every line: is this still true here?
