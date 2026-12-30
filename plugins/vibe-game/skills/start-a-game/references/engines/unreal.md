@@ -30,6 +30,8 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 | Small flat things on a table break up and come back, several times a second | they lie exactly in the table top. `GetComponentsBoundingBox()` leaves out parts without collision, so the height to lift them by was 0 (seen once) | `GetComponentsBoundingBox(true)`; afterwards they were whole in every picture |
 | A line test says "covered" for a small thing in plain view on a desk, or puts it in the air above it | it asks the simple collision shape, which can fill the space over the top | `bTraceComplex = true` in `FCollisionQueryParams`, so that it asks the real triangles |
 | Blank or grey surfaces in a test picture | materials still loading | judge the second picture, some seconds later |
+| A picture in a menu is stretched or beside its place, or a grey checkerboard stands there when it is shown for the first time | the texture is still being made and gives the size of a square stand-in (seen in a game that was not packed; in a packed one not tested) | wait until it is ready before you read its size; load it early, hold it, and log when something is shown that is not ready |
+| Dark rooms look far too bright in pictures from a test camera | automatic exposure opens up | fix it at the lowest value the game allows, then compare one dark and one bright place with pictures from the game |
 | A lamp or model that you added to the game mode changes nothing, not one step of brightness | the game mode is an `AInfo`: hidden in the game, with everything that hangs on it | give it an actor of its own. A lamp that changes nothing at all is not weak, it is not there |
 | `? :` between vectors does not compile | shader language | `select(condition, a, b)` |
 
@@ -62,6 +64,8 @@ Measured with 5.8 and 5.9. Test again in your version; names of settings change.
 - Looking along x, Unreal counts y to the **right**; mathematics and Blender count it to the left. A script that searched for a place with water on the right found the mirror image, and it came out only when somebody worked out from where headlights would come (seen once). Such a script tests one thing whose side is known, and stops when it is wrong.
 - With an MCP server in the editor an agent can place things by hand: a change took 0.1 s, a picture 1 s. Do not judge light by it: one kind of its pictures left out indirect light and ignored the exposure volume, the other was small and nearly black (5.9, tried once). What is to stay also goes into the script that builds the level.
 - A Python script in the editor gets no next frame. Something you just placed may not be known yet (walk areas: tick the navigation system once before you build).
+- `sys.argv` is there only while a Python script loads. A script that goes on in the ticks of the editor no longer sees it: read it into a variable in the first lines (seen once).
+- Importing a mesh again can cost it its simple collision. Set it again at once and repeat the walking test (seen once).
 - The C++ build does not look at Python scripts for the editor. A wrong name in one shows only when that line runs, after minutes; `python3 -m pyflakes script.py` finds it in a second.
 - In the table of the CSV profiler `FrameTime` is the length of the picture **before** (seen once, compared with a trace of the same start).
 - A commandlet dies on functions that end with a pop-up. Run these in the full editor with `-RenderOffscreen` and quit at the end.

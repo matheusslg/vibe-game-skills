@@ -292,3 +292,19 @@ What changed, why, and what it is based on.
 **Based on:** our own work. Each lesson says whether it was measured, simulated or only seen.
 
 **Not proven:** the new numbers of the vehicle were calculated and then driven by a robot; how it feels to a person is open. The robot knows the way, so nobody has shown yet that a person finds it with signs that fade. The corrected standing pose has not been looked at in the game. No lesson of this round was tested on an agent.
+
+## 2026-12-30, ninth round
+
+**Why this round:** a person played the game of the last round by hand, after hints had been taken out, and somebody looked at its films two pictures a second. Both found faults that a robot with a green log had passed.
+
+**Added:** eight lessons in `start-a-game` (11 to 18): a grey map of each place with what pulls the player on without a word; hints and notes kept apart; goals that name the aim and not the way; the log of a real player beside the robot's; a stranger who reads the mission; taking out the systems of an old idea; closing off a part of a world with a flood fill; tense moments that begin with the player's arrival. Lesson 25 in `tune-game-feel`: work of the hands shows its state, and a refused key gets an answer. Sound 16: how long sound alone holds a dark picture.
+
+**Changed, lessons:** new cases or sharper checks in `robot-playtest` 1, 7, 15, 17, 19 and 24, `measure-first` 2, 4, 5, 8 and 25, `split-game-work` 12, 13, 15, 17 and 25, `write-game-scenes` 1, 4, 5, 9, 11 and 17, `build-game-assets` 5, 13, 17, 19 and 23, `tune-game-feel` 4, 9, 11, 21 and 23. `tune-game-feel` 9 got wider: every window at every screen size.
+
+**Added, Unreal page:** textures that are not ready yet, test cameras with automatic exposure, `sys.argv` in editor ticks, collision lost when a mesh is imported again.
+
+**Confirmed since the last round:** the corrected standing pose (`build-game-assets` 13) stands upright in three places of the game.
+
+**Based on:** our own work, one game and one player. Each lesson says whether it was measured, simulated or only seen.
+
+**Not proven:** most cures of this round are written and not played yet: the grey maps, the closed world, the new lock, the rule that keeps passers-by out of the shots. "No hints by default" is a choice, not a finding: the same player switched the hints on again after 75 s, where the room did not show what it wanted. No lesson of this round was tested on an agent.
