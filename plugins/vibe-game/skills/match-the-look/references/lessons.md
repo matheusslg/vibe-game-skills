@@ -32,7 +32,7 @@ Lamps, signs, wet ground and surfaces in the finished place have their own page:
    Check: count them in each group; copies of a group differ. For example flowers in a meadow.
 9. **Give each shot one soft light for the face, stronger for darker skin.**
    Why: the light of the place left faces black; one more lamp lifted a face from 54 to 82 of 255. Skin that returned half as much light (0.28 against 0.55) needed twice the light. (*measured*)
-   Check: face between 60 and 110 of 255, the surroundings unchanged.
+   Check: face between 60 and 110 of 255, the surroundings unchanged. With one lamp for faces, only one face in each picture is lit. Somebody who merely walks through its edge is a black shape there: leave them out. (*seen* once)
 10. **Let particles take their light from the place they are in.**
     Why: particles with their own lamps, without shadows, looked pasted on. Lit from the picture around them, the brightest fell from 66 to 7 of 255. Taking the light is not enough while weak light counts almost as much as strong: rain then still covered the dark. With weak light counted for less, and shorter streaks, clear streaks at a dark wall fell from 1.4 to 0.6% of the picture, beside the lamp only from 4.6 to 3.6%. The better look costs no time that we can measure (0.05 ms less, give or take 0.11). (*measured*)
     Check: brightness of a particle divided by that of the surface beside it: about 0.6 to 1.1, not 15 to 25. Rain: aim for 4 times as much of the picture covered beside a lamp as in the dark. For example dust in a cave, or bubbles under water.
