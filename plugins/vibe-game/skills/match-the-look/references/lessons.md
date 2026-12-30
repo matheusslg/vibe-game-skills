@@ -59,7 +59,7 @@ Lamps, signs, wet ground and surfaces in the finished place have their own page:
     Check: before the yes, one sheet from behind and from the side, as large as the player sees the person and in the light of the game. A second sheet has one picture for each step of distance, all at the same size. The close-up comes last.
 18. **Put a dark plate behind every text that lies over the moving picture.**
     Why: a yellow hint was easy to read until it stood in front of yellow wallpaper. White subtitles faded on light tiles. No colour of text is safe, because the picture behind it changes. With a dark plate the hints could be read in every room of the next film. (*seen* once)
-    Check: one picture for each kind of text over the brightest place, over the darkest and over one in the text's own colour. The contrast is at least 4.5 to 1 ([source](../../start-a-game/references/kinds/shared.md)).
+    Check: one picture for each kind of text over the brightest place, over the darkest and over one in the text's own colour. The contrast is at least 4.5 to 1 ([source](../../start-a-game/references/kinds/shared.md)). The title of a place that lies over a house reads as a sign on that house: put it over the right place or over empty sky. (a judgement of one reviewer)
 19. **Offer a switch for flashes.**
     Why: full-screen flashes can hurt photosensitive players. (*seen*)
     Check: with the switch off, no full-screen flash is left.
