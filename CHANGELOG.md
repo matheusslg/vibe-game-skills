@@ -360,3 +360,17 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `measure-first` 5, `tune-game-feel` 21 and `write-game-scenes` 17.
 
 **Not proven:** the three new lessons come from a calculation; the danger they speak of has not been built yet. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, fourteenth round
+
+**Why this round:** a danger that had only been calculated was built and played by robots, and other repairs of the night were looked at in the running game.
+
+**Corrected:** `hiding` 6 described a danger that was fair by calculation. In the game its times were right and it was unfair all the same, because the player could not see it coming: nobody had asked the calculation what is in the player's picture. The lesson now asks for the danger itself in the picture, and `hiding` 8 says what three robots showed. `light` 6 said that a version that changes nothing rules out its cause; it now asks first whether that version ran at all.
+
+**Confirmed:** the higher hedge hides a crouching robot (`hiding` 2), and the lid of leaves closes it for the player's camera (`hiding` 3), each in one run.
+
+**Added:** `hiding` 9 (decoration that the code takes for cover), `clues` 7 (one meaning for each sign), `film-camera` 14 and 15 (the way into and out of a close-up, the strongest picture for the moment that pays off), `light` 16 to 18 (a dark figure before a lighter ground, lamp trials on the real thing, new colours in the darkest shot). One trap on the Unreal page.
+
+**Changed, lessons:** new cases or sharper checks in `film-camera` 1, 2 and 8, `light` 12, 14 and 15, `match-the-look` 9, `measure-first` 18, 22 and 25, `robot-playtest` 4, 23 and 25, `split-game-work` 2 and 14, `tune-game-feel` 19, `write-game-scenes` 8, 16 and 21.
+
+**Not proven:** the limits for a fair danger (3 s in the picture, 1.5 s from the first touch) are our own choice and have not been tried. The repairs for the close-up, the double use of a sign, the penalty and the grainy shadow are written or planned, not confirmed in the game. No lesson of this round was tested on an agent, and no skill was changed.
