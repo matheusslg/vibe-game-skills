@@ -24,3 +24,12 @@ How one change is delivered: lesson 5 of [lessons.md](lessons.md). Scripts that 
 6. **Before you clear away old work, ask which scripts still name it.**
    Why: 3 GB of old takes and models could go. Fifteen other folders had to stay, because scripts still read them. (*seen* once)
    Check: list by name and size, and search all scripts for each name. What was made for the owner is compared byte for byte with its second copy. Then the owner says yes, and only what nobody names is deleted.
+7. **Take a number from the one who makes the thing, together with its delay and its side.**
+   Why: somebody worked out the places of things in a hand a second time, and that was right for the old clips only. Somebody else calculated the rounds of a guard without the delay that the code has. And a thing ordered "on the right" would have lain on the left, because the side had not been worked out from where the person faces. (*seen* once each)
+   Check: whoever makes a clip writes a file with the place of each thing, 30 times a second, and everybody reads that file. A side is worked out once from where the person faces and is passed on as a coordinate. Whatever follows softly comes with its delay in seconds or degrees.
+8. **Keep the old checks running, and change one only when the scene itself was changed on purpose.**
+   Why: after an accepted drawing had changed the order of two movements an old check was red. There the check was out of date, not the scene. Another one stopped with "does not compile", because its stand-in for the engine did not know a new call. (*seen* once each)
+   Check: run the checks of your neighbours, not only your own. The changed check holds for the new build, and the old build keeps the old one. Write an exception by place ("the camera looks at a page from less than 45 cm"), never by seconds: they move with the next build, and the check cries wolf.
+9. **Freeze a copy of the accepted state before a big trial begins.**
+   Why: the outside of a house was being rebuilt in the workshop when three small things from the same house were needed in the game. They went out from a frozen copy, and nothing of the trial came along. (*seen* once)
+   Check: the script that delivers takes the frozen folder by itself and prints its name. When the trial has its yes, set it back.
