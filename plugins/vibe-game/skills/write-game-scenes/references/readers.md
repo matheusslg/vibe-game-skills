@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-A fresh reader is a new session of a language model that gets the text and the questions and nothing else. This page is about the test, not about how to write a line. All of it comes from the script of one game and from one model, so the readers agree with each other more than people would. One reader is a sign, not a proof. What each speaker wants: lesson 19 of [lessons.md](lessons.md).
+A fresh reader is a new session of a language model that gets the text and the questions and nothing else. This page is about the test, not about how to write a line: for that see [how-people-talk.md](../../people-in-crime-stories/references/how-people-talk.md). All of it comes from the script of one game and from one model, so the readers agree with each other more than people would. One reader is a sign, not a proof. What each speaker wants: lesson 19 of [lessons.md](lessons.md).
 
 1. **Ask two questions about every line: does it answer the line before it, and would this person say it right now?**
    Why: 6 of 39 spoken lines failed in one part and 13 of 97 in two others. Three earlier readings, which had asked whether the talk sounds natural, had let them pass. The most frequent fault was a missing reaction, not a wrong word: no thanks after a kindness, no answer to being sent away. (*measured* once)
