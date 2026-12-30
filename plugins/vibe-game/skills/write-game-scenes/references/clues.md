@@ -1,0 +1,26 @@
+# Lessons: what the player has to notice, compare and read
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md). What pulls the eye in a place: lesson 2 of [light.md](../../match-the-look/references/light.md).
+
+1. **Show that something is missing by leaving its place empty in a row that is full and even.**
+   Why: a row of things was to say "one is missing". Three things pushed together left bare wood: that is room, not a gap. With even spacing one place stayed empty, but only the names had been moved and not the pictures that belong to them, so it was still only wood. (*seen* once each) In a list the same holds: an empty field says nothing among empty fields. (the new row has not been seen in the game yet)
+   Check: ask a stranger who sees the picture: what is missing here? Move whole groups: the thing, its name, its picture and whatever lies under it. After that work out again where and at which second a hand takes each of them.
+2. **Let a photograph that is to prove one thing show only that thing.**
+   Why: with the whole row in the frame, two photographs with two meanings looked like the same photograph taken twice. (*seen* once)
+   Check: write one sentence for each photograph: what does it prove? That thing fills the frame, and no two frames look alike.
+3. **Show before and after from the same place, in the same size and light, one after the other.**
+   Why: side by side, in two sizes and two kinds of light, the player compares the pictures and not the things. When the old picture is larger and brighter, one sees that something has changed and does not understand what. (*seen* once, a judgement of one reviewer)
+   Check: lay both pictures over each other: only the change differs. Nothing black lies between them.
+4. **Put both halves of a comparison before the player at the same moment.**
+   Why: a clue made of a time (since when somebody has been at work) says nothing while the other time is not there to compare it with. (a judgement of one reviewer) The same number on a paper in the hand and on a key on the wall, both in one picture, explained itself without a word. (*seen* once)
+   Check: for each clue write down the two things that have to be compared, and point at both in one picture of the game. In a table show the head of the column before the row.
+5. **Size and turn everything that has to be read for the place from which it is read.**
+   Why: digits 10 cm high were lost at 20 m; at 21 cm, with a narrow, weak lamp on the plate alone, they could be read from there in the game, and the place stayed dark. Names and badges that were turned upright for the camera were the clearest gain of one round. (*seen* once each)
+   Check: one picture from the farthest place where the player needs it, at the size of their screen. Lay the old and the new one beside each other in the same scale: a text reported as "larger now" had the same size as before.
+6. **Look at a clue made of colour in the darkest place where it can lie.**
+   Why: a red stain was red in the light and blue-black in deep shadow, also in a brightened picture. A weak lamp of its own made the thin stains red again; a deep, wet pool stayed blue-black. (*seen* once; we guess that its shine mirrors the coloured wall, and that less shine would help more than more light)
+   Check: one picture of each clue in light and in shadow: a stranger gives it the same name in both.

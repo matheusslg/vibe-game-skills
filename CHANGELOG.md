@@ -332,3 +332,19 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `tune-game-feel` 18 and 25, `measure-first` 2, 4, 6, 13, 17 and 25, `robot-playtest` 7 (now also about levels), `split-game-work` 5, 12, 14, 15, 16, 17 and 25, `build-game-assets` 5 and 18, `write-game-scenes` 8, 11, 12, 13, 15 and 17.
 
 **Not proven:** much of the walking page was measured in a test stand and not in the running game; each lesson says which. Loading people at the start against standing pictures is written, its number is still open. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, twelfth round
+
+**Why this round:** the morning after the last one. A robot played the new version, several people looked at its pictures, and many repairs of the night could be seen for the first time. Some held, some were half a cure, and one finding turned out to be wrong.
+
+**Corrected:** `walking` 1 said 30 scenes and 11 limits. Counted, it was about 50 scenes and 17 limits, and some scenes were added between the runs. `film-camera` 8 advised to show a shut blind instead of a black screen; 11 s of it were only half a cure, so it now says to show the person who acts.
+
+**Added, two pages:** [hiding](plugins/vibe-game/skills/tune-game-feel/references/hiding.md) (5 lessons on cover, guards and warning marks) and [clues](plugins/vibe-game/skills/write-game-scenes/references/clues.md) (6 lessons on what the player has to notice, compare and read). The first lines of the lesson pages lead there.
+
+**Added:** `walking` 13 to 15 (held poses, one clip in two states, balance), `light` 12 to 15 (the way through a dark place, things on a wall, lamps near a speaker, paint beside paint), `film-camera` 10 to 13 (what must never be seen, somebody who changes places, the general camera, props seen close). Two traps on the Unreal page.
+
+**Changed, lessons:** new cases or sharper checks in `walking` 1, 3, 6 and 10, `light` 2, 5, 7 and 9, `film-camera` 1, 3, 4 and 8, `measure-first` 4, 5, 8, 9, 11, 17 and 25, `robot-playtest` 4, 7 and 24, `split-game-work` 7, 10, 12, 13 and 17, `tune-game-feel` 19 and 25, `start-a-game` 23, `match-the-look` 18, `write-game-scenes` 15, 16 and 22.
+
+**Confirmed since the last round:** loading clothes, hair and large pictures once at the start (`measure-first` 17) took the pictures that stood still while playing from 0.54 to 0.80 s down to at most 0.063. Four kinds of faults in walking, repaired on the test stand, are gone or fewer in the running game too; one new small slide came up that the stand had not shown.
+
+**Not proven:** the new heights of cover, the full and even row with one empty place, the dimmed choices and the refreshed bones are written or calculated and have not been seen in the game yet. Each lesson says so. No lesson of this round was tested on an agent, and no skill was changed.
