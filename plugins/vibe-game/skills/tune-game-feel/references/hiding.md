@@ -21,3 +21,12 @@ How guards search, how hard they are and how long the player waits: lessons 11, 
 5. **Let the first picture of a way past a guard show four things: the exit, the cover, the guard, and where the guard looks.**
    Why: one place felt unfair, because the guard stood over the player before any mark appeared. In a later run a reviewer found it readable without a hint: the exit was lit and in view from the first step, the cover lay beside the straight way, the guard stood dark before a lit wall, and a cone of light showed where the guard looked. (*seen* once, in pictures; not tested with players)
    Check: give somebody that one picture and let them point at all four.
+6. **Let a warning begin when the player can already look and move, and put it on their way in their picture.**
+   Why: the signal of a danger was planned for a moment in which the hero lifts something heavy and the camera looks at a door. The danger came from behind the camera, so the warning was none. Now it begins 0.6 s after the player can look and move again. The car itself stands 60 degrees beside their view, and only its light reaches the picture. (*simulated*, not built yet)
+   Check: before you place a signal, open a real picture of that very moment and point at the spot where it will appear. Two events that look alike, such as the lamps of a car and a flash, never come within two seconds of each other. (our own limit)
+7. **Let the rule that catches the player have the same shape as the light the player sees.**
+   Why: the rule looked 50 degrees to each side, while the lamps lit a strip 8 m wide. So one would have been caught where it looks dark. The other way round one stands in the light and nobody sees it. (*simulated*, found before it was built)
+   Check: draw the area of the rule and the lit area on one map: they cover each other. Then stand just inside and just outside of the edge.
+8. **Send several kinds of players through a moving danger before you write its code, and write down the fate that each one should get.**
+   Why: one robot on the straight way had shown only that nobody sees the player there. Many simulated players, at half a second for each run, showed that one of the planned rules left no safe answer at all. (*simulated* once)
+   Check: somebody who goes at once, who hurries, who walks without looking, who looks up after 1, 2 or 3 seconds, who stays in the open, who waits, and who is already past the middle. Each gets the fate you wrote down, and each danger has at least one safe answer.
