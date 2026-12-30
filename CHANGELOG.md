@@ -374,3 +374,19 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `film-camera` 1, 2 and 8, `light` 12, 14 and 15, `match-the-look` 9, `measure-first` 18, 22 and 25, `robot-playtest` 4, 23 and 25, `split-game-work` 2 and 14, `tune-game-feel` 19, `write-game-scenes` 8, 16 and 21.
 
 **Not proven:** the limits for a fair danger (3 s in the picture, 1.5 s from the first touch) are our own choice and have not been tried. The repairs for the close-up, the double use of a sign, the penalty and the grainy shadow are written or planned, not confirmed in the game. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, fifteenth round
+
+**Why this round:** the repairs of the last two rounds were looked at in the running game, three jumps of the camera were traced to their causes, and one of our explanations turned out to be wrong.
+
+**Corrected:** `write-game-scenes` 16 said that a book was a checkerboard because only its pages had been loaded at the start. The book was loaded too, and the checkerboard stayed. The lesson now names what the engine's code says.
+
+**Confirmed, one run each:** the face that stays in the picture through a silence (`film-camera` 15), one meaning for a struck line (`clues` 7), the passage that a penalty had dropped by mistake (`robot-playtest` 25), lighter paint behind a dark figure (`light` 16), a darker kerb (`light` 15), and lamps taken out of MegaLights against a coarse grain (Unreal page).
+
+**Added, one page:** [a camera that jumps while playing](plugins/vibe-game/skills/tune-game-feel/references/play-camera.md) (5 lessons). The first lines of the lesson page lead there.
+
+**Added:** `walking` 16 and 17 (a held foot at its limit, a hand that is too near), `hiding` 10 (no failure for what the player did not cause), `clues` 8 and 9 (what stays behind, when a text goes), `film-camera` 16 to 19 (gestures without their thing, extras with the same face, swaps in a running shot, a reaction over a cut).
+
+**Changed, lessons:** new cases or sharper checks in `film-camera` 1, 11 and 15, `hiding` 6, `light` 1, 3 and 14 to 18, `walking` 3, `measure-first` 9 and 13, `robot-playtest` 9 and 25, `split-game-work` 8, 10, 15 and 17, `tune-game-feel` 25, `write-game-scenes` 10, 14, 16 and 20.
+
+**Not proven:** the repairs of the camera jumps, of the held foot and of the reaching hand were tried outside the engine only. The cure for the passer-by, the stains along a seam and the reaction over a cut are written or planned. No lesson of this round was tested on an agent, and no skill was changed.
