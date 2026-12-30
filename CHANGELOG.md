@@ -390,3 +390,19 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `film-camera` 1, 11 and 15, `hiding` 6, `light` 1, 3 and 14 to 18, `walking` 3, `measure-first` 9 and 13, `robot-playtest` 9 and 25, `split-game-work` 8, 10, 15 and 17, `tune-game-feel` 25, `write-game-scenes` 10, 14, 16 and 20.
 
 **Not proven:** the repairs of the camera jumps, of the held foot and of the reaching hand were tried outside the engine only. The cure for the passer-by, the stains along a seam and the reaction over a cut are written or planned. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, sixteenth round
+
+**Why this round:** a new version of the game was played by robots and looked at picture by picture, and the camera was set free, so that the player can look at the hero from every side.
+
+**Corrected:** `write-game-scenes` 16, a second time. Three causes for a grey checkerboard were named, each was repaired, and the checkerboard stayed. The lesson now says what the game itself wrote down, and to stop guessing after the second wrong guess. `light` 18: the weak light that was to help dark hair changed nothing one could see. `split-game-work` 10 no longer guesses why a job took nine minutes: with two threads for two cores it takes seconds.
+
+**Confirmed in the running game:** the way into and out of a close-up (`film-camera` 14), extras without twins (`film-camera` 17), two camera jumps and the cut at the end of a film (`play-camera` 2, 3 and 5), the held foot after a stop (`walking` 16), the reaching hand (`walking` 17), and the times of a calculated danger (`hiding` 6).
+
+**Added, one page:** [clothes](plugins/vibe-game/skills/build-game-assets/references/clothes.md) (4 lessons). The first lines of the lesson page lead there.
+
+**Added:** `play-camera` 6 to 9 (what a cure for a jump does to the picture, the height of the head, a view that turns all round the hero, the view from the front), `hiding` 11 to 13 (a grid instead of one point, what stands above the cover, a near miss that explains itself), `film-camera` 20 (new prop, old camera), `light` 19 to 21 (a change of shadows, the hero from the front at night, a lawn), `sound` 17 (one button for each voice). One row on the Unreal page.
+
+**Changed, lessons:** new cases or sharper checks in `build-game-assets` 20, `clues` 8, `film-camera` 1 and 18, `hiding` 8 and 10, `light` 5, 6, 14 and 17, `match-the-look` 15, `measure-first` 5, 9, 11, 13, 15, 18, 24 and 25, `robot-playtest` 4, `split-game-work` 6, 7 and 23, `walking` 2 and 6, `write-game-scenes` 5 and 20. The page on the camera while playing has a wider title.
+
+**Not proven:** the cures for the checkerboard, for the camera inside a prop and for cover that shows the hero are written or decided, not seen in the game. The light for the face, the light for the hair, the lawn and the taken-in jacket were judged in test pictures or not at all. No lesson of this round was tested on an agent, and no skill was changed.

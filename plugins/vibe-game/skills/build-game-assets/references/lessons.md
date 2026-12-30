@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Sound has its own page: [sound.md](sound.md). How a body walks, turns and stops: [walking.md](../../tune-game-feel/references/walking.md).
+Sound has its own page: [sound.md](sound.md). How clothes fall and fit: [clothes.md](clothes.md). How a body walks, turns and stops: [walking.md](../../tune-game-feel/references/walking.md).
 
 ## Objects
 
@@ -73,7 +73,7 @@ Sound has its own page: [sound.md](sound.md). How a body walks, turns and stops:
     Check: the whole path and not a part of it, after each build of the map. For example to every cell of a castle. Ask the game's own rule in the finished level how far each door opens: 30 s for all of them. When walls become boxes, project all four corners on the direction of the wall. The longer length round the average middle pushes the box into the next opening at every slanted corner.
 20. **Choose fine walk-map cells for rooms.**
     Why: cells of 19 cm closed every opening up to about 1.10 m for a person of 35 cm radius; cells of 4.75 cm opened them. (*measured*)
-    Check: the tile size is a whole number of cells, or gaps appear at every seam (10 cm in one case).
+    Check: the tile size is a whole number of cells, or gaps appear at every seam (10 cm in one case). Outdoors the cells are often coarser. Between two things set down close together 0.95 m were wide enough for the player and closed on the map (calculated); with fine cells there the robot went through, somebody on its shoulder. (*seen* once)
 21. **Use named marks from the map file, never coordinates in the code of a level.**
     Why: every change of the map broke fixed positions. (*seen* several times) Names need marks too: a small map showed the name of the nearest road, and on large private grounds that was the wrong street. (*seen* once)
     Check: after each change of the map, start every step once; it takes minutes. Read the shown address at every place that has one.
