@@ -348,3 +348,15 @@ What changed, why, and what it is based on.
 **Confirmed since the last round:** loading clothes, hair and large pictures once at the start (`measure-first` 17) took the pictures that stood still while playing from 0.54 to 0.80 s down to at most 0.063. Four kinds of faults in walking, repaired on the test stand, are gone or fewer in the running game too; one new small slide came up that the stand had not shown.
 
 **Not proven:** the new heights of cover, the full and even row with one empty place, the dimmed choices and the refreshed bones are written or calculated and have not been seen in the game yet. Each lesson says so. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, thirteenth round
+
+**Why this round:** two repairs that the last round called "not seen yet" were seen in the running game.
+
+**Confirmed:** bones refreshed when the camera leaves the hero's eye (`tune-game-feel` 19 and the Unreal page), by one pair of pictures. Dimmed choices beside a recommended one at full light (`write-game-scenes` 15), measured in the picture; no player has been asked.
+
+**Added:** `hiding` 6 to 8: a warning that begins when the player can look, a rule with the same shape as the light, several kinds of players sent through a moving danger before its code is written.
+
+**Changed, lessons:** new cases or sharper checks in `measure-first` 5, `tune-game-feel` 21 and `write-game-scenes` 17.
+
+**Not proven:** the three new lessons come from a calculation; the danger they speak of has not been built yet. No lesson of this round was tested on an agent, and no skill was changed.
