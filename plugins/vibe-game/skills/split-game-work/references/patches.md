@@ -1,0 +1,26 @@
+# Lessons: many changes, one project
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+How one change is delivered: lesson 5 of [lessons.md](lessons.md). Scripts that write only when they are told to: lesson 25 there. Generators: lesson 15.
+
+1. **Rehearse the whole row of changes on a clone, in the order in which they will go in.**
+   Why: thirteen changes from four helpers went into the project one after the other without a surprise. (*measured* once)
+   Check: on the clone each change is looked at, written, and has to refuse a second time. Then the same script runs again with one more word, on the project, and stops at the first error. It ends with checks over the whole: names, old clips, and each changed file with its lines added and lost. A clone takes no space where the file system shares its blocks (`cp -c` on a Mac).
+2. **Count the lines of every shared file before and after: some more, none lost.**
+   Why: a script opened a list for writing and read it in the same expression. Opening empties the file at once, so a list of 98 names would have shrunk to its own 6. The first rehearsal said "good", because it had counted only the new files. (*measured* once, on a copy)
+   Check: read everything first, then open for writing. The rehearsal compares each file that was touched with its original and says "6 more, 0 lost". The script itself refuses to write when anything is lost.
+3. **Load and run the finished file once. Lines that fit prove nothing.**
+   Why: a text that was put into a large shared script used eight names that stood there already. The later one wins without a word, for everything above it too: 13 old clips and all six new ones would have come out wrong or broken. Every comparison of lines had been green. (*measured* once, on a copy)
+   Check: no name is made twice. Every old product is made with the old file and with the new one, and both are equal (ours: 227 clips in 20 s). A check that stops because a helper file is missing on the clone has proven nothing: complete the clone and run it again.
+4. **Stamp a cache with a version number that you raise on purpose, not with the source of its tool.**
+   Why: a list held, for each recorded voice, the places where the lips close, stamped with the sound and with the whole source of the tool that listens. A harmless change of the tool made every entry count as old, and the next tool would have gone on without them, without a word. (*seen* once)
+   Check: the number rises only when the result changes. Whoever reads the cache stops when most entries are out of date.
+5. **Make the real result the default of a generator, and the exception a switch.**
+   Why: a generator left out what nobody can see only when a variable had been set. Run without it, it brought back 300 parked cars and 2,300 other things. Only the comparison with the last good output showed it, before anything was taken over. (*measured* once)
+   Check: started without any switch, the generator makes what the last build has.
+6. **Before you clear away old work, ask which scripts still name it.**
+   Why: 3 GB of old takes and models could go. Fifteen other folders had to stay, because scripts still read them. (*seen* once)
+   Check: list by name and size, and search all scripts for each name. What was made for the owner is compared byte for byte with its second copy. Then the owner says yes, and only what nobody names is deleted.

@@ -55,3 +55,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 17. **Give each voice that somebody has to choose a file and a button of its own.**
     Why: three voices for one person were sent as three separate sounds, one press for each, because the page with the question could show only pictures and links. The answer was there within five minutes. (*seen* once) One long file with time marks makes the listener search, and without a player on the page nobody can jump to a mark. (a judgement)
     Check: every choice plays with one press, and all say the same lines at the same loudness. The name on the button is the name in the list, so that the answer cannot be misread.
+18. **Do not write a name or a very short word in capitals when a voice service is to stress it.**
+    Why: a name and a word of two letters stood in capitals. The service spelled both of them letter by letter, in all three takes. Written normally, all 18 words of the line were right. (*measured* once, with a speech recogniser)
+    Check: capitals only on ordinary words of four letters or more. Two cheap signs: the recogniser writes single letters, or a short word lasts longer than a second. Every take goes through this before anybody listens.

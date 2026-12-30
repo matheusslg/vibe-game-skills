@@ -15,7 +15,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Check: the plan names one or two known games it plays like, and the person has said yes.
 4. **Show the person fresh pictures from the running game at every milestone, unasked.**
    Why: the person had to ask three times. At the first look they saw many visual faults at once. (*measured* once)
-   Check: every report has pictures or 30 s of film from the current build, with its number.
+   Check: every report has pictures or 30 s of film from the current build, with its number. Our newest form of it is one page with every step of the mission as a strip of pictures, pairs of before and after, and a box for comments that go straight to whoever leads. (new, not judged yet)
 5. **Write limits for triangles, lights, memory and frame time before the first asset.**
    Why: a large studio lists late budgets among its mistakes. A script that allowed 25 loose parts in an object refused a build with 26. ([source](https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Tremblay_Charles_Anatomy_of_a.pdf), *measured*)
    Check: a script prints value and limit for each asset and stops above it.

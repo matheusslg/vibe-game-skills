@@ -33,3 +33,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 9. **Take the text of a line away when the voice ends, not when the pause after it ends.**
    Why: a text lived as long as voice and pause together. A question of about 2 s, to which nobody answers, stood for 5 s more under a silent face and looked like a line that was not over. That nobody answers was the answer. (*seen* at two places, cause read in the code) Now the text goes 0.8 s after the voice, and the pause is as long as before. (*seen* once)
    Check: list the lines with a pause of more than a second, and look at the picture one second after each voice: no text.
+10. **When a stretch of a scene is empty, search the later lines for something that is told and never shown.**
+    Why: in one stretch the player had nothing to do but wait and look for about half a minute. (*seen* once) A later line spoke of something that nobody had ever seen. Shown there, it fills the stretch without a new word. (accepted on paper, not in the game yet)
+    Check: list everything that somebody in the story only tells. Each of it is shown before, or is doubtful on purpose.

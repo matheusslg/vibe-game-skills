@@ -4,11 +4,11 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Lamps, signs, wet ground and surfaces in the finished place have their own page: [light.md](light.md).
+Lamps, signs, wet ground and surfaces in the finished place have their own page: [light.md](light.md). Houses and gardens seen from outside: [outside.md](outside.md).
 
 1. **Compare your picture with a target picture in numbers before you change a light.**
    Why: "too hard and too warm" became colour strength 20 against 11, nearly black area 9% against 1.7%, cold colour in one area 0.1% against 3.9%: a list in order. (*measured*)
-   Check: the same script on both pictures; ignore differences under about 15%.
+   Check: the same script on both pictures; ignore differences under about 15%. A trial level has a light of its own: measure the same three spots in the target, in the game and in the old state of the trial, and use the ratio. A lawn that seemed "a bit bright" was twice as bright as its target. (*measured* once)
 2. **Touch global saturation last.**
    Why: the slider reached the number and turned the strongest colours grey. Paler light sources, softer contrast and lighter shadows brought colour strength from 20 to 11.5 with those colours alive. (*measured* on screenshots)
    Check: the strongest colours keep their strength while the average falls.
