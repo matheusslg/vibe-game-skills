@@ -52,3 +52,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 16. **Let sound alone hold a dark picture for about 10 seconds, not longer.**
     Why: 26 s of black and 17 s behind shut slats read well in the list of shots and were too long in the film. (*seen* once) About 10 to 12 s in the dark, or 10 s of an empty room, still felt tense to us; after that one thinks that the game hangs. (a judgement, from films) A sound that goes on can also say "safe now": while the car can still be heard driving off, the hero may already come out. That saved 8 s of an empty room. (*simulated*, not seen in the game yet)
     Check: write the seconds without a picture into the list of shots. Over 12 there is something to see.
+17. **Give each voice that somebody has to choose a file and a button of its own.**
+    Why: three voices for one person were sent as three separate sounds, one press for each, because the page with the question could show only pictures and links. The answer was there within five minutes. (*seen* once) One long file with time marks makes the listener search, and without a player on the page nobody can jump to a mark. (a judgement)
+    Check: every choice plays with one press, and all say the same lines at the same loudness. The name on the button is the name in the list, so that the answer cannot be misread.
