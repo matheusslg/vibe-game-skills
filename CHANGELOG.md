@@ -436,3 +436,15 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `film-camera` 20, `hands` 4, 8 and 9, `light` 1, 3, 11 and 13, `measure-first` 4, 5, 11 and 18, `outside` 1, `split-game-work` 12, 14, 16, 17 and 21.
 
 **Not proven:** most of the page about hands was checked on files. The house and the hedge are a trial, and their cost has not been compared. The faster lamp of the guard, the guard at the gate, the two black pictures and the resting hand before a cut are written or built, not seen in the game. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, nineteenth round
+
+**Why this round:** a whole script was read by fresh readers, a film with choices in it was built, a power cut stopped the second computer in the middle of a queue, and a new version of the game was played through and filmed.
+
+**Confirmed in the running game:** a bandage that is fitted to the right hand lies well (`hands` 8), what the light falls on is seen (`hiding` 14, six robots), a guard now stands where an open gate had been left empty (`hiding` 17). In the trial level new walls and hedges cost less than the old ones (`outside` 7).
+
+**Added:** three pages. `write-game-scenes/references/readers.md`: spoken lines, tested with fresh readers (10 lessons). `write-game-scenes/references/choices.md`: choices inside a film (7). `split-game-work/references/queue.md`: a queue of jobs on a second computer (6). On the older pages: `hands` 18 to 25, `outside` 8 to 11, `hiding` 18 to 20, `patches` 10 to 12, `light` 23 and 24, `clothes` 10 and 11, `walking` 20, `film-camera` 25, `clues` 12, `sound` 19, and three rows on the Unreal page.
+
+**Changed, lessons:** new cases or sharper checks in `hands` 1, 3, 7, 8 and 10, `hiding` 8, 14 and 17, `light` 7, 11, 17 and 19, `outside` 1, 2, 5 and 7, `patches` 8 and 9, `measure-first` 4, 9, 18 and 25, `robot-playtest` 18, `split-game-work` 14 and 17, `sound` 3, 13 and 18, `walking` 12 and 14, `clothes` 7, `clues` 3, `film-camera` 9 and 24, `match-the-look` 14, `build-game-assets` 12.
+
+**Not proven:** the readers were all sessions of one model, and nobody has compared them with people. The film with choices, the new grips, the strip of cloth, the beam of the hand lamp and the even flash were checked on files, by calculation or in drawings, not in the running game. No lesson of this round was tested on an agent, and no skill was changed.

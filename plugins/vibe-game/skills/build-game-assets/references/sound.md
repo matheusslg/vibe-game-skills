@@ -12,7 +12,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Check: mark the peak in the sound and the event in the movement; the same time within one or two frames.
 3. **Test speech with a speech recogniser in the loudest scene.**
    Why: voices raised by a quarter cut wrong words in the loudest scene from 6.6 to 4.0%; in a quiet one they stayed at 2.9% (26 lines). (*measured*)
-   Check: wrong words in noise stay close to the quiet value.
+   Check: wrong words in noise stay close to the quiet value. A recogniser guesses by sense: it wrote an ordinary word for a similar rare one in every take. A second check without a language model, which scores the letters (wav2vec2 with CTC loss), decided it: 11 for the right word against 26. The first finds words too many, the second words that sound wrong. Listen to names at the very start of a line: they were unclear in 3 of 6 takes. (*measured* once)
 4. **Turn down groups while somebody speaks, and never drop a voice.**
    Why: other sounds go down 8 to 9 dB in 0.15 s and return in 0.6 s. A limit of 32 sounds removes far and unimportant ones first. (*measured*)
    Check: count the sounds at the busiest place; every line can be heard.
@@ -42,7 +42,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Check: a script prints for each line the place that plays it; 0 without one. The rehearsal takes the lengths 0.5, 1 and 1.5 through every step, from the recording to the last table, and refuses to write anything when one step fails.
 13. **Bring a scene with quiet and loud lines to its loudness with one fixed gain and a limiter, not with an automatic leveller in one pass.**
     Why: one pass of ffmpeg's `loudnorm` turns the quiet lines up and the loud ones down while it runs. A talk with quiet and with shouted lines kept a loudness range of only 3.6 LU; with one gain for the whole scene and a limiter it kept 6.8. (*measured* once, on one recording)
-    Check: measure the loudness range (LRA, for example with ffmpeg's `ebur128`) before and after: it stays nearly the same. Then listen to the quietest line beside the loudest.
+    Check: measure the loudness range (LRA, for example with ffmpeg's `ebur128`) before and after: it stays nearly the same. Then listen to the quietest line beside the loudest. Measure very short lines beside the other lines of the same speaker: under 1.3 s they came out 4 to 5 dB too loud. (*measured* once)
 14. **When a line sounds too soft, check first that both its ends are there.**
     Why: one line was 11 dB softer than the others of its speaker, and the order was to turn it up. That would have been wrong. Two speakers had been recorded in one take, and the cut between them went through the word: 0.22 s of it was in one file, the rest at the start of the next speaker's. So a script searched every file in its take by the sound itself. It found 227 of 306, and 16 files from four takes were cut wrong. Cut again from the same takes, the line was as loud as the others. (*measured* once; no person has listened to the new cuts yet)
     Check: compare both ends of each file with its take; the cut lies in the quietest place nearby. A speech recogniser that writes down what it hears finds a cut word too.
@@ -57,4 +57,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
     Check: every choice plays with one press, and all say the same lines at the same loudness. The name on the button is the name in the list, so that the answer cannot be misread.
 18. **Do not write a name or a very short word in capitals when a voice service is to stress it.**
     Why: a name and a word of two letters stood in capitals. The service spelled both of them letter by letter, in all three takes. Written normally, all 18 words of the line were right. (*measured* once, with a speech recogniser)
-    Check: capitals only on ordinary words of four letters or more. Two cheap signs: the recogniser writes single letters, or a short word lasts longer than a second. Every take goes through this before anybody listens.
+    Check: capitals only on ordinary words of four letters or more. Two cheap signs: the recogniser writes single letters, or a short word lasts longer than a second. Every take goes through this before anybody listens. Count the words: a line of one word was spoken twice in 2 of 4 takes. (*measured* once)
+19. **Give a voice service directions that nobody could say aloud.**
+    Why: directions in square brackets were spoken before the line in 3 of 4 takes when they were phrases, and in 0 of 4 when they were plain adjectives. (*measured* once, with one service)
+    Check: "[low, sudden]", never something that could be a sentence of the character. Every take goes through a speech recogniser that counts words too many.

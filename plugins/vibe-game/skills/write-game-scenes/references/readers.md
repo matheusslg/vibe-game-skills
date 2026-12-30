@@ -1,0 +1,38 @@
+# Lessons: spoken lines, tested with fresh readers
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+A fresh reader is a new session of a language model that gets the text and the questions and nothing else. This page is about the test, not about how to write a line. All of it comes from the script of one game and from one model, so the readers agree with each other more than people would. One reader is a sign, not a proof. What each speaker wants: lesson 19 of [lessons.md](lessons.md).
+
+1. **Ask two questions about every line: does it answer the line before it, and would this person say it right now?**
+   Why: 6 of 39 spoken lines failed in one part and 13 of 97 in two others. Three earlier readings, which had asked whether the talk sounds natural, had let them pass. The most frequent fault was a missing reaction, not a wrong word: no thanks after a kindness, no answer to being sent away. (*measured* once)
+   Check: the reader goes line by line and lists only what fails, the worst first. A brief that asks for faults gets faults, so count how many there are and read each one before you change anything.
+2. **Cover the names and let a reader say who speaks.**
+   Why: 29 lines of six people: with the old words two readers found 24 speakers each, with the new words 27 each. (*measured* once) What they said beside the count was worth more: who sounds like whom, who has no voice yet, and which line sounds most written.
+   Check: give the old words to another reader as a second list, or you cannot say what the new words did. After a repair test all lines again: one line that had been made less written lost its speaker. Two people who work together are the hardest to tell apart. Every list has a "most written" line, a good one too.
+3. **Ask what one person thinks of the other, and which line shows it.**
+   Why: three readers got the beginning of a story and no word about what was hoped for. All three described the same relation and named the same lines. (*seen* once) Whoever wrote the scene cannot check this, because they know what was meant.
+   Check: ask openly and say nothing about the result you want. One reader for each version cannot tell you which version is better.
+4. **Ask which line the reader had to read twice.**
+   Why: the question sounds like style, and it finds facts that do not fit: a promise for a time after the appointment, "the key" when another key was seen last, a question about somebody whom nobody has mentioned. One of these holes was already in the game, and nobody had seen it. (*seen* once)
+   Check: sort the answers. A reader of one part also stumbles over what an earlier part explains.
+5. **Give each part a reader of its own for the tone, and then one reader the whole script for the facts.**
+   Why: readers of single parts found no contradiction between the parts. One reader of the whole, about 3,700 words, named 18 points, and seven of them looked real. Six were repaired and one stayed on purpose. (*measured* once)
+   Check: for the whole ask only about facts: who knows what, who has met whom, which times and numbers. Let the reader tell the story in six sentences and say where they had to guess. Write your own list before the answer comes: seven points stood on both lists, and nobody had to weigh those.
+6. **Take the reader's finding, not the reader's sentence.**
+   Why: the fault was usually real. The version that the reader offered often was not: they took one person for another and invented a fact about a third. (*seen* once) Readers also pull in different directions: one wanted three sentences to do the same job, the next one heard them as a list.
+   Check: sort each finding first: the story, the wording, or the file (a stage direction that had been lost, an ending that was missing). Look up the facts before you write the new line. Somebody holds the earlier answers beside the new one.
+7. **Read every repaired line again, with the line before it and the line after it.**
+   Why: 5 of 18 repaired lines failed again. (*measured* once) One failed twice for the same reason: a person who is alone described what the player sees.
+   Check: after the second failure ask whether the line needs words at all, or give the person somebody to answer. Read all promises, all jokes and all closing lines of a scene side by side: each can be good alone and still sound like a list.
+8. **Take out of the text everything that answers your question.**
+   Why: headings and author's notes in the file named the very thing that the readers were to find out. (*seen* once)
+   Check: the reader gets the spoken lines and what one sees, no titles, no notes, and no word about what is tested. Everything else stays in: when a line is missing by accident, the reader reports a hole that is only in the file.
+9. **When a sentence answers an earlier scene, ask what it means and where the reader had to guess.**
+   Why: three sentences looked back at a scene that the reader had not seen. Two said what somebody will do, and they were understood although the reason was guessed wrong. The third only stated a fact and was misunderstood. (*seen* once)
+   Check: "what does this mean?" finds more than "is this good?". When three sentences in a row do the same job, look whether the third does it too.
+10. **Before you rewrite a line for its sound, write down what it has to tell.**
+    Why: a new version sounded better, and the reason why somebody had come was gone. (*seen* once) Of fifteen repairs two were no clearer than the old line, and the old line came back, which also saved a recording. (*measured* once)
+    Check: look for each fact in the lines, not in the plan: a document explained one point, and nothing in the game said it. A reason that somebody made up in a note soon stands in three other files as a fact, so look it up in the accepted scene before you write "because".

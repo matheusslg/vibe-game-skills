@@ -14,7 +14,7 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
    Check: write one sentence for each photograph: what does it prove? That thing fills the frame, and no two frames look alike.
 3. **Show before and after from the same place, in the same size and light, one after the other.**
    Why: side by side, in two sizes and two kinds of light, the player compares the pictures and not the things. When the old picture is larger and brighter, one sees that something has changed and does not understand what. (*seen* once, a judgement of one reviewer)
-   Check: lay both pictures over each other: only the change differs. Nothing black lies between them.
+   Check: lay both pictures over each other: only the change differs. Nothing black lies between them. Whatever stands in only one of two pictures reads as a clue, also a stool or a lamp that the story brings in later. (*seen* once)
 4. **Put both halves of a comparison before the player at the same moment.**
    Why: a clue made of a time (since when somebody has been at work) says nothing while the other time is not there to compare it with. (a judgement of one reviewer) The same number on a paper in the hand and on a key on the wall, both in one picture, explained itself without a word. (*seen* once)
    Check: for each clue write down the two things that have to be compared, and point at both in one picture of the game. In a table show the head of the column before the row.
@@ -39,3 +39,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 11. **When a clue lies in a line and in a thing, look at the thing before you say that the player can find it.**
     Why: somebody says in passing that something was done for everybody. On a list the player was to find the one for whom it was not done, and the list had no column for it. (*seen* once, on the drawing)
     Check: for each such line: where does the player see it? One column that is full, with one gap in it (lesson 1).
+12. **Check the names on all printed papers of a story against each other.**
+    Why: the same surname stood on an old list and on a sheet of staff, by accident. A player would have taken it for a clue. (*seen* once)
+    Check: one list of all names on papers, signs and screens. Each name that comes twice is meant.
