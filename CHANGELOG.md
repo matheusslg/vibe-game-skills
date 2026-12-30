@@ -458,3 +458,15 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `readers` 1 and 3, `choices` 5 and 7, `film-camera` 25, `patches` 9 and 10, `hands` 3 and 16, `build-game-assets` 4 and 17, `outside` 5, `measure-first` 18 and 25, `split-game-work` 15 and 21.
 
 **Not proven:** the page of advice is not in this library yet, and its judge asked the same questions that it teaches. The flash, the sizes for the hair and the changed word have not been seen in the game. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, a tenth skill
+
+**Added:** `people-in-crime-stories`, a guide for the people and the dialogue in a crime story, with a page on how people talk and a page of eight things from old books to look up.
+
+**Why:** scenes written by an agent were correct and dead: the clue came first, everybody had the same first idea, and people talked like information.
+
+**Based on:** old trial reports, stories and essays, three of the books read whole, and small blind tests. The present text ran once, two scenes with it and two without: 8 and 7 out of 10 against 4 and 6. The page on talk ran once, three talks with it and three without: 6 of 48 lines failed against 19 of 47. A second judge, asked only which talks they would rather go on listening to, put the three with the page first.
+
+**Tried and left out:** the eight things from old books as a part of the guide (one of two scenes borrowed a person from them), and a sentence "after an answer that surprises, the next line is about that answer" (it worked in two of three talks, and we had asked for all three beforehand).
+
+**Not proven:** one brief and one judge for each count, and writers and judges were all AI models. The first judge of the talks asked the same two questions that the page teaches. The guide and its page on talk were never run together. It is not shown that it makes plots better or more different. There is no task for it in `evals/` yet. After the tests two expressions were reworded, and the notes on tests, links and sources were added; nothing else in the guide.

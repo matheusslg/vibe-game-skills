@@ -45,6 +45,7 @@ You get at most three questions, then a `PLAN.md` with ten to twenty targets tha
 | `tune-game-feel` | controls, camera, hits, difficulty | starting numbers |
 | `robot-playtest` | can it be finished? how often does it start? | `playlog.py` judges a robot's run, `starts.py` counts good starts |
 | `write-game-scenes` | story, missions, cutscenes | the scene table |
+| `people-in-crime-stories` | people and dialogue in a crime, detective or thriller story | a story sheet, a page on how people talk |
 | `split-game-work` | several agents or people at once | brief template, `shell.py` shell scripts that hide a failed step |
 | `learn-from-this-game` | before new work, after a mistake | `lessons.py` the lesson book, `listen.py` for an agent that learns from the others |
 
@@ -93,7 +94,18 @@ What this does **not** show:
 - `match-the-look`, `split-game-work` and `learn-from-this-game` were not tested in this table, and no single lesson page has been tested yet.
 - Nobody has measured whether the finished games are more fun. Only players can say that.
 
-These eleven tasks, and one that came later, are in `plugins/vibe-game/evals/`. To repeat the measurement (it uses your own plan; ours cost about 32 dollars in all):
+**The guide for people in crime stories was tested another way,** by hand and outside the tasks above. Writers got a short brief with or without the guide, and a judge who was not told about a test marked the scenes.
+
+| | without | with |
+|---|---|---|
+| present text, two scenes each, marks out of 10 | 4 and 6 | 8 and 7 |
+| its page on talk, three talks each: lines that fail | 19 of 47 | 6 of 48 |
+| the same talks, average mark out of 10 | 4.7 | 8.0 |
+| the same talks, a second judge: "which would you rather go on listening to?" | places 4 to 6 | places 1 to 3 |
+
+The limits: one brief and one judge for each row, and writers and judges were all AI models. The first judge of the talks asked the same two questions that the page teaches. The guide and its page on talk were never run together. After the tests two expressions were reworded. Nobody has shown that it makes plots better or more different, and there is no task for it in `evals/` yet, so you cannot repeat this with one command.
+
+The eleven tasks above, and one that came later, are in `plugins/vibe-game/evals/`. To repeat the measurement (it uses your own plan; ours cost about 32 dollars in all):
 
 ```
 claude plugin eval plugins/vibe-game --runs 3 --scaffold --allow-tools Bash Write Edit --trust-plugin --keep-temp --no-publish --json result.json
@@ -126,5 +138,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: a lesson needs a number and a 
 
 - No engine manual. Read the engine's current documentation, or use skills made for it beside these: [Unreal](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin), [Unity](https://github.com/Unity-Technologies/skills), [Blender checks](https://github.com/EL4CTEO/blender-skills), [three.js](https://github.com/majidmanzarpour/threejs-game-skills), [many engines](https://github.com/gamedev-skills/awesome-gamedev-agent-skills).
 - Not the first to do any of this. Robot players, checks for 3D models and comparing with a reference picture exist elsewhere too; here they work together and with any engine.
-- No studio with fifty roles. Nine short skills, so that your agent still has room for your game.
+- No studio with fifty roles. Ten short skills, so that your agent still has room for your game.
 - No promise that a game becomes good. Numbers show where you are; taste decides where to go.
