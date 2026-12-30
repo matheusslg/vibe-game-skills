@@ -4,6 +4,8 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
+Lamps, signs, wet ground and surfaces in the finished place have their own page: [light.md](light.md).
+
 1. **Compare your picture with a target picture in numbers before you change a light.**
    Why: "too hard and too warm" became colour strength 20 against 11, nearly black area 9% against 1.7%, cold colour in one area 0.1% against 3.9%: a list in order. (*measured*)
    Check: the same script on both pictures; ignore differences under about 15%.

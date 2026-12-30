@@ -22,9 +22,9 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 6. **Leave the game alone in its menu for three minutes in every round.**
    Why: an engine clears unused memory about every 60 s; a menu picture vanished and the game crashed. All robots had started to play after 5 s. (*measured*)
    Check: three idle minutes in menu and pause without a crash.
-7. **Suspect the robot's position before you blame an action.**
-   Why: the same action scored 58% from one fixed place and 0% from a bad one. Choosing among 24 places gave 94%. (*simulated*)
-   Check: write down how much of each action takes effect. Before you report a fault from the pictures of a robot run, search the log at that second for skip, jump and wait: dirt that "vanished by itself" was a part that the robot leaves out. (*seen* once)
+7. **Suspect the robot before you blame the action or the level.**
+   Why: the same action scored 58% from one fixed place and 0% from a bad one. Choosing among 24 places gave 94%. (*simulated*) It came back with levels. A robot turned round at an open door for 100 s, because it took two guards who sat over their coffee for guards on their round. Another chose its next goal while it still stood on the threshold, ran into the open door, slid back and chose again, 61 times. The way was free both times. (*seen* once each)
+   Check: write down how much of each action takes effect. Before you report a fault from the pictures of a robot run, search the log at that second for skip, jump and wait: dirt that "vanished by itself" was a part that the robot leaves out. (*seen* once) When it is stuck, ask first whether a player would be stuck there too, and whether the robot sees what a player sees. It goes all the way through a door before it decides again, and it knows when a scene leads a guard. Its pictures show where the robot looks: read in the code where the player's camera stands before you say "they cannot see the way".
 8. **Try every route in a small simulation before a full build.**
    Why: 23 of 90 failed, all for one reason that a small simulation showed. After the repair 90 of 90 passed, each alone. (*simulated*)
    Check: all routes, then again with everything else moving. For example the rounds of the guards in a castle.

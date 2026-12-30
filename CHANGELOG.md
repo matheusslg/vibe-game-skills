@@ -320,3 +320,15 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `start-a-game` 11 and 16, `tune-game-feel` 12, `build-game-assets` 17, `measure-first` 15 and 25, `split-game-work` 14 and 16, `robot-playtest` 15.
 
 **Not proven:** the first grey map found two faults on paper; the new way has not been played yet. The cure for walking diagonally was tried outside the engine only. No lesson of this round was tested on an agent.
+
+## 2026-12-30, eleventh round
+
+**Why this round:** one night in which a robot played, several people looked at its pictures, and eight areas wrote down what they had learned. Most of it was about things that no log reports: a black room, a figure that glides, a camera that looks at the wrong thing.
+
+**Added, three pages:** [walking](plugins/vibe-game/skills/tune-game-feel/references/walking.md) (12 lessons), [light](plugins/vibe-game/skills/match-the-look/references/light.md) (11) and [film camera](plugins/vibe-game/skills/write-game-scenes/references/film-camera.md) (9). The first lines of the lesson pages lead there.
+
+**Added:** `start-a-game` 20 to 25: where the player cannot get back from, zones in the code, a budget for waiting, a danger one can see, leaving out what nobody sees, moving a trial place into the game. Four traps on the Unreal page. Three rules in CONTRIBUTING.md about testing a skill.
+
+**Changed, lessons:** new cases or sharper checks in `tune-game-feel` 18 and 25, `measure-first` 2, 4, 6, 13, 17 and 25, `robot-playtest` 7 (now also about levels), `split-game-work` 5, 12, 14, 15, 16, 17 and 25, `build-game-assets` 5 and 18, `write-game-scenes` 8, 11, 12, 13, 15 and 17.
+
+**Not proven:** much of the walking page was measured in a test stand and not in the running game; each lesson says which. Loading people at the start against standing pictures is written, its number is still open. No lesson of this round was tested on an agent, and no skill was changed.
