@@ -1,10 +1,10 @@
-# Lessons: clothes
+# Lessons: clothes and cloth
 
 Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](lessons.md). Folds, seams and pale cloth beside skin: lessons 21 to 23 of [match-the-look](../../match-the-look/references/lessons.md).
+Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](lessons.md). Folds, seams and pale cloth beside skin: lessons 21 to 23 of [match-the-look](../../match-the-look/references/lessons.md). Lessons 5 to 9 are about loose cloth, a towel and a bandage on a hand. They come from trials in the workshop, and none has been seen in the game yet.
 
 1. **Look at every garment in the deepest bend that its person makes, not only standing.**
    Why: a jacket looked right on a man who stood. Under it the shirt hung 4 to 6 cm off the small of the back. When he bent over a bag, that air came along, and his back puffed out like a pillow. (*seen* once, in the game) Taken in to 26 mm of air at the back and the sides, it had no hole in twelve poses and looked right in a picture from the engine; at 18 mm the trousers came through. (*seen* once, not in the game yet)
@@ -18,3 +18,18 @@ Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](l
 4. **Look from the left and from the right, and take the "before" picture from what is in the game now.**
    Why: all our standard cameras stood at the person's left, so the right side needed a run of its own. The "before" picture of a shirt was 48 minutes older than the shirt and showed a fault that no longer existed. Grey patches between the laces of a shoe looked like bad light and were painted into its picture. (*seen* once each)
    Check: both sides on every sheet, with the time of the garment's file beside the time of the picture. A patch that stays the same under another lamp is paint.
+5. **When cloth crumples like paper, look first at the distance that it keeps from itself.**
+   Why: that distance was 7 mm, on a cloth with 9.5 mm from point to point. Changing the stiffness did not cure it. With 4 mm the same cloth fell softly. (*seen* once)
+   Check: print both numbers side by side. Under half the distance between two points was right for us.
+6. **Lay cloth that is pressed between two bodies between one smooth floor and one ceiling.**
+   Why: a towel between two hands ran round the fingers in tunnels, while the number was fine: at its deepest point it was 1.1 mm inside. Every point had been pushed to the nearest skin, some of them sideways. Three tries with the real sleeve and a watch chain had failed. With one floor and one ceiling it took 12 s, without thin layers and without tears. (*seen* once)
+   Check: the floor is the highest point of everything below, for each cell of 2.5 mm, with gaps closed and a limit for the slope. The ceiling is the underside of what presses. The cloth starts between them and falls on the floor only. Push cloth in one direction only. A sheet that falls over things starts as a loose tent over their tops, never flat through them, and a push carries the cloth around it along, or a fingertip leaves a round pit. Then look at the picture, not only at the number.
+7. **Build a taut bandage from the outline of the body, without a simulation.**
+   Why: cloth that is pulled tight follows the outer outline of a slanting cut through the hand and bridges the hollows. Layer on layer this took less than a second and had exactly the thickness that was wanted. (*seen* once)
+   Check: agree on the greatest thickness for each place first (ours: 3 mm in the palm, where another hand lies) and print it. Real threads wander, swell and differ in tone: a first cloth passed every check and looked like graph paper. (*seen* once)
+8. **Paint the damp. A number for wetness alone hardly shows on white cloth.**
+   Why: it changed the brightness by 3%. (*measured* once, in the engine) Painted darker and greyer, with warm skin in the gaps, the same cloth read as damp.
+   Check: one dry piece and one damp piece side by side, in the light of the scene.
+9. **Make one finished piece for each state of a thing, and cut away what is hidden.**
+   Why: so nothing of a lower layer can come through the upper one. A hand in four states, from the old bandage to the new one, read well in the engine. (*seen* once)
+   Check: ask "does it go into any of the hands that touch it?", not "is it 7 mm above the skin?". The second one was our question, and it was the wrong one.

@@ -406,3 +406,19 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `build-game-assets` 20, `clues` 8, `film-camera` 1 and 18, `hiding` 8 and 10, `light` 5, 6, 14 and 17, `match-the-look` 15, `measure-first` 5, 9, 11, 13, 15, 18, 24 and 25, `robot-playtest` 4, `split-game-work` 6, 7 and 23, `walking` 2 and 6, `write-game-scenes` 5 and 20. The page on the camera while playing has a wider title.
 
 **Not proven:** the cures for the checkerboard, for the camera inside a prop and for cover that shows the hero are written or decided, not seen in the game. The light for the face, the light for the hair, the lawn and the taken-in jacket were judged in test pictures or not at all. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, seventeenth round
+
+**Why this round:** a new version of the game passed its whole test run, six repairs of the last round were looked at in the running game, and several helpers prepared the next version at the same time.
+
+**Corrected:** `light` 18, a second time. The weak light for dark hair did nothing because it shone 31 cm behind the person, and the workshop had copied the mistake. We had blamed the low camera. Set right, it still does not help in the game, where the chin is raised. `light` 20: the strength that was right in the workshop was too weak in the game.
+
+**Confirmed in the running game:** the camera moved out of a new prop (`film-camera` 20), the view from the front in a small room, with the second cure (`play-camera` 9), a weak light for the face at night (`light` 20), and an uneven lawn (`light` 21).
+
+**Added, three pages:** [hands that hold, carry and touch somebody](plugins/vibe-game/skills/build-game-assets/references/hands.md) (9 lessons), [houses and gardens from outside](plugins/vibe-game/skills/match-the-look/references/outside.md) (4) and [many changes, one project](plugins/vibe-game/skills/split-game-work/references/patches.md) (6). The first lines of the lesson pages lead there.
+
+**Added:** `clothes` 5 to 9 (loose cloth, a towel and a bandage; the page has a wider title), `play-camera` 10 and 11 (a rule with a memory, a lamp that shines where one looks), `hiding` 14 and 15 (seen means lit, the light of a guard goes first), `walking` 18 (a key pressed during a movement), `light` 22 (a warm lamp on a hidden hero), `film-camera` 21 and 22 (how a thing came into a hand, speech and a hand at the mouth), `sound` 18 (capitals for a voice service), `clues` 10 (told, never shown). One row on the Unreal page.
+
+**Changed, lessons:** new cases or sharper checks in `build-game-assets` 4, 5, 6, 12 and 17, `film-camera` 1 and 13, `hiding` 8, 9 and 12, `light` 12, `match-the-look` 1, `measure-first` 4, 5, 9, 10, 18, 23 and 25, `robot-playtest` 7, `split-game-work` 5, 7, 9 and 11, `start-a-game` 4, `write-game-scenes` 1 and 17.
+
+**Not proven:** everything on the page about hands and the new lessons about cloth was checked on files or in the workshop, not in the running game. The outer walls of the house are planned, not built. The new rule for "seen", the guard's light and the hero on one knee are built and have not been played. The grey checkerboard still shows for one picture when a test begins at that step. No lesson of this round was tested on an agent, and no skill was changed.
