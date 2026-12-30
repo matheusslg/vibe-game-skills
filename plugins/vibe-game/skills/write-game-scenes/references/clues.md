@@ -42,3 +42,12 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 12. **Check the names on all printed papers of a story against each other.**
     Why: the same surname stood on an old list and on a sheet of staff, by accident. A player would have taken it for a clue. (*seen* once)
     Check: one list of all names on papers, signs and screens. Each name that comes twice is meant.
+13. **When the player has to notice a lie and another person must not, let that person find the excuse for the liar.**
+    Why: somebody notices that a detail does not fit and explains it away kindly, without being asked. Three fresh readers saw the lie each time, and none of them thought that the other person doubted. (*seen* once, on the page)
+    Check: ask a reader two things: is this person honest, and does the other one suspect something? The excuse comes from what they like about the liar, never from the liar.
+14. **Look at how somebody stands all the time, not only at their gestures. It speaks in every line.**
+    Why: folded arms were the pose for waiting in the first talk of a story. So somebody who was to trust the hero said "I doubt you" the whole time. (*seen* once)
+    Check: a picture from the middle of a line without any gesture: what does this person think of the other? Keep a pose that says something for the moment at which it becomes true.
+15. **Change one word in a drawn handwriting with letters from the same page.**
+    Why: a word on a page had to change. A new drawing of the page would have been another hand and other paper. Put together from its own letters the word looks the same as its neighbours. (*seen* once, in the picture; not in the game yet)
+    Check: take each letter from a word in which it has the same neighbours, and take the paper around it along. Then look at the page at the size at which the player reads it.

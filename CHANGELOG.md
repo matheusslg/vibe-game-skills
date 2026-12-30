@@ -448,3 +448,13 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `hands` 1, 3, 7, 8 and 10, `hiding` 8, 14 and 17, `light` 7, 11, 17 and 19, `outside` 1, 2, 5 and 7, `patches` 8 and 9, `measure-first` 4, 9, 18 and 25, `robot-playtest` 18, `split-game-work` 14 and 17, `sound` 3, 13 and 18, `walking` 12 and 14, `clothes` 7, `clues` 3, `film-camera` 9 and 24, `match-the-look` 14, `build-game-assets` 12.
 
 **Not proven:** the readers were all sessions of one model, and nobody has compared them with people. The film with choices, the new grips, the strip of cloth, the beam of the hand lamp and the even flash were checked on files, by calculation or in drawings, not in the running game. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, twentieth round
+
+**Why this round:** a page of advice on talks was tested with and without it, a version of the game went out, and the shots after being caught were seen in the game.
+
+**Added:** `readers` 11 and 12 (testing a guide, what a line reminds of), `choices` 8 (a gesture that waits), `clues` 13 to 15 (an excuse for a liar, a pose that speaks, one word in a handwriting), `hiding` 21 (who saw the player), `light` 25 (a flash), `patches` 13 (when a build is ready), and one row on the Unreal page about hair that comes and goes.
+
+**Changed, lessons:** new cases or sharper checks in `readers` 1 and 3, `choices` 5 and 7, `film-camera` 25, `patches` 9 and 10, `hands` 3 and 16, `build-game-assets` 4 and 17, `outside` 5, `measure-first` 18 and 25, `split-game-work` 15 and 21.
+
+**Not proven:** the page of advice is not in this library yet, and its judge asked the same questions that it teaches. The flash, the sizes for the hair and the changed word have not been seen in the game. No lesson of this round was tested on an agent, and no skill was changed.

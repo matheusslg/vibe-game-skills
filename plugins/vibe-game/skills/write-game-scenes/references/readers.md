@@ -8,13 +8,13 @@ A fresh reader is a new session of a language model that gets the text and the q
 
 1. **Ask two questions about every line: does it answer the line before it, and would this person say it right now?**
    Why: 6 of 39 spoken lines failed in one part and 13 of 97 in two others. Three earlier readings, which had asked whether the talk sounds natural, had let them pass. The most frequent fault was a missing reaction, not a wrong word: no thanks after a kindness, no answer to being sent away. (*measured* once)
-   Check: the reader goes line by line and lists only what fails, the worst first. A brief that asks for faults gets faults, so count how many there are and read each one before you change anything.
+   Check: the reader goes line by line and lists only what fails, the worst first. A brief that asks for faults gets faults, so count how many there are and read each one before you change anything. Name the signs in the brief: three observations of the same shape in a row, somebody who describes what one can see, a neat closing sentence, everybody clever. When the task for a talk lists facts, look at the line after each fact: in four of six test talks a surprising answer was followed by the next question, without a word about it. (*seen* once)
 2. **Cover the names and let a reader say who speaks.**
    Why: 29 lines of six people: with the old words two readers found 24 speakers each, with the new words 27 each. (*measured* once) What they said beside the count was worth more: who sounds like whom, who has no voice yet, and which line sounds most written.
    Check: give the old words to another reader as a second list, or you cannot say what the new words did. After a repair test all lines again: one line that had been made less written lost its speaker. Two people who work together are the hardest to tell apart. Every list has a "most written" line, a good one too.
 3. **Ask what one person thinks of the other, and which line shows it.**
    Why: three readers got the beginning of a story and no word about what was hoped for. All three described the same relation and named the same lines. (*seen* once) Whoever wrote the scene cannot check this, because they know what was meant.
-   Check: ask openly and say nothing about the result you want. One reader for each version cannot tell you which version is better.
+   Check: ask openly and say nothing about the result you want. One reader for each version cannot tell you which version is better. When trust has to turn into doubt, ask the same question after each scene and lay the answers beside the plan: they rise in the planned order and not before it.
 4. **Ask which line the reader had to read twice.**
    Why: the question sounds like style, and it finds facts that do not fit: a promise for a time after the appointment, "the key" when another key was seen last, a question about somebody whom nobody has mentioned. One of these holes was already in the game, and nobody had seen it. (*seen* once)
    Check: sort the answers. A reader of one part also stumbles over what an earlier part explains.
@@ -36,3 +36,9 @@ A fresh reader is a new session of a language model that gets the text and the q
 10. **Before you rewrite a line for its sound, write down what it has to tell.**
     Why: a new version sounded better, and the reason why somebody had come was gone. (*seen* once) Of fifteen repairs two were no clearer than the old line, and the old line came back, which also saved a recording. (*measured* once)
     Check: look for each fact in the lines, not in the plan: a document explained one point, and nothing in the game said it. A reason that somebody made up in a note soon stands in three other files as a fact, so look it up in the accepted scene before you write "because".
+11. **Test a guide for writing with it and without it, and write down before the first run what counts.**
+    Why: six fresh writers got the same task, three of them with a page of advice. A judge who was told nothing about it found 6 of 48 lines failing with the page and 19 of 47 without. (*measured* once) But the judge asked the same two questions that the page teaches. So this shows that writers follow it, not that a listener likes the talks better.
+    Check: ours counted only with at most half the failures, a mark at least one point higher, no fact lost, and none of the guide's own examples in the talks. When the talks without it hardly fail, the guide is not needed. Read all of them with the key closed and write your own list before the judge answers.
+12. **Ask what a line reminds the reader of.**
+    Why: a trade of questions between two people reminded a reader of a famous figure from a film, and it came out. Two other readers named stock lines of guards in games without being asked. (*seen* once each)
+    Check: "where have you heard this before?" for the lines that you like best. A likeness that you did not mean goes out, however good the line is.

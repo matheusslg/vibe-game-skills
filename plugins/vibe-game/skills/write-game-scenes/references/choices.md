@@ -19,11 +19,14 @@ How to build a film in which the player decides something while it runs. Most of
    Why: a player who hesitates has decided too, if one sees it: a screen gets dim and then dark. (*seen* once, in drawings) Without a sign it looks as if the game had stopped.
    Check: wait it out once. Does the picture say that time runs, and what has been decided at the end?
 5. **Look at what the picture already shows before you write words beside a key.**
-   Why: the thing on the screen had a green button of its own, so the key beside it needed no text. (*seen* once) A key without words also gives less away.
-   Check: make a drawing at the moment at which the choice stands there. A drawing from a second earlier, while somebody still spoke, showed a fault that the game does not have.
+   Why: the thing on the screen had a green button of its own, so the key beside it needed no text. (*seen* once) A key without words also gives less away. An offer to press a key came when nothing was left to be said. One more line was put behind the silence, and the offer was gone, without any error. (*seen* once)
+   Check: make a drawing at the moment at which the choice stands there. A drawing from a second earlier, while somebody still spoke, showed a fault that the game does not have. Ask what the offer hangs on before you add a line behind a silence that belongs to the player.
 6. **Before new words are recorded, let a script list everything that hangs on a word that goes away.**
    Why: cuts, gestures and looks hang on single words. The words of one scene changed twice while its film was being built. (*seen* once)
    Check: the script names the missing word and stops. It never guesses. Try the whole film once with a made-up recording, one hiss for each word with estimated times. Build, compile and film what has no words while the lines are still being written.
 7. **Take the seconds after a voice from the voice, never from a number.**
    Why: a scene has to go on when nobody has spoken for two seconds. A fixed second is wrong as soon as the recording changes. (*simulated* once)
-   Check: play the scene with a call of 0, 4, 13 and 21 seconds.
+   Check: play the scene with a call of 0, 4, 13 and 21 seconds. A gesture that belongs to a sentence ends on a word too: with a slower voice somebody blinked in the middle of it. (*seen* once)
+8. **Build a gesture that waits for the player from three clips: out, a loop, and the end.**
+   Why: one long clip is always too long or too short, because nobody knows when the player presses. (*seen* once, in the workshop)
+   Check: press at once, after 5 seconds and after a minute. In a list of orders the walk comes first and the pose after it, because an order to walk can end the pose.
