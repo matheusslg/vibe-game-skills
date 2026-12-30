@@ -308,3 +308,15 @@ What changed, why, and what it is based on.
 **Based on:** our own work, one game and one player. Each lesson says whether it was measured, simulated or only seen.
 
 **Not proven:** most cures of this round are written and not played yet: the grey maps, the closed world, the new lock, the rule that keeps passers-by out of the shots. "No hints by default" is a choice, not a finding: the same player switched the hints on again after 75 s, where the room did not show what it wanted. No lesson of this round was tested on an agent.
+
+## 2026-12-30, tenth round
+
+**Why this round:** the owner of this library asked for a rule about everything that comes from outside, and a sentence of the last round was wrong.
+
+**Corrected:** `start-a-game` 17 said that the flood fill begins "from every place where the game sets the player". Begun from all of them at once it proves nothing, because a place on the wrong side counts as reached. It begins at one place, and is done again for each other one.
+
+**Added:** `start-a-game` 19: before a repository, plugin or skill from outside is used, ask whether the engine can do it already, then read all of it before anything runs.
+
+**Changed, lessons:** new cases or sharper checks in `start-a-game` 11 and 16, `tune-game-feel` 12, `build-game-assets` 17, `measure-first` 15 and 25, `split-game-work` 14 and 16, `robot-playtest` 15.
+
+**Not proven:** the first grey map found two faults on paper; the new way has not been played yet. The cure for walking diagonally was tried outside the engine only. No lesson of this round was tested on an agent.
