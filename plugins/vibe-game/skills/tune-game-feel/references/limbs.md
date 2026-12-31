@@ -1,0 +1,32 @@
+# Lessons: arms, legs and bodies that the code moves
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+After the clip the code moves the body once more: a hand goes to a handle, a leg to the ground, the whole body back from a wall. This page is about the jumps that come from there. All of it comes from one game and mostly from a test stand. Walking: [walking.md](walking.md). Steps and landings: [stairs.md](stairs.md). Grips and fingers: [hands.md](../../build-game-assets/references/hands.md).
+
+1. **Give a hand that reaches for something a shortest time, not only a distance.**
+   Why: how far the hand went over to its goal hung on the distance alone. When the goal moved from the handle to the door itself, it came 4 cm nearer within one picture, and the hand was there at once. The log of a run named turns of 53, 99 and 154 degrees in one picture. (*measured* once) Now the hand takes at least 0.22 s, softly at both ends. Of 24 ways to a door 23 were bad before and none after. (*simulated*) In the next film the turn at one door was gone, before 144 degrees. At another door nothing had changed: 70 and 44 degrees before, 69 and 43 after. That one has another cause, which is not known yet. (*measured* once)
+   Check: print the largest turn of the hand within one picture, for the whole way: to the handle, over to the door, off again. That a blend needs a time and not a rate holds for the whole body too: lesson 6 of [walking.md](walking.md). A reach that would be over within about 0.3 s is better not begun: ours stretched the arm to a door in passing and took it back. (*seen* once)
+2. **When two directions are nearly opposite, keep the way round with which the turn began.**
+   Why: a hanging hand and the same hand on a handle can be turned by almost 180 degrees against each other. The shorter way was this one in one picture and the other one in the next. (*simulated* once)
+   Check: remember the side at the beginning of the reach and forget it at the end. Test the turn at 170, 180 and 190 degrees, with a goal that trembles a little.
+3. **Say where the elbow and the knee point when the limb is straight, folded, or in line with that direction.**
+   Why: a solver for two bones gets the goal and a direction for the joint between them. In these three cases the direction says nothing, and the joint may flip. A nearly straight arm turned by 71 degrees in one picture, because the shoulder blade had moved and the wanted place of the elbow had not. (*measured* once) In the next film no joint jumped there. (*measured* once)
+   Check: turn the wanted side along with the limb, and move the elbow's place along with the shoulder. Never let a leg fold to less than about a fifth of its length. (our own limit) A hand too near to the shoulder: lesson 17 of [walking.md](walking.md).
+4. **Let somebody stay where they are until their hand is done.**
+   Why: a heavy door ran open while the hero walked on with hanging arms. Somebody who worked with both hands was turned by 44 degrees in one picture, because the walk had already begun again. (*seen* once each) In the next film the hand took the handle, pushed and went along with the door, and nobody was turned. (*seen* once)
+   Check: for each action of the hands: when may the feet go? The door begins to move when the hand has it, not when the key is pressed. What becomes of a key that is pressed meanwhile: lesson 18 of [walking.md](walking.md).
+5. **Do not correct the body by a point that the animation itself moves.**
+   Why: a crouching hero had the face up to 27 cm inside a wall. The first cure kept the live head away from the wall. While creeping the face is 34 cm in front of the middle of the body, at rest 58. So the hero stopped, the head went on, and the correction threw the body back. Filters and dead zones were tried four times. They only hid the fault, or made it worse. (*simulated*)
+   Check: measure the largest distance once over all poses, and use this fixed number, faded in as far as the pose is. Ours is 61 cm, and the face stays 3.5 cm before the wall. (*simulated*, not seen in the game yet) Whatever is corrected by a live point gets the question: does the correction move this point again?
+6. **Let a correction begin early and softly, and make all of it smaller when there is no room for it.**
+   Why: the rule that keeps the body back from a wall stopped it from 165 to 0 cm a second in one picture, and a thigh turned by 45 degrees. With little room behind the figure the step back was cut off at its end, so the figure braked and then shot forward again. (*simulated* once each)
+   Check: ours begins 15 cm earlier, with a parabola that runs into the straight line. Multiply the whole correction by a share that falls from 1 to 0 as the room behind the figure runs out. Print the speed and the largest turn of a joint for the last half metre, and once more with a second wall right behind the figure.
+7. **When the drawn body is shifted or turned apart from its collision body, move the legs by the speed of the drawn body.**
+   Why: the legs took the speed of the collision body. While the drawn body stepped back from a wall, or swung as it turned, the feet slid. (*simulated* once)
+   Check: take the speed of the collision body and add the speed at which the drawn body is shifted or swung against it. Do not measure it at a bone, which the clip moves: lesson 5. Test it with a hero who stands still while only the drawn body is moved.
+8. **Begin a walk to the side with a shorter and slower step, and with the foot on that side.**
+   Why: the first step aside, with a lamp held out, put the feet 114 cm apart. In recordings of people single wide steps are 93 to 109. With half a step, a softer push and always the foot on that side first it is 72. (*simulated* once)
+   Check: print the largest distance between the feet for the first step to each side. Ours may be 75 cm. (our own limit) This is for steps aside with something held out. A normal start has to be quick: lesson 1 of [lessons.md](lessons.md). How softly a foot leaves the ground: lesson 23 of [walking.md](walking.md).

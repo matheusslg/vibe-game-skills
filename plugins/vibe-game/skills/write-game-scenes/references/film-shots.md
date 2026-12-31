@@ -17,7 +17,7 @@ This page is about choosing a picture: from where one understands what happens, 
    Check: draw the first, the middle and the last step. The whole head is in all three.
 4. **Show a thing on a table from above, not across the table.**
    Why: a camera across the table looked at the belt of whoever stood behind it. Trousers filled 24% of the picture, and the thing on the table was small. (*measured* once, in a film) From above, the thing and the face of the person who puts it down fit into one picture. (drawn, not seen in the game yet)
-   Check: print the share of the picture that the thing has, and the share of whatever stands behind it. The check has to fail for the old picture.
+   Check: print the share of the picture that the thing has, and the share of whatever stands behind it. The check has to fail for the old picture. Look into an open container from the height of the lens as well: its near wall hides what lies behind it, so what one has to see lies at the far side. (*seen* once, in a trial picture)
 5. **When the player has to find a lie, choose the camera by who is spoken about, never by whether the answer is true.**
    Why: a talk with many answers needs more than one place for the camera, or one looks at the same picture for minutes. A place of its own for the lies would give them away. So the question has one place, and the answers have one for each person they are about. (a rule of ours, not tested with players) In the film the long talk was far less monotonous than one face from one side. (*seen* once)
    Check: write camera and truth of each answer into two columns. When one can be guessed from the other, change the cameras. The same holds for light, music and pauses.

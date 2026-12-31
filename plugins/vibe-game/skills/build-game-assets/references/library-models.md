@@ -33,3 +33,6 @@ A bought or free model is good and still needs work before it stands in your gam
 9. **Let the import stop when two materials have the same short name.**
    Why: two things had a material with the same name. The second one silently got the first one's, which had no permission for the way in which this piece is drawn (see the [Unreal page](../../start-a-game/references/engines/unreal.md)). It stood there plain grey for several builds. (*seen* once)
    Check: a list of all names with the file they come from. The same name with other content: stop. Names in general: lesson 10 of [patches.md](../../split-game-work/references/patches.md).
+10. **Give a bake or an export a switch that leaves out the test pictures.**
+    Why: the bake took 17 s, and the test pictures after it more than four minutes. The time limit stopped the job during the pictures, and the finished file was thrown away with them. (*measured* once)
+    Check: the file is saved and fetched before the first picture begins. The pictures are a job of their own, with all pieces in the views in which one will see them.
