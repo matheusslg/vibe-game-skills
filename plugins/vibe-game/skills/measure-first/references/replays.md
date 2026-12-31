@@ -48,3 +48,6 @@ A replay runs one rule of the game, for example the rule of its camera, along a 
 14. **After two cures that failed, let the computer look for the best way there is before you think of a third.**
     Why: a search over all ways that a camera could take beside a real walk through a door found 146 cm at best, and it waited inside and looked through the opening. Both cures had done something else. A simple rule built after that way reached 117 in the same replay. (*simulated* once)
     Check: the search knows the future and the game does not, so its number is a ceiling and not a goal. When the ceiling itself is too low, change the place and not the camera.
+15. **When a replay shows many faults at one place, watch one of them step by step before you cure anything.**
+    Why: a replay named 71 faults beside a standing car. The car in the replay had square corners, and the walker got caught on them. With a walker that slides along the car as in the game, 2 were left. (*simulated* once)
+    Check: take one bad case and print each step: where the walker is, what it touches, what it wants. A walker without a body is the opposite mistake: lesson 5 of [what-robots-miss.md](../../robot-playtest/references/what-robots-miss.md).

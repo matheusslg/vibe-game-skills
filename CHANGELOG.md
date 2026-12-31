@@ -570,3 +570,17 @@ What changed, why, and what it is based on.
 **Seen in the game:** the hand on the drawer of `clips` 14, in one film of a robot run.
 
 **Not proven:** the cures of `play-camera` 14, `walking` 23, `film-shots` 21, `choices` 13, `what-robots-miss` 18 and of the burnt face are built or written and not seen in the game yet. The numbers of `what-robots-miss` 17, `hiding` 3 and `lamps` 16 and 17 come from trial films and trial pictures. `film-shots` 22 comes from drawings. Nobody has listened to the takes of `sound` 25 or to the joined lines of `readers` 14 in the game. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-ninth round
+
+**Why this round:** a scene was turned down and found anew in another way, a film was worked out on paper before its place was built, and a new walk was measured in the game.
+
+**Added, two pages:** `write-game-scenes/references/new-scenes.md` (7 lessons), finding a scene before you write it, and `write-game-scenes/references/film-plan.md` (9 lessons), planning a film before its place is built.
+
+**Added, lessons:** `readers` 15 (a reader who is really blind), `choices` 14 (a name that changes late), `walking` 24 and 25 (stopping by the front foot, being put down somewhere else), `what-robots-miss` 20 and 21 (a way for every goal, old and new in one picture), `causes` 14, `replays` 15 and `lamps` 18. On the Unreal page one row (a video inside a film).
+
+**Changed, lessons:** new cases or sharper checks in `walking` 4, 7, 16 and 23, `what-robots-miss` 14 and 15, `play-camera` 24, `clues` 12 and 15, `sound` 18, `patches` 1, 8 and 21, `queue` 20 and `build-game-assets` 4 and 12, and one row on the Unreal page (a face burnt white after a cut).
+
+**Seen in the game:** the feet of `walking` 23, measured in films with the same keys before and after.
+
+**Not proven:** everything in `film-plan` is worked out on paper, and that film is not built. `new-scenes` comes from one scene, with language models as players and readers. `walking` 24 was measured on the test stand. The cures of `walking` 25, `what-robots-miss` 20, `lamps` 18 and of the burnt face are not seen in the game yet, and the video row on the Unreal page is not tried. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
