@@ -33,3 +33,9 @@ How to build a film in which the player decides something while it runs. Most of
 9. **When one part gets new words, read the scenes behind each branch, not only the lines beside it.**
    Why: the clash lay one scene later, in the branch of a new answer: somebody spoke of a thing as still open that had been settled in this branch. (*seen* once)
    Check: for each changed answer read on to the end of its branch and ask of every line: is this still true here?
+10. **When the player can start a film at any moment, let the film itself set where everybody stands and which way they look.**
+    Why: a film was made for somebody who faces one way. Later a new scene was put in front of it, and at its end this person turns round. Whoever pressed the key in the seconds of that turn saw the person from the wrong side, and the edge of the picture went through the head. (*seen* once, in a test run) The cure, turning the person at the cut, has not been seen in the game yet.
+    Check: whenever something new is put in front of a film, ask of each film after it: from which second on is it no longer true what this film takes for granted? Press the key late on purpose, at several moments, not only at once. Where the film cannot be put right, do not offer the key at that moment. For jumps inside one film: lesson 2.
+11. **Before a line moves to another point in the script, read it after every line that can come before it there.**
+    Why: the same words in the same voice were kind after one line and a threat after another. (*seen* once, by reading) The line was kept for the one way on which it fits.
+    Check: write down every way that leads to this point, with the lines that the code adds in between. Read the line after each of them: does it still mean the same?

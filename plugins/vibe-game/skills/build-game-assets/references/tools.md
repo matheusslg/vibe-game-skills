@@ -39,3 +39,9 @@ Hands that hold, carry and pass a thing: [hands.md](hands.md). This page is abou
 11. **Look for trembling by the shortest time between two turns, not by the number of turns.**
     Why: slow swelling looks alive and quick turning trembles, and a count of the turns does not tell them apart. (*seen* once)
     Check: print the shortest time between two changes of direction, with its moment in the clip.
+12. **Work out the reach before you set the place of somebody who is to take a thing.**
+    Why: a place at a table was 12 cm too far away for an arm of 53.5 cm. (*simulated* once, before anything was built)
+    Check: two numbers decide: from the shoulder to the thing, against the length of the arm, and from the place to the edge of the furniture, against the radius of the collision body (ours 30 cm). When no place fits both, move the thing. The distance between two people: lesson 5 of [hands.md](hands.md). Too near is a fault as well: lesson 17 of [walking.md](../../tune-game-feel/references/walking.md).
+13. **Divide the way of the hand by the time that was asked for, before anybody builds the clip.**
+    Why: an order asked for 60 cm in 0.4 s. That is snatching and not a calm movement, so one second more was agreed on at once. (worked out by hand, once)
+    Check: do it for each part of the movement. 60 cm in 0.4 s are 150 cm/s, and in another scene a hand at 122 cm/s looked hurried (lesson 9 of [hands.md](hands.md)). These are two examples; we have no limit yet for what is calm. Ask before the clip exists, because words and cuts depend on its length.

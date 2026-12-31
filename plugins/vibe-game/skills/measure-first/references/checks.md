@@ -51,3 +51,12 @@ A check is a script or a robot that says pass or fail about the game. This page 
 15. **Hand over a fault with the numbers of its pictures, and mark your own guess as a guess.**
     Why: a fault was handed on with its picture numbers and a guess at the cause. The guess was wrong, and the helper measured instead of believing it. (*seen* once)
     Check: three lines: what one sees, in which pictures, and "I suspect".
+16. **Before you call somebody's number wrong, say where each of the two numbers was measured: in the script, in the exported file or in the game.**
+    Why: a point measured in the game was held against the numbers in the script that builds the model, and called wrong by 14 cm. The export moves the zero of that model by exactly this much, so the point had been right. (*measured* once)
+    Check: follow the model through every step up to the game and look for a step that moves its zero. Each number in a message says to which of the three it belongs.
+17. **Give a correction the same proof as a statement.**
+    Why: somebody took back a true number, because they had read only half of the script that made it, and then had to take back the correction. (*seen* once)
+    Check: before you write "I was wrong", read the whole script that makes the number. Once the mistake is proven, send the correction at once: others may already be changing their work.
+18. **Give each picture one of three answers: good, bad, or cannot tell.**
+    Why: a picture that was too dark to read had been passed as good. It held a real fault, which came out an hour later. (*seen* once)
+    Check: brighten and enlarge it first. What still cannot be read is reported as "cannot tell", with a request for a better picture of the same moment.

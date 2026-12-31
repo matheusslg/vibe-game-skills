@@ -480,3 +480,13 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `readers` 11, `film-camera` 1, 13 and 20, `write-game-scenes` 6, 10 and 20, `clues` 5, `sound` 7, 15 and 19, `measure-first` 5, 9 and 16, `robot-playtest` 3 and 17, `split-game-work` 5, 10, 16 and 17, `patches` 1 and 8, `light` 4, 11 and 15, `match-the-look` 18, `start-a-game` 15, `build-game-assets` 1 and 5, `play-camera` 7.
 
 **Not proven:** most of the hands at work, the camera at the shut door and the lamps were checked on files, by calculation, in trials or in test runs, not judged in the finished game. That slow pictures in one window come from another program is a suspicion. No lesson of this round was tested on an agent, and no skill was changed.
+
+## 2026-12-30, twenty-second round
+
+**Why this round:** an evening on which somebody played a version for real, while test films of the next one were made and looked at.
+
+**Added, lessons:** `checks` 16 to 18 (where a number was measured, proof for a correction, "cannot tell" as an answer), `tools` 12 and 13 (reach and speed of a hand, worked out before anything is built), `queue` 8 and 9 (look where the result should lie, make sheets where the pictures are), `choices` 10 and 11 (a film that can start at any moment, a line that moves), `play-camera` 15 (a door that is the way on).
+
+**Changed, lessons:** new cases or sharper checks in `start-a-game` 14, `tune-game-feel` 4, `write-game-scenes` 9, `play-camera` 14, `hands` 5, `clothes` 9 and `measure-first` 5.
+
+**Not proven:** the cures of `choices` 10 and `play-camera` 14 and 15 have not been seen in the game yet, and the new rules in `tune-game-feel` 4 and `write-game-scenes` 9 have not been tried. Reach, speed and the distance for two people were worked out. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
