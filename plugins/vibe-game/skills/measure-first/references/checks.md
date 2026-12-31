@@ -14,9 +14,9 @@ A check is a script or a robot that says pass or fail about the game. This page 
    Check: the check prints how many faults it could plant. One that finds no place to go is red, not left out.
 3. **Let a test read its numbers from the game's own files.**
    Why: a test with a copy of the numbers says nothing about the game after the next change. Another one took the lengths of clips from the source they were once made of, not from the files that the game plays. (*seen* once each)
-   Check: change a number in a copy of the game's file only: the test has to notice it.
+   Check: change a number in a copy of the game's file only: the test has to notice it. When the test takes the folder of the game as an argument, the same test runs on a copy with the change in it, and nothing has to be altered in it when the change goes in.
 4. **Before you believe "no difference", move something that must make a difference, and see that the test notices.**
-   Why: "the same with and without the lamp" was an empty result. The lamp had been taken away inside one program, but the test starts further programs, and they read the file again with the lamp in it. It came out only because the result also stayed the same with the lamp in a clearly wrong place. (*seen* once)
+   Why: "the same with and without the lamp" was an empty result. The lamp had been taken away inside one program, but the test starts further programs, and they read the file again with the lamp in it. It came out only because the result also stayed the same with the lamp in a clearly wrong place. (*seen* once) Another check found "nothing new" about a door. A module that it borrowed had put functions of its own in place of the real ones, and those knew no doors. (*seen* once)
    Check: one run with the thing in an absurd place. Ask too whether any of the simulated players comes past the changed place: here none did, so one was added.
 5. **Test a large surface with points all over it, not at its corners.**
    Why: a check for "is there something solid where one sees something?" looked at corners only and wrote "all good". With points all over, two real faults came up at once: window sills that ran as bars of 5 m through the rooms next door, and masonry that one could walk through. (*measured* once) A picture had not shown the bar, because from there it lay almost exactly on the lower edge of the window.
@@ -49,8 +49,8 @@ A check is a script or a robot that says pass or fail about the game. This page 
     Why: the check and the message "done" stood in one command. So a change was reported that would not have compiled. (*seen* once)
     Check: the check is a command of its own. A "maybe" from a checker is looked up by hand and not waved through.
 15. **Hand over a fault with the numbers of its pictures, and mark your own guess as a guess.**
-    Why: a fault was handed on with its picture numbers and a guess at the cause. The guess was wrong, and the helper measured instead of believing it. (*seen* once)
-    Check: three lines: what one sees, in which pictures, and "I suspect".
+    Why: a fault was handed on with its picture numbers and a guess at the cause. The guess was wrong, and the helper measured instead of believing it. (*seen* once) A picture number was given with the wrong film. There the picture with this number was fine, so the fault seemed not to exist. (*seen* once)
+    Check: three lines: what one sees, in which film and in which pictures, and "I suspect".
 16. **Before you call somebody's number wrong, say where each of the two numbers was measured: in the script, in the exported file or in the game.**
     Why: a point measured in the game was held against the numbers in the script that builds the model, and called wrong by 14 cm. The export moves the zero of that model by exactly this much, so the point had been right. (*measured* once)
     Check: follow the model through every step up to the game and look for a step that moves its zero. Each number in a message says to which of the three it belongs.
@@ -60,3 +60,21 @@ A check is a script or a robot that says pass or fail about the game. This page 
 18. **Give each picture one of three answers: good, bad, or cannot tell.**
     Why: a picture that was too dark to read had been passed as good. It held a real fault, which came out an hour later. (*seen* once)
     Check: brighten and enlarge it first. What still cannot be read is reported as "cannot tell", with a request for a better picture of the same moment.
+19. **Give every key number that a test robot prints a lower limit, and lay it beside the number of the last release.**
+    Why: a robot used one tool for the same time in every build. The tool did 22 points of its work, then 5, then 4, and in the fourth build nothing. Every run said "passed", because the number stood in the log and nobody compared it. (*measured* over four builds) The tool was in order, the robot aimed it wrongly: lesson 7 of [robot-playtest](../../robot-playtest/references/lessons.md).
+    Check: the run fails when a tool achieves less than a fixed share. With each release goes a short table: key number, last release, this release. Try the limit on the old builds: the fall from 22 to 5 has to be red already.
+20. **Let the limit of a test ask for what the eye wants, not for a number that stands in for it.**
+    Why: a test asked how many degrees a face lies beside the middle of the picture, and passed a face that was cut off: lesson 13 of [play-camera.md](../../tune-game-feel/references/play-camera.md). The eye wants the whole head in the frame. (*seen* once, in the game)
+    Check: say the limit aloud as a wish for the picture. When it sounds like "degrees" or "centimetres", look for a case that keeps the number and still looks wrong.
+21. **Print which cases are new and which are gone, not only how many there are.**
+    Why: a total can stay the same while one case goes and another one comes. (a precaution, from a check of who can see whom)
+    Check: two lists beside the total: new, gone. The same total alone proves nothing. What a line of a pass has to name: lesson 16 of [robot-playtest](../../robot-playtest/references/lessons.md).
+22. **Say "there is no way" only after a search, never after examples.**
+    Why: somebody tried five things that a player might do in a trap. All five failed, and "nothing helps any more" was nearly reported. A search over the whole place found a safe strip at its edge. (*simulated* once)
+    Check: a grid over the whole place and over all moments, with the number of tries beside the answer. Five examples can show that there is a way, never that there is none.
+23. **Ask for a limit only in the phase for which it was made.**
+    Why: an arm that is nearly straight is a fault while the hand reaches for something, and normal while the arm hangs. A test counted both. (*seen* once)
+    Check: tie the phase to events, such as from the start of the reach to the touch, not to seconds. Then plant a straight arm twice: in the reach it is red, in the hanging phase it is green.
+24. **Work out how often a fault can appear before you cure it.**
+    Why: in one picture somebody stood half behind a post. The camera was free at that moment, so the same scene was calculated from many random places. On average the post hides the person for 7% of a moment that lasts 1.4 s. It was left alone. (*simulated* once)
+    Check: share of the cases times length of the moment, beside the price of the cure. This is for free cameras; a placed shot has to be right every time.

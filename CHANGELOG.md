@@ -490,3 +490,15 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `start-a-game` 14, `tune-game-feel` 4, `write-game-scenes` 9, `play-camera` 14, `hands` 5, `clothes` 9 and `measure-first` 5.
 
 **Not proven:** the cures of `choices` 10 and `play-camera` 14 and 15 have not been seen in the game yet, and the new rules in `tune-game-feel` 4 and `write-game-scenes` 9 have not been tried. Reach, speed and the distance for two people were worked out. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-30, twenty-third round
+
+**Why this round:** a version was finished, and somebody who had not read the list of known faults looked at the whole run. Most of what they found had passed every test. The other lessons come from the repairs of the same evening.
+
+**Added, lessons:** `checks` 19 to 24 (numbers compared over releases, limits that ask for what the eye wants, new cases, searches instead of examples, the phase of a limit, how often a fault appears), `clues` 19 and 20 (a picture understood within a second, an outline for what has to be found), `hiding` 24 and 25 (the braking distance, what the other guards do), `tools` 14 to 17 (emptying a hand, fingers at several tilts, the thumb, a waiting hand), `clothes` 12 and 13 (a tear that was only painted, no sharp paint on stretched cloth).
+
+**Changed, lessons:** new cases or sharper checks in `robot-playtest` 7, `split-game-work` 2 and 14, `checks` 3, 4 and 15, `patches` 7, 10 and 11, `play-camera` 13, `hiding` 6 and 21, `light` 14, `film-camera` 25, `build-game-assets` 17, `hands` 3 and `sound` 20.
+
+**Seen in the game for the first time:** the cures of `choices` 10 and `play-camera` 15, each in the pictures of one robot run. No player has tried them.
+
+**Not proven:** the cures of `hiding` 21, 24 and 25, `light` 14 and `clothes` 13 have not been seen in the game yet. `tools` 15 to 17 were checked on files and in the workshop only. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
