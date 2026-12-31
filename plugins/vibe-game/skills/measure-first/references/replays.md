@@ -42,3 +42,9 @@ A replay runs one rule of the game, for example the rule of its camera, along a 
 12. **Let a test say whether its own camera stands in the open.**
     Why: several faults of one test came from its own camera, which stood inside a wall or above it. One had been explained away at first with a reason that nobody had checked. (*simulated* once) Another test camera stood behind a wall, so its picture could not show the fault at all. (*seen* once)
     Check: beside each case the place of the camera and the word "open" or "inside something". Look there before you change the code. How a picture earns the right to judge a cure: lesson 7 of [checks.md](checks.md).
+13. **Run a replay with several players before you promise a number, and promise the lowest one.**
+    Why: a replay promised 117 cm for a camera at a door, and the film gave 85. The replay had run once, from a single place of the camera. With the real way of the robot, and a view that follows 0, 0.1, 0.2 and 0.3 s late, the same rule gives 74, 86, 126 and 128 cm. (*simulated* once, the film *measured*)
+    Check: at least four runs that differ in what a player does differently: how late the view follows, how fast the look turns, from which side they come. Give the whole range, and call the lowest number the promise.
+14. **After two cures that failed, let the computer look for the best way there is before you think of a third.**
+    Why: a search over all ways that a camera could take beside a real walk through a door found 146 cm at best, and it waited inside and looked through the opening. Both cures had done something else. A simple rule built after that way reached 117 in the same replay. (*simulated* once)
+    Check: the search knows the future and the game does not, so its number is a ceiling and not a goal. When the ceiling itself is too low, change the place and not the camera.

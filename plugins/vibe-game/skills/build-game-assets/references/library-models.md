@@ -27,3 +27,9 @@ A bought or free model is good and still needs work before it stands in your gam
 7. **Before you change the size of a model, ask who is already fitting something to it.**
    Why: hands had been fitted to the original size. Keeping that size saved both sides a round. (*seen* once)
    Check: one line to everybody who works with the piece, before the change. Afterwards it costs a second fit.
+8. **Paint in a loud colour first, to see where a paint really lies.**
+   Why: a paint for the skin under the hair was laid on in bright blue. One look showed where it reached and where it did not. Only then was the natural colour chosen. (*seen* once)
+   Check: one picture from each side with the loud colour, then the same pictures with the real one. The loud file gets a name of its own, so that it never goes into the game.
+9. **Let the import stop when two materials have the same short name.**
+   Why: two things had a material with the same name. The second one silently got the first one's, which had no permission for the way in which this piece is drawn (see the [Unreal page](../../start-a-game/references/engines/unreal.md)). It stood there plain grey for several builds. (*seen* once)
+   Check: a list of all names with the file they come from. The same name with other content: stop. Names in general: lesson 10 of [patches.md](../../split-game-work/references/patches.md).

@@ -75,3 +75,9 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 23. **Put a label beside or under the thing that it names, never on it.**
     Why: the prompt with the key to press lay exactly on a clue and hid most of it. The test had passed and was right: the clue had been lit long enough. The label had always been there. Only an enlarged picture showed it. (*seen* once) Under the thing it leaves all of it free. (*seen* once, in the next film)
     Check: cut each clue out of a film at full size, with every label and prompt drawn, and ask what the player can read. A pass in the log only says that the clue was lit.
+24. **When the player has to tell things apart by brightness, look at them again after every change of a light near them.**
+    Why: a lamp near them got a better place, and in the next film two things that should differ looked alike. (*seen* once) With about a third of that light they could be told apart again in the film after that. (*seen* once)
+    Check: measure them in one picture of the game, from the place of the player. The difference has to be clear. Write the clue beside the lamp in the source, so that whoever changes the lamp knows of it.
+25. **When words belong on a thing itself, such as a sign or the display of a device, work out their place from its front side, not from the wall behind it.**
+    Why: the wall lay only 1.5 cm behind the glass of a display, and from the side the words stood 8 pixels beside it, as if they floated. (*measured* once)
+    Check: look from the side, not only from the front. A plate behind the words is drawn as four corners that are worked out one by one, or it stays upright while the thing leans. Prompts and labels do not belong on the thing at all: lesson 23.
