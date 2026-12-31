@@ -584,3 +584,17 @@ What changed, why, and what it is based on.
 **Seen in the game:** the feet of `walking` 23, measured in films with the same keys before and after.
 
 **Not proven:** everything in `film-plan` is worked out on paper, and that film is not built. `new-scenes` comes from one scene, with language models as players and readers. `walking` 24 was measured on the test stand. The cures of `walking` 25, `what-robots-miss` 20, `lamps` 18 and of the burnt face are not seen in the game yet, and the video row on the Unreal page is not tried. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, thirtieth round
+
+**Why this round:** the new walk of the last round met stairs, doors, walls and a jump, in the game and on the test stand, and the films of the next build answered several open questions.
+
+**Added, two pages:** `tune-game-feel/references/stairs.md` (7 lessons), steps, edges, jumps and landings, and `tune-game-feel/references/limbs.md` (8 lessons), arms, legs and bodies that the code moves after the clip.
+
+**Added, lessons:** `what-robots-miss` 22 to 24 (who was in the picture, another hand on the mouse, one decision instead of two), `replays` 16 (a cure on a recorded way), `film-plan` 10 (all pieces through the lenses of the film), `library-models` 10 (a bake without test pictures).
+
+**Changed, lessons:** new cases or sharper checks in `walking` 1, 3, 4, 22 and 25, `tune-game-feel` 19, `play-camera` 14 and 18, `what-robots-miss` 5, 6, 8, 15, 18 and 20, `replays` 15, `causes` 2, `film-plan` 2, `film-shots` 4, `lamps` 18, `patches` 2 and 11 and `queue` 15, and one row on the Unreal page (a face burnt white after a cut).
+
+**Seen in the game:** `stairs` 1 (the way up), 3 and 5 (not the crouched fall) and `limbs` 3 and 4, each in one film after the cure, or in two. From the last round the cures of `walking` 25, `what-robots-miss` 20, `lamps` 18 and of the burnt face.
+
+**Not proven:** `limbs` 2 and 5 to 8, `stairs` 4, `what-robots-miss` 24 and `replays` 15 and 16 come from a test stand or a replay. `limbs` 1 was cured at one door and changed nothing at another. The slower run of `stairs` 2, the cures of `walking` 4 and `play-camera` 14 and 18 and the head of `tune-game-feel` 19 are not seen in the game yet. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
