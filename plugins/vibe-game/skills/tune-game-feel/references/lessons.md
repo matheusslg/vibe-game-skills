@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-A body that walks, turns and stops has its own page: [walking.md](walking.md). Cover, guards and the marks that warn the player: [hiding.md](hiding.md). The camera while playing, its jumps and the view all round the hero: [play-camera.md](play-camera.md).
+A body that walks, turns and stops has its own page: [walking.md](walking.md). Cover, guards and the marks that warn the player: [hiding.md](hiding.md). The camera while playing, its jumps and the view all round the hero: [play-camera.md](play-camera.md). Work that takes minutes, and beginning again after a mistake: [tasks.md](tasks.md).
 
 1. **Measure the time from button to full action, and shorten it.**
    Why: full run came after 0.67 s, then 0.42, with movement one picture after the button. A developer names 50 ms as ideal at 60 pictures per second. ([source](https://www.gamedeveloper.com/design/measuring-responsiveness-in-video-games), own values *measured* outside the running game)

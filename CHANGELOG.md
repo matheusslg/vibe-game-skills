@@ -518,3 +518,17 @@ What changed, why, and what it is based on.
 **Seen in the game for the first time:** the cures of `hiding` 21, `play-camera` 14 and `clothes` 13 and the new lamp colour of `light` 14, each in the films of one robot run. No player has tried them.
 
 **Not proven:** the cures of `play-camera` 18, `walking` 21, `clues` 21, `hiding` 24 and 25 and `film-shots` 2 to 4, 8 and 9 have not been seen in the game yet. `tools` 18 to 25 were checked on files, by reading or in the workshop only. No agent has used the new check of `shell.py`. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-fifth round
+
+**Why this round:** a night with many jobs on one shared computer. A cure that a replay had called good did nothing in the film, a compile said "Succeeded" without the changed file, and a job that computed nothing held the shared computer for half an hour.
+
+**Added, pages:** `measure-first/references/replays.md` (6 lessons), `build-game-assets/references/library-models.md` (7), `build-game-assets/references/clips.md` (7), `match-the-look/references/lamps.md` (7) and `tune-game-feel/references/tasks.md` (4).
+
+**Added, lessons:** `queue` 11 to 20 (waits and locks that end, words of success, clearing, mirrors), `patches` 17 to 23 (checkers, orders, generators, trial compile), `play-camera` 19 to 24 (letting go, the other shoulder, a closed test), `film-shots` 10 to 15, `what-robots-miss` 7 to 9 (a key that marks a fault, rules that the robot never triggers, branches), `clues` 22, `clothes` 14, `outside` 13. On the Unreal page two notes for the compiler and one row about exposure.
+
+**Changed, lessons:** new cases or sharper checks in 18 others: `play-camera` 18, `film-shots` 5 and 8, `film-camera` 9, `choices` 4, `tools` 18, `hands` 19 and 24, `what-robots-miss` 6, `checks` 12, 14 and 18, `measure-first` 13 and 16, `split-game-work` 9, 10 and 23 and `patches` 8. The row about small leaves on the Unreal page has a second case.
+
+**Seen in the game for the first time:** the cure of `play-camera` 18 (it explains two of the four cases that are gone), the order of `film-shots` 8 and the camera places of `film-shots` 5, each in the films of one robot run. No player has tried them.
+
+**Not proven:** the cures of `play-camera` 20 to 24, `lamps` 3 and 4, `tasks` 1 to 4, `film-shots` 10, 11, 13, 14 and 15, `film-camera` 9, `clues` 22, `choices` 4, `tools` 18, `clothes` 14 and `outside` 13 have not been seen in the game yet, and the camera cure behind `play-camera` 20 failed there at two doors. `clips` 4 and 5 were tried on files only. The second case of the small leaves (`lamps` 1, Unreal page) is still being tried, and the answer to `replays` 2 is still to come. No person has used the key of `what-robots-miss` 7. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.

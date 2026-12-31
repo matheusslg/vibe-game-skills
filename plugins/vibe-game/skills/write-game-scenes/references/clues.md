@@ -69,3 +69,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 21. **For a discovery that the player makes alone, measure the way on which it can be seen.**
     Why: a thing was to be noticed on the way to it. By calculation it is hidden behind other things from the door on, and can be seen only after three quarters of the way. (*simulated* once, not seen in the game yet)
     Check: draw the player's view every metre. From which step on can the thing be seen, how large is it then, and does the player look that way at all? The next line or task waits until it was in the picture.
+22. **When a picture is to show the player what they missed, work out whether it can.**
+    Why: a picture was to show the player what they had overlooked. Taken from standing height, a shelf hid the place below it. From one knee, on the other side, it can be seen. (*simulated* once)
+    Check: a script goes over the ground in squares of 10 cm and fails when too many of them are in no picture. Do it for every place at which something can be overlooked.

@@ -19,7 +19,7 @@ This page is about choosing a picture: from where one understands what happens, 
    Why: a camera across the table looked at the belt of whoever stood behind it. Trousers filled 24% of the picture, and the thing on the table was small. (*measured* once, in a film) From above, the thing and the face of the person who puts it down fit into one picture. (drawn, not seen in the game yet)
    Check: print the share of the picture that the thing has, and the share of whatever stands behind it. The check has to fail for the old picture.
 5. **When the player has to find a lie, choose the camera by who is spoken about, never by whether the answer is true.**
-   Why: a talk with many answers needs more than one place for the camera, or one looks at the same picture for minutes. A place of its own for the lies would give them away. So the question has one place, and the answers have one for each person they are about. (a rule of ours, not tested with players)
+   Why: a talk with many answers needs more than one place for the camera, or one looks at the same picture for minutes. A place of its own for the lies would give them away. So the question has one place, and the answers have one for each person they are about. (a rule of ours, not tested with players) In the film the long talk was far less monotonous than one face from one side. (*seen* once)
    Check: write camera and truth of each answer into two columns. When one can be guessed from the other, change the cameras. The same holds for light, music and pauses.
 6. **After new voices, look again at every wide or dark picture that hangs on a line.**
    Why: a new sentence was longer, and the wide picture that hung on its words grew from 1.5 to 3.8 s. Nobody had touched the picture. (*measured* once)
@@ -28,8 +28,26 @@ This page is about choosing a picture: from where one understands what happens, 
    Why: two marks at a sliding door were taken for its opening. They were the places of the door leaf, and the opening was 2.7 m further on. Both cameras would have shown a wall. (*measured* once, before the film was made)
    Check: draw the picture with the real walls first: lesson 1 of [film-camera.md](film-camera.md). For each mark that you use, write down what it marks.
 8. **Clear the place first, then put the new thing there.**
-   Why: a film made a car and then called "make this place free". The call removed the car that had just been made. That went on for two builds without any error, because an empty place looks as if it were meant. (found by reading; the cure is not seen in the game yet)
+   Why: a film made a car and then called "make this place free". The call removed the car that had just been made. That went on for two builds without any error, because an empty place looks as if it were meant. (found by reading) With the order turned round the car stood there. (*seen* once, in the game)
    Check: after each film setup count what should stand there and what does. When you use an old line of code for something new, read it again from its beginning. This fault was found that way.
 9. **Try to tell a secret between two people in three pictures: one face with the other person small behind it, what that person can see from there, and what is hidden from them.**
    Why: then a short scene may need no extra sentence. (planned, not seen in the game yet)
    Check: show the three without sound. Somebody who does not know the story says who knows what.
+10. **Draw every new camera with the real bodies and with everything that always stands in the room.**
+    Why: eight new cameras had good numbers. Drawn, three of them were wrong: two heads were cut off, a small screen lay at the edge, a face was missing. (*simulated* once) Elsewhere the drawing knew only the furniture from the map file. Some poles are placed by the code of the game, and one of them stood right before the lens. (*simulated* once)
+    Check: a script of 60 lines is enough. List what the code places by itself. In a picture that is taken from the player's place put the hero's body about 65 cm behind the lens, or one sees the head from inside. The tool has to be right first: lesson 1 of [film-camera.md](film-camera.md).
+11. **Work out where a small thing lies in the pose, and aim at that point.**
+    Why: a small screen in a hand was guessed from the place of the person. The guess was 10 cm off, and in a close-up that is the edge of the picture. (*simulated* once)
+    Check: take the point out of the clip at the very second of the shot.
+12. **When a hand and a camera meet at one thing, take the way of the camera from the numbers of the finished clip.**
+    Why: the clip has to touch the thing, so its distance, its speed and the second of the touch are fixed. The camera is free. (our own order, *seen* once to save a round)
+    Check: clip first, then the camera. Whoever needs it the other way round says so before the clip is made.
+13. **When new cameras join a scene, check them against the old ones for sides that flip.**
+    Why: new pictures of a talk were good, and each question went back to the old camera. So somebody who never moved had the head on the left, then on the right, then upright, at four places. It looks as if the person had been turned round. (*seen* once, in the game)
+    Check: one word for each picture in its order: left, right, upright. Every change needs a cut that explains it. Look at the picture that waits for an answer first: it is the one that nobody renews.
+14. **Before a camera shows something that was hidden until now, look at what the bodies do there.**
+    Why: somebody hid with the head partly through the cover, and a hand was 5 cm inside a piece of furniture. Nobody had noticed, because both had been out of view. (*simulated* once, with the real clips)
+    Check: draw the new view with the real body and the real clip. The repair of the clip belongs to the order for the camera.
+15. **Do not hide the most dangerous moment behind a black picture.**
+    Why: somebody came close to the hidden hero, and at that moment the screen was black. (*seen* once) It reads as nothing, not as tension. (a judgement) Planned is a short cut to whoever is the danger. (not seen in the game yet) How long black may last: lesson 8 of [film-camera.md](film-camera.md).
+    Check: the player's time for reacting runs first, exactly as long as before, and the cut comes only when they are hidden already. A film must never take away the seconds in which one could still act.
