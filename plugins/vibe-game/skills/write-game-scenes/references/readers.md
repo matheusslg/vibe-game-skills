@@ -42,3 +42,9 @@ A fresh reader is a new session of a language model that gets the text and the q
 12. **Ask what a line reminds the reader of.**
     Why: a trade of questions between two people reminded a reader of a famous figure from a film, and it came out. Two other readers named stock lines of guards in games without being asked. (*seen* once each)
     Check: "where have you heard this before?" for the lines that you like best. A likeness that you did not mean goes out, however good the line is.
+13. **Ask somebody who has read none of your papers where the big sentence comes from.**
+    Why: one sentence explained the title of a game, and it was spoken more than once. Why these people say it stood in our papers and in no scene. To somebody who knew only the game it meant nothing. (*seen* once)
+    Check: list every line that carries the title or the theme. For each one: in which scene does the player see why this person says it? If there is none, show it or take the sentence out.
+14. **Mark every place where one person speaks in a chain of short full stops.**
+    Why: people run on: "and then", "so", "but". Written lines easily come out chopped instead, and somebody who knew only the game heard it at once. In the worst one there were six full stops in one breath. In ten places mostly the full stops became "and", "so" and "but", no fact changed, and the lines were recorded again. (*seen* once; the new ones are not heard in the game yet)
+    Check: an invented example: "Came home. Fed the dog. Sat down." becomes "Came home, fed the dog and sat down." Read it aloud in one breath. The words stay as few as before. Whoever is out of breath or gives orders may still speak in pieces. (a judgement)

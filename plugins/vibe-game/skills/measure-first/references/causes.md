@@ -42,3 +42,6 @@ A picture shows what is wrong and almost never why. This page is about the way i
 12. **To prove which thing is in the picture, take the same picture without it.**
     Why: something black hung before the lens. The place of the camera, guessed from the way of the hero, was 2 m wrong, twice. Worked out from the edges of three hedges whose places were known, it was right to 8 pixels. (*measured* once) Then one picture with the plant and one without it settled which plant it was. (*seen* once, in a trial place)
     Check: three upright edges are enough when you know the lens, the height and the tilt of the camera. Otherwise it takes five or six points: lesson 1 of [film-camera.md](../../write-game-scenes/references/film-camera.md).
+13. **When somebody is in a new place without having moved, ask first whether the movement was there and nobody could see it.**
+    Why: a hero stood at a wall and then was gone. The step behind a curtain had been played. But the figure was black before a black corner, the curtain never moved, and the camera went on showing the empty wall for 1.4 s. (*seen* once)
+    Check: three questions before anybody makes a new clip: is there light on it, does what is touched move too, and does the cut come while the person is still moving?

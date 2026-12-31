@@ -23,7 +23,7 @@ How to build a film in which the player decides something while it runs. Most of
    Check: make a drawing at the moment at which the choice stands there. A drawing from a second earlier, while somebody still spoke, showed a fault that the game does not have. Ask what the offer hangs on before you add a line behind a silence that belongs to the player.
 6. **Before new words are recorded, let a script list everything that hangs on a word that goes away.**
    Why: cuts, gestures and looks hang on single words. The words of one scene changed twice while its film was being built. (*seen* once)
-   Check: the script names the missing word and stops. It never guesses. Try the whole film once with a made-up recording, one hiss for each word with estimated times. Build, compile and film what has no words while the lines are still being written.
+   Check: the script names the missing word and stops. It never guesses. Try the whole film once with a made-up recording, one hiss for each word with estimated times. Build, compile and film what has no words while the lines are still being written. The same holds before a whole line goes. One that no code called any more still stood in the lists for acting, loudness and mood, so search its name in the data too, not only in the code. (*seen* once)
 7. **Take the seconds after a voice from the voice, never from a number.**
    Why: a scene has to go on when nobody has spoken for two seconds. A fixed second is wrong as soon as the recording changes. (*simulated* once)
    Check: play the scene with a call of 0, 4, 13 and 21 seconds. A gesture that belongs to a sentence ends on a word too: with a slower voice somebody blinked in the middle of it. (*seen* once) Search the code for fixed seconds too, not only the data of the scene: a telephone call ran on numbers in the code, and with new, longer voices the line would have gone dead before the last sentence was over. (found by reading)
@@ -39,3 +39,9 @@ How to build a film in which the player decides something while it runs. Most of
 11. **Before a line moves to another point in the script, read it after every line that can come before it there.**
     Why: the same words in the same voice were kind after one line and a threat after another. (*seen* once, by reading) The line was kept for the one way on which it fits.
     Check: write down every way that leads to this point, with the lines that the code adds in between. Read the line after each of them: does it still mean the same?
+12. **When a rule of play changes, search all words the same day for what it makes untrue.**
+    Why: how often the player has to do a thing was changed. One spoken line still counted the old number, and now it was false. Somebody who had not written it noticed, and we had not. (*seen* once)
+    Check: search spoken lines, texts on the screen, papers in the game and the documents of the story, for the number and for the thing itself. Let a character name a thing and not a number: "some of the sheep got out" stays true when "eleven sheep got out" does not. (an invented example)
+13. **When a line goes and its look or its pause is to stay, keep it as a line without words.**
+    Why: the words went, and the look and the pause behind them were to stay. So the line kept its row, with its seconds and its cameras, and only the voice is gone. The tool that makes the faces stopped at it, because a line without words had no mood. (*seen* once; the silent line itself is not seen in the game yet)
+    Check: put one silent line into the test of every tool that reads the list of lines: voices, mouths, loudness, subtitles, mood.
