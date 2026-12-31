@@ -544,3 +544,17 @@ What changed, why, and what it is based on.
 **Seen in the game for the first time**, each in films of robot runs: `play-camera` 22, `tasks` 1 and 4, `lamps` 1, 3 and 8, `clips` 7 to 9, `film-shots` 15 and 16, `clothes` 14 and `clues` 23.
 
 **Not proven:** `lamps` 9 to 12 come from calculations and a test level. A cure for the door of `play-camera` 21 comes with the next round. No player has tried any of it. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-seventh round
+
+**Why this round:** most of the time of one night went into finding causes, not into cures. Several first explanations fitted the picture and were wrong.
+
+**Added, a page:** `measure-first/references/causes.md` (12 lessons), from a fault in a picture to its cause.
+
+**Added, lessons:** `what-robots-miss` 11 to 14 (things that only another choice shows, still pictures from a list, when a line of the log is written, the pictures after a cut), `film-shots` 17 to 20, `clues` 24 and 25, `tasks` 5 (two leaves, one door), `play-camera` 25 (the camera at a doorway), `replays` 13 and 14, `lamps` 13 to 15 (lamps that the player can walk up to), `outside` 14, `queue` 23, `patches` 25, `library-models` 8 and 9, `clips` 10 to 13 (holds near a face), `sound` 24 (the real sound in automatic films). On the Unreal page nine rows (refused materials, a thin sheet with two sides, teeth on edges, the first picture after a cut) and two notes.
+
+**Changed, lessons:** new cases or sharper checks in `film-shots` 13, `play-camera` 15 and 20, `checks` 3, 7, 8, 18 and 20, `measure-first` 3, 5 and 16, `split-game-work` 7, `clips` 9, `patches` 8 and 15 and `queue` 14, 18 and 20.
+
+**Seen in the game**, in films of robot runs: `causes` 2, `tasks` 5, `lamps` 13 and 14, `outside` 14, `clips` 12, `film-shots` 13, `clues` 24, and five of the nine cures on the Unreal page (the usage flag, the thin sheet, the teeth, the old pose, the head beside the body). `play-camera` 25 was measured in one film: better than before, and short of our goal.
+
+**Not proven:** the cause of the hiccup in `measure-first` 16, the strip of light in `play-camera` 15, the new hold of `clips` 9 and 10 in the game. `film-shots` 19 and 20 come from drawings. No player has tried any of it. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.

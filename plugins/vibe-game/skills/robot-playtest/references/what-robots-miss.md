@@ -36,3 +36,15 @@ A test robot plays the whole game and says "passed". This page is about faults t
 10. **Let a step fail when it went on only because its time was up.**
     Why: a robot aimed its lamp at a thing for 40 s and lit it for 0.0 s. Then the limit of that step was over, and the log said PASS. (*measured* once)
     Check: the line has both numbers, what was reached and what was asked for (0.0 of 3.0 s), and its last word comes from them. Until it does, read the seconds and not the word. The same for a whole run: lesson 17 of [lessons.md](lessons.md).
+11. **For everything that the log calls refused or late, ask after which choice of the player it is shown, and film that choice.**
+    Why: a robot gives the same answers in every run. The log named a refused material on a thing that no picture of the whole mission showed, because it comes only after another choice. (*seen* once) The first test mode made for it never reached the thing either. (*seen* once)
+    Check: run this check over the whole mission, never over a short piece. One mode of the robot for each answer, and the log says that the thing was really shown.
+12. **Take still pictures from a list of places too, not only of what the robot looks at.**
+    Why: a film of 80 s was to show two new people. The robot walked past and never looked at them. A list of camera places with still pictures from the running game showed them in a minute. (*seen* once)
+    Check: one place for each new thing of the round, at the height of the player's camera. A picture in which the new thing cannot be seen proves nothing about it.
+13. **Read when a line of the log is written before you count it.**
+    Why: one line for each prompt was to prove that a door asks only once. The game writes that line only when the words change. The same words twice in a row are one line, so the count would have said "once" with the fault as well. (*seen* once, in the code)
+    Check: look at the place in the code that writes the line. Try the count on a run that has the fault: it has to come out higher.
+14. **After every cut lay five pictures side by side: the last one before it, then the first, second, third and sixth after it.**
+    Why: at two pictures a second several films had been passed more than once. At the full rate, with a tool that finds the cuts, the same films showed four faults that last from one picture to a fifth of a second: an old pose, a head at its old place, a smeared picture, dots on a face. (*seen* once)
+    Check: one row for each cut, on one sheet. That is the quick way to do what lesson 16 of [write-game-scenes](../../write-game-scenes/references/lessons.md) asks for. Causes and cures in Unreal: the [Unreal page](../../start-a-game/references/engines/unreal.md).

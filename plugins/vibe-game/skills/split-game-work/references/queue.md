@@ -46,8 +46,8 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
     Why: the program of lesson 11 had not started because of one wrong path: zsh's `echo` had turned the `\t` in it into a tab, as in lesson 14 of [lessons.md](lessons.md). (*measured* once) Nobody had looked at the finished script.
     Check: write such scripts with `print -r --` or a heredoc with a quoted word, and look at them once with `cat -vet`. The first job of a new runner writes one line and ends. For Windows: in `if not exist X mkdir X & copy a b` the copy belongs to the `if` too and is skipped when X exists; `(if not exist X mkdir X) & copy a b` is right. (*seen* once)
 14. **Go on to the next job only when the last one has printed its own word of success.**
-    Why: one job stopped with "disk too full". The queue went on, did the rest and reported all of them as done. (*seen* once) Looking for known bad words finds only the ones that you know.
-    Check: each job ends with a fixed word that it writes only at its very end, as in lesson 14 of [lessons.md](lessons.md). No word: the queue stops and names the job.
+    Why: one job stopped with "disk too full". The queue went on, did the rest and reported all of them as done. (*seen* once) Looking for known bad words finds only the ones that you know. It came back in a build script: the step that copies the sources printed "pushed" also when the copying had failed. The old code would have been compiled, with "Succeeded" at the end. (*seen* once, before it did harm)
+    Check: each job ends with a fixed word that it writes only at its very end, as in lesson 14 of [lessons.md](lessons.md). No word: the queue stops and names the job. An empty log is not yet a failure: the job may still be waiting in the line. Look whether it has begun before you judge it.
 15. **Ask for free disk space right before the run, with room to spare.**
     Why: half a gigabyte above the limit was gone within minutes, because others write as well. One waiting job was stopped twice by this. (*measured* once)
     Check: clear at least 1 GB more than the limit asks for, and let the job ask again when its turn comes.
@@ -59,16 +59,19 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
     Check: one name for each kind of work. Two that may not run together share a lock, not a name.
 18. **Before you clear a folder on the shared computer, write a list with checksums of what goes.**
     Why: a folder called "jobs" was cleared because "everything is sent again by itself". That was true for one tool and wrong for four others, which read the folder directly (who still names it: lesson 6 of [patches.md](patches.md)). With the list 467 files were back within minutes. (*measured* once)
-    Check: take only what is identical to a copy elsewhere, compare again right before you delete, and write out the paths. Then correct the sender's list of what the other computer has, or it will not send them again. Note that the copy that is left is now the only one. When the disk is full, all clear their own intermediate files and ask before they touch anybody else's: that gave 2.5 GB back. (*measured* once)
+    Check: take only what is identical to a copy elsewhere, compare again right before you delete, and write out the paths. Then correct the sender's list of what the other computer has, or it will not send them again. Note that the copy that is left is now the only one. When the disk is full, all clear their own intermediate files and ask before they touch anybody else's: that gave 2.5 GB back. (*measured* once) Ask what the files can still answer before they go. Two tables that were about to be deleted held the before and after of a cost that had been reported as not measured. (*seen* once)
 19. **Run a small tool on the other computer in a mirror of the project, and bring back only what it wrote.**
     Why: so the computer that somebody works on stays free. (in use since one night)
     Check: nothing comes back when the tool failed, or when one of these files was changed here meanwhile. The tool prints each file that it brings back: that is how lesson 20 was noticed.
 20. **Copy every folder that a trial writes to or that the change touches. Link only the rest.**
     Why: a trial copy had a link to a real folder. A round that writes sounds wrote through it, and 28 files came into the project. (*measured* once)
-    Check: after every trial look in the project for files that are newer than its start. A trial that reads through a link proves nothing either: lesson 4 of [measure-first](../../measure-first/references/lessons.md).
+    Check: after every trial look in the project for files that are newer than its start. A trial that reads through a link proves nothing either: lesson 4 of [measure-first](../../measure-first/references/lessons.md). A full copy is not always needed: a check of cameras read the folder of the game and copied only the texts and the new clips, 18 MB instead of 0.7 GB. (*measured* once)
 21. **Move the old result out of the way before a job makes the new one.**
     Why: a drawing step failed, and the picture of the last run still lay there under the same name. It looks like a result. (*seen* once)
     Check: a file that is missing cannot be mistaken for a new one, and the last good one is still there under another name when the job fails. When you may not move it, compare its time with the start of the job. The number of the build in the picture: lesson 6 of [measure-first](../../measure-first/references/lessons.md).
 22. **Let every small job take a turn of its own at the shared lock.**
     Why: a row of small jobs held the lock for 20 minutes, and somebody's urgent compile waited behind it. Now each one stands in the line for itself and gets 190 s at most, so others come in between. (*seen* once)
     Check: what only makes sense together keeps one turn, such as a build and its check: lesson 7 of [lessons.md](lessons.md).
+23. **Look at the test picture before you queue the step that follows from it.**
+    Why: the copy into the game stood in the queue behind the picture that was to allow it. When something odd was found in the picture, the copy was through. (*seen* once; it did no harm)
+    Check: a step that cannot be taken back is queued by whoever has seen the picture, and after that.

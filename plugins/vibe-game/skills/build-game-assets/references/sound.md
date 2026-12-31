@@ -73,3 +73,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 23. **When you put a sound in front of a voice, move all its word times by the same length.**
     Why: the click of a radio was put before a line. All its word times were then 0.14 s too early, and the next line did not fit. (*measured* once)
     Check: compare the length of each finished file with its list of times. The first word in the list begins where the voice begins in the file, not where the file begins.
+24. **Let a film that is made picture by picture record the real sound of the game.**
+    Why: such films had only voices and single sounds that were laid under them afterwards. Rain, rooms, music, echo and the stepping back behind a voice were missing, and between two lines it was silent for 1 to 3 s. Nobody had noticed until it was measured. Unreal can work out its sound step by step with the pictures, without a loudspeaker (how: the [Unreal page](../../start-a-game/references/engines/unreal.md)). The first film had 43.01 s of sound for 43.00 s of picture. (*measured* once)
+    Check: sound and picture are equally long. Then measure what nobody has to listen to: silent gaps, peaks, voice against the rest (lesson 1). Whether it sounds good still needs a person.

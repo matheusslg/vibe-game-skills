@@ -43,8 +43,8 @@ This page is about choosing a picture: from where one understands what happens, 
     Why: the clip has to touch the thing, so its distance, its speed and the second of the touch are fixed. The camera is free. (our own order, *seen* once to save a round)
     Check: clip first, then the camera. Whoever needs it the other way round says so before the clip is made.
 13. **When new cameras join a scene, check them against the old ones for sides that flip.**
-    Why: new pictures of a talk were good, and each question went back to the old camera. So somebody who never moved had the head on the left, then on the right, then upright, at four places. It looks as if the person had been turned round. (*seen* once, in the game)
-    Check: one word for each picture in its order: left, right, upright. Every change needs a cut that explains it. Look at the picture that waits for an answer first: it is the one that nobody renews.
+    Why: new pictures of a talk were good, and each question went back to the old camera. So somebody who never moved had the head on the left, then on the right, then upright, at four places. It looks as if the person had been turned round. (*seen* once, in the game) With question, choice and answer filmed from one side, the head stayed on the same side of the picture in the next film. One place was left, at the very beginning of the talk. (*seen* once)
+    Check: one word for each picture in its order: left, right, upright. Every change needs a cut that explains it. Look at the picture that waits for an answer first: it is the one that nobody renews. The first picture of the talk belongs to the row too.
 14. **Before a camera shows something that was hidden until now, look at what the bodies do there.**
     Why: somebody hid with the head partly through the cover, and a hand was 5 cm inside a piece of furniture. Nobody had noticed, because both had been out of view. (*simulated* once, with the real clips)
     Check: draw the new view with the real body and the real clip. The repair of the clip belongs to the order for the camera.
@@ -54,3 +54,15 @@ This page is about choosing a picture: from where one understands what happens, 
 16. **Look at the picture at the word, not only at the shot.**
     Why: a line names a detail of a thing. At that very word the hero's head stood before it, and two seconds earlier it had been free, so the shot had passed. (*seen* once) From a camera 10 cm nearer and a little to the side it was free in the next film. (*seen* once)
     Check: list the lines that speak about something one can see. For each of them open the picture at the second of the word (how to get it: lesson 20 of [lessons.md](lessons.md)).
+17. **Read what a surface is made of before you plan a picture that lives on light.**
+    Why: a script had counted on a shadow that falls on something. In the game that thing is clear, and a clear surface shows no shadow. (read in its material, before the film)
+    Check: for each shadow, reflection or glow in the script: which thing carries it, and does its material do that today? One trial picture before the scene is written round it.
+18. **When a film replaces something that the player did, search for every place that names the old way.**
+    Why: the film was new, and the traces of the old way were still there: its sounds just before the film, a hint that waited for free hands, a test that asked for the old state. (found by reading, once)
+    Check: search code, sounds, hints and tests for the name of the old state. Each hit goes, or gets a reason why it stays. The same for a thing that is taken out: lesson 8 of [lessons.md](lessons.md).
+19. **When one camera set-up is used at several places, draw it once for each place.**
+    Why: a picture for two people was made for one place. Used from another place it cut off a head and showed a back. (*simulated* once, in drawings)
+    Check: a table: the set-ups in the rows, the places in the columns, and in each field "good" or what is cut. An empty field is a picture that nobody has drawn.
+20. **When the same movement stands for time that passes, come nearer each time, and begin later in the movement.**
+    Why: the same clip three times in the same size looks like a mistake. (a judgement, tried in drawings only)
+    Check: lay the first pictures of the three beside each other. Does somebody who does not know the scene say "later", or do they say "again"?

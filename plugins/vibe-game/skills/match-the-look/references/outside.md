@@ -45,3 +45,6 @@ A lawn: lesson 21 of [light.md](light.md). Lamps that lead through the dark: les
 13. **Before a sliding door gets a handle, check whether the handle passes the wall.**
     Why: a bar stood 10 cm out from the leaf. With the door wide open it would have been inside the wall. (*measured* once, on the files)
     Check: slide the door from one end to the other in the drawing, with the handle on it. Then either the bar gets flatter, or a limit for the opening goes into every scene that uses the door.
+14. **Let a plant and its pot fade as one thing when the camera comes near.**
+    Why: each point faded by its own distance to the camera. Some parts were gone, and others still hung there as a pattern of dots. (*seen* once) Now all the parts take the distance from the camera to the middle of the thing. In the next film they went together. (*seen* once)
+    Check: three pictures: whole, half, gone. Work out the distance in the space of the thing itself, so that it still holds when the place is set down turned or somewhere else. This is for small things: a long hedge has no useful middle. (a judgement)
