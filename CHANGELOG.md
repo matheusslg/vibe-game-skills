@@ -532,3 +532,15 @@ What changed, why, and what it is based on.
 **Seen in the game for the first time:** the cure of `play-camera` 18 (it explains two of the four cases that are gone), the order of `film-shots` 8 and the camera places of `film-shots` 5, each in the films of one robot run. No player has tried them.
 
 **Not proven:** the cures of `play-camera` 20 to 24, `lamps` 3 and 4, `tasks` 1 to 4, `film-shots` 10, 11, 13, 14 and 15, `film-camera` 9, `clues` 22, `choices` 4, `tools` 18, `clothes` 14 and `outside` 13 have not been seen in the game yet, and the camera cure behind `play-camera` 20 failed there at two doors. `clips` 4 and 5 were tried on files only. The second case of the small leaves (`lamps` 1, Unreal page) is still being tried, and the answer to `replays` 2 is still to come. No person has used the key of `what-robots-miss` 7. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-sixth round
+
+**Why this round:** the films of the next version showed which cures of the last round work. A camera rule worked and took the light away from the thing that it was made for, and the test said PASS.
+
+**Added, lessons:** `replays` 7 to 12 (what a replay leaves out, its questions, its numbers, the old state, places where nothing should change, a test camera inside a wall), `lamps` 8 to 12 (a carried lamp close to a thing, soft values, finding the lamp behind a dark patch), `clues` 23, `what-robots-miss` 10, `clips` 8 and 9, `queue` 21 and 22, `film-shots` 16, `patches` 24. On the Unreal page three rows about shadows.
+
+**Changed, lessons:** new cases or sharper checks in `replays` 1, 2 and 4, `play-camera` 11, 21 and 22, `tasks` 1 and 4, `what-robots-miss` 4, `measure-first` 3, `split-game-work` 2, `light` 13 and 23, `lamps` 1 and 3, `film-shots` 15, `clothes` 14, `clips` 7, `queue` 6, 12 and 13 and `patches` 10. The recipe in `queue` 12 now ends the whole process group of a job, and not only its script.
+
+**Seen in the game for the first time**, each in films of robot runs: `play-camera` 22, `tasks` 1 and 4, `lamps` 1, 3 and 8, `clips` 7 to 9, `film-shots` 15 and 16, `clothes` 14 and `clues` 23.
+
+**Not proven:** `lamps` 9 to 12 come from calculations and a test level. A cure for the door of `play-camera` 21 comes with the next round. No player has tried any of it. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
