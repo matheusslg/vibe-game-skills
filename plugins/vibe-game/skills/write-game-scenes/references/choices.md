@@ -17,7 +17,7 @@ How to build a film in which the player decides something while it runs. Most of
    Check: press skip at every second of the film. It ends at a question or at the end, never behind a question.
 4. **Let doing nothing be an answer, and show that it happens.**
    Why: a player who hesitates has decided too, if one sees it: a screen gets dim and then dark. (*seen* once, in drawings) Without a sign it looks as if the game had stopped.
-   Check: wait it out once. Does the picture say that time runs, and what has been decided at the end?
+   Check: wait it out once. Does the picture say that time runs, and what has been decided at the end? When silence is one of the answers in a talk, do not write "say nothing" beside a key. Show the gesture that stands for it. (our plan, not seen in the game yet)
 5. **Look at what the picture already shows before you write words beside a key.**
    Why: the thing on the screen had a green button of its own, so the key beside it needed no text. (*seen* once) A key without words also gives less away. An offer to press a key came when nothing was left to be said. One more line was put behind the silence, and the offer was gone, without any error. (*seen* once)
    Check: make a drawing at the moment at which the choice stands there. A drawing from a second earlier, while somebody still spoke, showed a fault that the game does not have. Ask what the offer hangs on before you add a line behind a silence that belongs to the player.

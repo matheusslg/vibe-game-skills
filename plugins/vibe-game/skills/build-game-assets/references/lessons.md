@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Sound has its own page: [sound.md](sound.md). How clothes and cloth fall and fit: [clothes.md](clothes.md). Hands that hold, carry and touch somebody: [hands.md](hands.md). Hands at work on doors, drawers and tables: [tools.md](tools.md). How a body walks, turns and stops: [walking.md](../../tune-game-feel/references/walking.md).
+Sound has its own page: [sound.md](sound.md). How clothes and cloth fall and fit: [clothes.md](clothes.md). Hands that hold, carry and touch somebody: [hands.md](hands.md). Hands at work on doors, drawers and tables: [tools.md](tools.md). What the game does with a clip after the workshop: [clips.md](clips.md). Models from a library, cleaned and baked anew: [library-models.md](library-models.md). How a body walks, turns and stops: [walking.md](../../tune-game-feel/references/walking.md).
 
 ## Objects
 

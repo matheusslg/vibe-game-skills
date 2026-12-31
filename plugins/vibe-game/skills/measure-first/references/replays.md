@@ -1,0 +1,26 @@
+# Lessons: replays, the game's rules run outside the engine
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+A replay runs one rule of the game, for example the rule of its camera, along a way outside the engine. It answers in seconds, and it can be wrong without a word. Checks in general: [checks.md](checks.md). The camera itself: [play-camera.md](../../tune-game-feel/references/play-camera.md).
+
+1. **Before you try a cure in a replay, make it show the old fault with the number of the film.**
+   Why: a replay said that a camera at a door was cured. In the next film it came as near to the head as before, 25 cm. The replay had left out one rule of the game: the camera turns round a spot in front of somebody who crouches. With that rule, and a view that follows 0.2 s late, the replay gave 26 cm. (*measured* once, film against replay)
+   Check: three numbers in one row: the film, the replay with the rule of today, the replay with the cure. The first two agree before anybody reads the third. A replay in which today's rule shows no fault proves nothing. When you copy the rule out of the source, read the lines before it too: they may change what goes into it. If the corrected replay then breaks a limit of your own, report that and leave the limit alone. Agreeing once is not enough either: at a second door film and replay agreed, 65 and 63 cm from the head. The replay promised 126 with the cure, and the next film showed 33. We have not found the reason yet. (*measured* once)
+2. **When the replay and the game disagree, let the game write down what it does at that place. Do not tune numbers.**
+   Why: three guesses about one door were wrong, one after the other. (*seen* once) After the third a line for the log was written instead of a fourth guess: camera, view and reason, only near doors. (built, its answer is still to come) It should have come after the second: lesson 16 of [write-game-scenes](../../write-game-scenes/references/lessons.md).
+   Check: the line hangs on a switch of the test, travels with the next compile that is due anyway, and stands on the list of things that come out before the release.
+3. **Write down the state of every door and lamp before a replay judges a rule.**
+   Why: a good rule looked useless, because a door stood open in the replay that is shut in the game. (*simulated* once)
+   Check: the replay begins with one line for each thing that can move or be switched, and somebody compares it with the log of the game.
+4. **Before you choose the clever rule, send the plainest one through the same replay, and count more than the one number you want to improve.**
+   Why: a see-through sheet pushed the camera into the hero. "Solid only while the hero is inside" sounded best and jumped by 219 cm in a gap. "Never solid for the camera" did not jump at all. (*simulated* once) In the film the pushing was gone, and a new fault was there: in 7 of 13 pictures of one moment the sheet hung between camera and hero. (*measured* once; why both changes of that build were needed for it: lesson 7 of [clips.md](../../build-game-assets/references/clips.md)) This was a hanging sheet that the player puts up. For glass and bars see lesson 18 of [hiding.md](../../tune-game-feel/references/hiding.md).
+   Check: a row for each rule and a column for each of these: nearest distance, largest step the way the game's own log counts it, through a wall, to and fro, hero hidden. We had looked at the first two only.
+5. **After you have tuned numbers on random cases, try them on new ones, and on more of them.**
+   Why: 160 random cases showed no fault. 640 showed two, and both were real mistakes. (*simulated* once)
+   Check: another seed and four times as many cases. Each fault that comes up becomes a fixed case. How many cases it takes to say that a rare fault is gone: lesson 15 of [lessons.md](lessons.md).
+6. **To prove a cause, lay your own drawing over the picture of the game, once with the suspected step and once without it.**
+   Why: a hand hung some centimetres beside the head. The clip, drawn from the game's own camera, lay beside the hand in the picture. Drawn with one more step, which the engine applies after the clip, it lay exactly on it. That ended the guessing. (*measured* once; it is the case of lesson 1 of [clips.md](../../build-game-assets/references/clips.md), and the same way worked in lesson 9 of [lessons.md](lessons.md))
+   Check: first draw something that stands still, such as a door frame. Only when that fits do you look at the hand. Take care with the angle of view. When your game shows more at the sides on a wider screen (how to find out: lesson 1 of [film-camera.md](../../write-game-scenes/references/film-camera.md)), and `fov` is the horizontal angle at 16:9, the horizontal angle there is 2 * atan(tan(fov / 2) * (width / height) / (16 / 9)): 90 degrees become 107 at 3440 x 1440. With the wrong angle the drawing lies beside everything, and one blames the clip. (*seen* once)

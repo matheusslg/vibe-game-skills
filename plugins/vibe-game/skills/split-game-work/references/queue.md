@@ -36,3 +36,33 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
 10. **Let an agent look at small pictures and at sheets first.**
     Why: in the agent program that we use, every picture that is opened stays whole in the record of the session. That filled a disk with 10 GB. (*measured* once)
     Check: 1000 pixels on the longer side for a look, and one sheet instead of many pictures. Cut out and enlarge the spot that a verdict depends on. Look at the free space before a long round of pictures, not after it.
+11. **Let a script that waits for a program end by itself, also when that program never started.**
+    Why: a script on another computer waited in "as long as it has not ended". The program had never started, and nobody was told. The time limit ended the program and not the loop. So a shared computer stood still for 30 minutes. (*measured* once)
+    Check: after the start ask whether there is a process at all. The time limit ends the loop. Try it with a name that does not exist.
+12. **Give the lock an end of its own, on the side that holds it, and let a watcher report any lock that is held longer than the longest normal job.**
+    Why: the script of lesson 11 kept the lock all that time. The watcher said nothing, and its silence was taken for work. (*seen* once)
+    Check: on a Mac for example `lockf -k lock perl -e 'alarm shift; exec @ARGV or die "not started"' 600 ./job.sh`. Without `or die` a script that is not found counts as a success. The alarm ends only the script: what it had started ran on while the lock was free again. So the script starts its program with `&`, catches the alarm with `trap 'kill $pid; exit 1' ALRM` and then calls `wait $pid`; a program on another computer has to be ended over there first. (*measured* once each, with dummies on one computer) Before you tell somebody "my job is waiting in the queue", look who holds the lock: it was the job itself. (*seen* once)
+13. **Read a script that another script has written before it runs for the first time, and let its first run only print.**
+    Why: the program of lesson 11 had not started because of one wrong path: zsh's `echo` had turned the `\t` in it into a tab, as in lesson 14 of [lessons.md](lessons.md). (*measured* once) Nobody had looked at the finished script.
+    Check: write such scripts with `print -r --` or a heredoc with a quoted word, and look at them once with `cat -vet`. The first job of a new runner writes one line and ends.
+14. **Go on to the next job only when the last one has printed its own word of success.**
+    Why: one job stopped with "disk too full". The queue went on, did the rest and reported all of them as done. (*seen* once) Looking for known bad words finds only the ones that you know.
+    Check: each job ends with a fixed word that it writes only at its very end, as in lesson 14 of [lessons.md](lessons.md). No word: the queue stops and names the job.
+15. **Ask for free disk space right before the run, with room to spare.**
+    Why: half a gigabyte above the limit was gone within minutes, because others write as well. One waiting job was stopped twice by this. (*measured* once)
+    Check: clear at least 1 GB more than the limit asks for, and let the job ask again when its turn comes.
+16. **On a computer that many share, stand in the line. Do not wait for a quiet minute.**
+    Why: a measurement waited for two hours for a moment in which nothing else ran. That moment never came. (*measured* once)
+    Check: take a turn like everybody else, and hold the lock for the time of the measurement.
+17. **Give a quick look a line of its own, not the name of the heavy job.**
+    Why: jobs of the same name waited for each other, so a look of some seconds hung behind a bake for its whole length. (*seen* once)
+    Check: one name for each kind of work. Two that may not run together share a lock, not a name.
+18. **Before you clear a folder on the shared computer, write a list with checksums of what goes.**
+    Why: a folder called "jobs" was cleared because "everything is sent again by itself". That was true for one tool and wrong for four others, which read the folder directly (who still names it: lesson 6 of [patches.md](patches.md)). With the list 467 files were back within minutes. (*measured* once)
+    Check: take only what is identical to a copy elsewhere, compare again right before you delete, and write out the paths. Then correct the sender's list of what the other computer has, or it will not send them again. Note that the copy that is left is now the only one. When the disk is full, all clear their own intermediate files and ask before they touch anybody else's: that gave 2.5 GB back. (*measured* once)
+19. **Run a small tool on the other computer in a mirror of the project, and bring back only what it wrote.**
+    Why: so the computer that somebody works on stays free. (in use since one night)
+    Check: nothing comes back when the tool failed, or when one of these files was changed here meanwhile. The tool prints each file that it brings back: that is how lesson 20 was noticed.
+20. **Copy every folder that a trial writes to or that the change touches. Link only the rest.**
+    Why: a trial copy had a link to a real folder. A round that writes sounds wrote through it, and 28 files came into the project. (*measured* once)
+    Check: after every trial look in the project for files that are newer than its start. A trial that reads through a link proves nothing either: lesson 4 of [measure-first](../../measure-first/references/lessons.md).

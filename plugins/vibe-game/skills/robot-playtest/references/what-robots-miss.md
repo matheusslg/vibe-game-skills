@@ -23,4 +23,13 @@ A test robot plays the whole game and says "passed". This page is about faults t
    Check: draw its way over the plan once. A walker that comes out on the other side of a wall says nothing.
 6. **After a cure look at each case that is left by itself, with its place and its smallest distance.**
    Why: after the cure for the camera at shut doors a counter still found 6 cases in one film. Two of them looked just like the old ones and had another cause: the camera of a scene, not the camera of the walk (lesson 18 of [play-camera.md](../../tune-game-feel/references/play-camera.md)). The other four were mild, and their cause is still open. (*measured* once, in one film)
-   Check: a row for each case: second, place, which code had the camera. "Still 6" can mean that the cure has failed, or that a second fault looks the same. Only the rows tell which.
+   Check: a row for each case: second, place, which code had the camera. "Still 6" can mean that the cure has failed, or that a second fault looks the same. Only the rows tell which. Then play the same walk without the thing that you cured: four of our cases were there without it as well, so they belonged to something else. (*simulated* once)
+7. **Give the owner one key that marks a fault while they play.**
+   Why: until then faults were described from memory. One function now saves the picture, the place, the camera and the running step. (*seen* once: the robot pressed it and the files were there; no person has used it yet)
+   Check: no menu and no text to write. A small sign says that it has worked. The folder is read before the next round begins.
+8. **Ask of every new rule whether the robot plays in a way that lets it happen.**
+   Why: a camera was to change its side when nobody aims. The robot held the key for aiming on its whole way. The film would have said "no effect". (found by reading, before the film)
+   Check: write beside each rule what the player does at that moment, and let the robot do it once: stand still, look away, press nothing. States that no run reaches: lesson 10 of [checks.md](../../measure-first/references/checks.md). Rules with a memory need the player who stands: lesson 22 of [play-camera.md](../../tune-game-feel/references/play-camera.md).
+9. **Let the log say which branch of a story ran, before you compare two films of it.**
+   Why: two films that begin in the middle were to show two branches. Both showed the same one, because the second took over the choices that the first had saved. (*seen* once)
+   Check: each start sets all choices that the scene reads. The two lists of spoken lines have to differ. The game writes the line itself, as in lesson 23 of [lessons.md](lessons.md).

@@ -1,0 +1,20 @@
+# Lessons: work that takes time, and beginning again
+
+Lessons from building games with AI agents, the most useful first. Treat every number as coming from a single game: a starting point, not a law.
+**Untested** on an agent: nobody has shown yet that reading them helps.
+In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
+
+What the player does with the hands for minutes, and where they stand after a mistake. Signs while the work is done: lesson 25 of [lessons.md](lessons.md). Hiding: [hiding.md](hiding.md).
+
+1. **Do not let the last tenth of a long task fade away. Let the game lead the player through it.**
+   Why: at the end of a long task many tiny parts were left. Looking for them is dull. When the game finished them by itself, a reviewer saw a large part vanish that nobody had touched. (*seen* once) Now the game leads the hero to the largest rest for 4 s at most, and the hands do real work there. (*simulated* in 640 random cases, not seen in the game yet)
+   Check: a clock that is running stands still while the game leads, and the task counts as open until the last movement. The sign for the next task comes after it, not in the middle.
+2. **Test two lines: the one along which the player aims, and the one that the thing really takes.**
+   Why: the line from the head to the target was free. But the thing starts beside the shoulder, and from there a table stood in between. (*simulated* once)
+   Check: both have to be free. Take the second starting point out of the code that makes the shot, the throw or the jet. The line of the player begins at the camera: lesson 2 of [what-robots-miss.md](../../robot-playtest/references/what-robots-miss.md).
+3. **When all who ask a question need the same exception, put it into the question.**
+   Why: goal, sign and reward each asked whether the work was done. One line in the function that they all ask put the three into the right order. (*simulated* once)
+   Check: first read everybody who asks, as in lesson 16 of [split-game-work](../../split-game-work/references/lessons.md): if one of them needs the old answer, the exception gets a question of its own.
+4. **Let a player who was caught begin again behind the last cover that they used unseen.**
+   Why: every mistake in one part of a level cost the whole way from its start, about 80 s. (*measured* once, in a film of a robot run) Now the log says from which cover on the restart holds. (*seen* once, in the log; nobody has played it yet)
+   Check: leave out any cover that a guard passes closely, or the player is caught again at once. The cover counts only when nobody is searching for the player. What the restart has to give back: lesson 11 of [write-game-scenes](../../write-game-scenes/references/lessons.md).

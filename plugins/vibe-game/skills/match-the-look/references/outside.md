@@ -42,3 +42,6 @@ A lawn: lesson 21 of [light.md](light.md). Lamps that lead through the dark: les
 12. **Read the hinge of a door out of the model file, and do not work it out again.**
     Why: each part of an imported model brings its own zero point, and for a door leaf that is often the hinge. When a model of several parts is made larger, the places of the parts have to grow with it, or they no longer fit together. (*seen* once)
     Check: open every leaf and look at the edge at the hinge: it stays where it is.
+13. **Before a sliding door gets a handle, check whether the handle passes the wall.**
+    Why: a bar stood 10 cm out from the leaf. With the door wide open it would have been inside the wall. (*measured* once, on the files)
+    Check: slide the door from one end to the other in the drawing, with the handle on it. Then either the bar gets flatter, or a limit for the opening goes into every scene that uses the door.

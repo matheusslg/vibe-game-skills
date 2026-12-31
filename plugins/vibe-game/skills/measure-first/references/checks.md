@@ -41,13 +41,13 @@ A check is a script or a robot that says pass or fail about the game. This page 
     Check: name the numbers that may differ before the run. All others are equal to the last digit. When a new check is wrong by exactly half a turn, or finds exactly nothing, look first at the shells, the stand-ins for the rest of the game: one of ours answered "no turn" to every question and looked like a fault of the code. (*seen* once)
 12. **Lay a new film beside the same picture numbers of the round before.**
     Why: a reviewer called a film good, because each picture looked fine alone. In a close-up of two hands one hand had slid out of the picture, and only the comparison showed it. (*seen* once)
-    Check: two rows with the same numbers, and for each pair the question: what is gone, what is new? After a new recording of the voices the numbers have shifted: then pair the pictures by the word that is being spoken.
+    Check: two rows with the same numbers, and for each pair the question: what is gone, what is new? After a new recording of the voices the numbers have shifted: then pair the pictures by the word that is being spoken. "Better" needs the same proof as "worse": a wait was praised as shorter because its pictures had more life. By the log it was 85 s instead of 88, which nobody feels. (*measured* once) And let a second reader look at all the pictures, not at a choice of them: ours found eight things that the author of the scene had not seen. (*seen* once)
 13. **Check a list of what to look at against the list of changes, not only against the scenes.**
     Why: a good list of 20 points for a test film still lacked one whole change and the end of several others. (*seen* once)
     Check: three questions for each change: its main moment, the first picture after it (is something left behind, there twice, does it jump?), and the second thing of a pair, because a list usually names only the first of two tools or two hands.
 14. **Read the answer of a check before you write "done".**
     Why: the check and the message "done" stood in one command. So a change was reported that would not have compiled. (*seen* once)
-    Check: the check is a command of its own. A "maybe" from a checker is looked up by hand and not waved through.
+    Check: the check is a command of its own. A "maybe" from a checker is looked up by hand and not waved through. Read the answer once without a filter: a filter against noise also threw away the one line that mattered, because the name of a piece contained a word that the filter removes. (*seen* once)
 15. **Hand over a fault with the numbers of its pictures, and mark your own guess as a guess.**
     Why: a fault was handed on with its picture numbers and a guess at the cause. The guess was wrong, and the helper measured instead of believing it. (*seen* once) A picture number was given with the wrong film. There the picture with this number was fine, so the fault seemed not to exist. (*seen* once)
     Check: three lines: what one sees, in which film and in which pictures, and "I suspect".
@@ -59,7 +59,7 @@ A check is a script or a robot that says pass or fail about the game. This page 
     Check: before you write "I was wrong", read the whole script that makes the number. Once the mistake is proven, send the correction at once: others may already be changing their work.
 18. **Give each picture one of three answers: good, bad, or cannot tell.**
     Why: a picture that was too dark to read had been passed as good. It held a real fault, which came out an hour later. (*seen* once)
-    Check: brighten and enlarge it first. What still cannot be read is reported as "cannot tell", with a request for a better picture of the same moment.
+    Check: brighten and enlarge it first. What still cannot be read is reported as "cannot tell", with a request for a better picture of the same moment. The other way round, enlarge before you call something a fault: from afar somebody seemed to lower the telephone while speaking. It was at the ear on the far side. (*seen* once)
 19. **Give every key number that a test robot prints a lower limit, and lay it beside the number of the last release.**
     Why: a robot used one tool for the same time in every build. The tool did 22 points of its work, then 5, then 4, and in the fourth build nothing. Every run said "passed", because the number stood in the log and nobody compared it. (*measured* over four builds) The tool was in order, the robot aimed it wrongly: lesson 2 of [what-robots-miss.md](../../robot-playtest/references/what-robots-miss.md).
     Check: the run fails when a tool achieves less than a fixed share. With each release goes a short table: key number, last release, this release. Try the limit on the old builds: the fall from 22 to 5 has to be red already.
