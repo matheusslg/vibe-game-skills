@@ -40,7 +40,7 @@ Is it on, does it show the way, does anybody see it? How strong, how large and i
     Why: a wall does not stop such a lamp. Ours hangs 1.1 m before one and reaches 2.6 m, so its last and weakest 1.5 m still lie behind the wall. (the lamp was *seen* once in test pictures; the 1.5 m are worked out)
     Check: one picture from the room behind, with the lamp and without it: is there a patch of light that no lamp of that room explains?
 12. **Near a small lamp measure the light every 5 cm, from the ankles up.**
-    Why: a table of the light went in steps of 50 cm and began 30 cm above the floor. It said 4.1 lux at most. In steps of 5 cm, from 20 cm up, the ankles got 5.95. (*simulated* once) Light falls with the square of the distance: 20 cm from a small lamp it is 2.25 times as strong as 30 cm from it.
+    Why: a table of the light went in steps of 50 cm and began 30 cm above the floor. It said 4.1 lux at most. In steps of 5 cm, from 20 cm up, the ankles got 5.95. (*simulated* once) Light falls with the square of the distance: 20 cm from a small lamp it is 2.25 times as strong as 30 cm from it. The same with places: six points in a room said 2.24 lux at most, and a grid over the whole room and the full height of the hero said 3.46. (*simulated* once)
     Check: fine steps wherever a lamp hangs nearer than about 1 m, and the place of the highest value beside it.
 13. **Ask of every lamp how near the player can get to it, and how bright they are there.**
     Why: a black jacket was creamy white in one picture of a garden at night. The hero had walked past a lamp without a body, and nothing had kept them away from it. The light of such a lamp grows without end when one comes nearer: ours gives 56 lux at 1 m and about 620 at 30 cm. (*seen* once, the numbers worked out) A look over the finished level found five more lamps like it. (*measured* once)
@@ -51,3 +51,9 @@ Is it on, does it show the way, does anybody see it? How strong, how large and i
 15. **Look which side of a body is lit before you name the lamp.**
     Why: the nearest lamp on the map was named first, and it was the wrong one. The light lay on the other side of the body. (*seen* once)
     Check: draw an arrow from the bright side outwards and see which lamps lie there. For a dark patch: lesson 10. In general: lesson 1 of [light.md](light.md).
+16. **Put a body where the player stands before you judge a new place for a lamp.**
+    Why: a lamp was moved nearer to a door, so that one could see it. By calculation the leaf got more than twice the light. In the trial picture it was black: the hero stood between the lamp and the leaf. The lamp went back. (*seen* once, in a trial place)
+    Check: every trial picture of a lamp has the hero in it, where they stand while the player looks at this place, and the calculation has the body in it too. Whose shadow it is: lesson 10.
+17. **When a place is too dark, try three strengths side by side and take the weakest that shows the way.**
+    Why: at the foot of some stairs a picture measured 13 of 255. A new lamp with 2.0, 3.4 and 4.3 candela gave 33, 40 and 43. The lit place next to it has 32. So the weakest was enough, and with the strongest it no longer looked like night. (*measured* once, in trial pictures)
+    Check: one row of pictures with the numbers under them, and the lit place next to it as the goal. One of the three should be too weak, or you do not know where the limit is; ours lacked that one. Do not read the strength of a lamp from the numbers of a picture file, they are not linear: lesson 6 of [light.md](light.md).

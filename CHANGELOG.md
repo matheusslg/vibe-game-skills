@@ -558,3 +558,15 @@ What changed, why, and what it is based on.
 **Seen in the game**, in films of robot runs: `causes` 2, `tasks` 5, `lamps` 13 and 14, `outside` 14, `clips` 12, `film-shots` 13, `clues` 24, and five of the nine cures on the Unreal page (the usage flag, the thin sheet, the teeth, the old pose, the head beside the body). `play-camera` 25 was measured in one film: better than before, and short of our goal.
 
 **Not proven:** the cause of the hiccup in `measure-first` 16, the strip of light in `play-camera` 15, the new hold of `clips` 9 and 10 in the game. `film-shots` 19 and 20 come from drawings. No player has tried any of it. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-eighth round
+
+**Why this round:** a finished version was watched as a whole at 8 pictures a second, one half by each of two readers, and somebody who had not written it named what sounded wrong. Both ways found faults that every check had passed.
+
+**Added, lessons:** `what-robots-miss` 15 to 19 (watching a whole recording, which hand did it, the line that was missing in the log, a calm and a hasty robot, twins of pictures), `choices` 12 and 13 (words after a change of the rules, lines without words), `readers` 13 and 14 (the big sentence, chains of full stops), `sound` 25 (stops inside a sentence), `film-shots` 21 to 23, `lamps` 16 and 17, `clips` 14, `walking` 22 and 23, `causes` 13, `queue` 24 and 25. On the Unreal page one row (a face burnt white after a cut).
+
+**Changed, lessons:** new cases or sharper checks in `what-robots-miss` 9 and 14, `choices` 6, `film-shots` 1, `write-game-scenes` 10, `lamps` 12, `light` 23, `clips` 5 and 6, `walking` 1, 3, 6, 17 and 21, `measure-first` 18, `hiding` 3, `play-camera` 14 and 17, `queue` 11, 15 and 22, and `patches` 1, 8 and 11, and one row on the Unreal page.
+
+**Seen in the game:** the hand on the drawer of `clips` 14, in one film of a robot run.
+
+**Not proven:** the cures of `play-camera` 14, `walking` 23, `film-shots` 21, `choices` 13, `what-robots-miss` 18 and of the burnt face are built or written and not seen in the game yet. The numbers of `what-robots-miss` 17, `hiding` 3 and `lamps` 16 and 17 come from trial films and trial pictures. `film-shots` 22 comes from drawings. Nobody has listened to the takes of `sound` 25 or to the joined lines of `readers` 14 in the game. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.

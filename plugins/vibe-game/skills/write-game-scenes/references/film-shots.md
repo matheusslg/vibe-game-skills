@@ -7,7 +7,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 This page is about choosing a picture: from where one understands what happens, and what has to lie ready before it. How a film camera moves and cuts: [film-camera.md](film-camera.md). Things that the player has to notice: [clues.md](clues.md).
 
 1. **When two bodies overlap, draw both from 12 directions before you choose the place of the camera.**
-   Why: in a picture of two people close together, an arm or a leg of one looked like a part of the other. From the opposite side both could be read at once. The drawings took 15 s, outside the engine. (*seen* once in the drawings; with the new place the picture was clear in the game too, *seen* once)
+   Why: in a picture of two people close together, an arm or a leg of one looked like a part of the other. From the opposite side both could be read at once. The drawings took 15 s, outside the engine. (*seen* once in the drawings; with the new place the picture was clear in the game too, *seen* once) When one person carries or catches another, a camera straight behind the first hides the second one completely. About 45 degrees beside it shows both all the way down. (*simulated* once)
    Check: for each direction: can you count two heads, and say to whom each arm and leg belongs? Then ask somebody who does not know the scene, as in lesson 19 of [clues.md](clues.md).
 2. **In a telephone call, show the face of the one who listens and the person they talk about.**
    Why: through a whole call one saw only a back. Whoever did not know the voice could not say who was speaking, or about whom. (*seen* once) Pictures that change between the listener's face and the person spoken about should answer both. (planned, not seen in the game yet)
@@ -66,3 +66,12 @@ This page is about choosing a picture: from where one understands what happens, 
 20. **When the same movement stands for time that passes, come nearer each time, and begin later in the movement.**
     Why: the same clip three times in the same size looks like a mistake. (a judgement, tried in drawings only)
     Check: lay the first pictures of the three beside each other. Does somebody who does not know the scene say "later", or do they say "again"?
+21. **Show the face of a dark figure before the cut to another dark figure.**
+    Why: two people in black were seen from behind, one shot after the other. A reviewer took them for one person who jumps from place to place. (*seen* once)
+    Check: for each cut from one back to another: hair, clothes, height, does anything tell them apart in a small picture? If not, the first one gets a picture of the face before the cut. (ours is written, not seen in the game yet)
+22. **Before you fix the side of the camera, look where the light is.**
+    Why: from one side a black figure stood before a dark wall, 1.1 to 1 in brightness. From the opposite side a lit walkway lay behind it, 13 to 1, without a new lamp. (*simulated* once, not seen in the game yet)
+    Check: on the plan draw every lit surface, then put the camera where the figure stands before one of them. The light is one reason of several: overlapping bodies (lesson 1) and the person who is spoken about (lesson 5) can weigh more. In a talk both people keep their side of the picture only as long as all cameras stand on one side of the line between them: lesson 13. When the side is fixed, light what is behind: lesson 16 of [light.md](../../match-the-look/references/light.md).
+23. **Before you make a film longer, list everything that the code starts at its main moment.**
+    Why: weather, a checkpoint, things that are dropped and a lamp for the face all counted their seconds from one moment in the film. With a longer film each of them would have come at the wrong picture. (found by reading, before the film)
+    Check: search the code for that moment and write each hit with its second beside the new list of shots. Better still, hang them on the shot or the word: lesson 20 of [lessons.md](lessons.md). For seconds after a voice: lesson 7 of [choices.md](choices.md).
