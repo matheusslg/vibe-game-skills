@@ -45,3 +45,15 @@ Hands that hold, carry and pass a thing: [hands.md](hands.md). This page is abou
 13. **Divide the way of the hand by the time that was asked for, before anybody builds the clip.**
     Why: an order asked for 60 cm in 0.4 s. That is snatching and not a calm movement, so one second more was agreed on at once. (worked out by hand, once)
     Check: do it for each part of the movement. 60 cm in 0.4 s are 150 cm/s, and in another scene a hand at 122 cm/s looked hurried (lesson 9 of [hands.md](hands.md)). These are two examples; we have no limit yet for what is calm. Ask before the clip exists, because words and cuts depend on its length.
+14. **When somebody falls, faints or is laid down, empty the hands at one point in the code, the one through which all these ways run.**
+    Why: somebody fell with a lit thing in the hand. It stayed in the limp hand and went on shining through the whole next scene, because the code that puts things away was skipped for people who lie. With the hand emptied where that state begins, the next film was right. (*seen* once each, in the game)
+    Check: list every way into the state, a jump to a later part too, and look at both hands in the first picture after each. A thing that vanishes by itself (lesson 6) does not help here, when that code is skipped for people who lie.
+15. **Work out the fingers at several tilts when a thing stays upright and the hand tilts.**
+    Why: one grip was used for the whole movement, and the fingers went 2 cm into the thing. (*measured* once, on the files) Worked out at a few tilts, with a blend between them, they stay outside. (*measured* once, on the files)
+    Check: print the depth of the fingers over the whole clip, as in lesson 3 of [hands.md](hands.md).
+16. **Close the thumb from its root, and open the hand along the way on which it closed.**
+    Why: with only the two outer joints moving, the thumb went through the thing when the hand let go. Moved from its root, and on the same way back, it stays outside. (*seen* once, in the workshop)
+    Check: play the letting go in slow steps and look at the thumb alone.
+17. **Let an empty hand wait in front of the body as long as the body leans over a table.**
+    Why: a hand that had just put something down was to hang at once, and it went through the edge of the table. (*seen* once, in the workshop)
+    Check: the hand drops only when the body comes up. Move the hips back a little while the body leans, and look at the edge of the table in every picture between the two.

@@ -60,3 +60,9 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 18. **Make white paper 15 to 20% darker than real paper when it lies under a warm lamp.**
     Why: the colour of real paper came out too light in the engine, and the writing on it washed out. (*seen* once)
     Check: the 15 to 20% are our own value. Measure it in a picture: the paper is not brighter than the lit wall or blind beside it, and the writing is nearly black.
+19. **Let every picture that carries the story be understood within a second by somebody who does not know the scene.**
+    Why: a picture was to show two people close together. One of them wore the colour of the background, so the two read as a single figure in an absurd posture. All tests had passed, and people who knew the scene had seen the picture several times. A reviewer who looked at the whole run afresh found it. (*seen* in two runs; "within a second" is our own limit)
+    Check: show it alone for one second, as large as in the game, and ask only: what did you see? Then enlarged, for as long as they like. Look at the outlines first: fill people and background each with their own mean colour, and see whether two people are left. Whoever knows the scene cannot do this test.
+20. **Give a thing that the player has to find an outline of its own.**
+    Why: a folded piece of clothing lay on a stool and looked like its seat. The task was still open, and nothing in the room showed what was missing. (*seen* once, in the pictures of a robot run)
+    Check: lay the picture with the thing beside the same picture without it. If you have to search for the difference, the player will not find it. Then let somebody name everything that lies there. When the thing is not named, change its place, its colour or the way it lies.
