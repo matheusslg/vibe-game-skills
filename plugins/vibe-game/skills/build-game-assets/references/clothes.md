@@ -32,7 +32,7 @@ Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](l
    Check: one dry piece and one damp piece side by side, in the light of the scene.
 9. **Make one finished piece for each state of a thing, and cut away what is hidden.**
    Why: so nothing of a lower layer can come through the upper one. A hand in four states, from the old bandage to the new one, read well in the engine. (*seen* once)
-   Check: ask "does it go into any of the hands that touch it?", not "is it 7 mm above the skin?". The second one was our question, and it was the wrong one.
+   Check: ask "does it go into any of the hands that touch it?", not "is it 7 mm above the skin?". The second one was our question, and it was the wrong one. List the moments before you order a movement: a strap or a cord that is a stiff model needs one shape for each moment. Otherwise a movement is ordered for which there is no shape. (*seen* once)
 10. **When a garment arrives, look again at every clip in which a hand touches clothes.**
     Why: a hand in a pocket had been posed on the bare body. On the finished garment it went through the cloth 15 cm below the opening. (*measured* once, on the files)
     Check: find the line at which the skin goes through the cloth, and measure how far it lies from the nearest real opening. How deep a point lies says nothing: a hand that is properly inside is deep. Count only skin that one can see. To show that somebody reaches inside a jacket, the other hand holds its edge, thumb in front.

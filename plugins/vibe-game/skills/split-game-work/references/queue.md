@@ -27,3 +27,9 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
 7. **When code and sounds are ready, compile before a pause and not after it.**
    Why: errors then show hours earlier, and the pause can be used to repair them. (*seen* once)
    Check: before the computer is given away, ask what is ready to compile.
+8. **After the first run of a new script, open the place where its result should lie. Do not trust its own report.**
+   Why: a script that keeps test films on the other computer said "kept" after every film, with the number of files. One dollar sign too many, in the part that runs over there, had put all of them into one folder, and each film wiped the one before. Nine films were lost and had to be made again. (*measured* once) The same can happen on your own computer: zsh found a mistake in the middle of a block of commands and ran none of it, not even the lines before the mistake, so notes that seemed to be saved were not. (*seen* once)
+   Check: after the first job: is the folder there, under its own name, with that number of files? After the second: is the first one still there? For copies that others build on, let a second program look: lesson 15 of [patches.md](patches.md).
+9. **Make the overview sheets on the computer that made the pictures, and fetch only the finished sheet.**
+   Why: only one file travels instead of hundreds. It took seconds instead of minutes, and your own computer stays free. (*seen* once)
+   Check: a sheet is only for the first look, because small pictures hide faults (lesson 5 of [measure-first](../../measure-first/references/lessons.md)). It shows the number of each picture, the single ones stay over there until the round has been judged, and whatever a verdict depends on is fetched at full size.
