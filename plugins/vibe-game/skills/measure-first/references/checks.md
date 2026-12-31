@@ -14,7 +14,7 @@ A check is a script or a robot that says pass or fail about the game. This page 
    Check: the check prints how many faults it could plant. One that finds no place to go is red, not left out.
 3. **Let a test read its numbers from the game's own files.**
    Why: a test with a copy of the numbers says nothing about the game after the next change. Another one took the lengths of clips from the source they were once made of, not from the files that the game plays. (*seen* once each)
-   Check: change a number in a copy of the game's file only: the test has to notice it. When the test takes the folder of the game as an argument, the same test runs on a copy with the change in it, and nothing has to be altered in it when the change goes in.
+   Check: change a number in a copy of the game's file only: the test has to notice it. When the test takes the folder of the game as an argument, the same test runs on a copy with the change in it, and nothing has to be altered in it when the change goes in. Then everything it reads comes from the copy, the lists and papers too, not only the code. (*seen* once)
 4. **Before you believe "no difference", move something that must make a difference, and see that the test notices.**
    Why: "the same with and without the lamp" was an empty result. The lamp had been taken away inside one program, but the test starts further programs, and they read the file again with the lamp in it. It came out only because the result also stayed the same with the lamp in a clearly wrong place. (*seen* once) Another check found "nothing new" about a door. A module that it borrowed had put functions of its own in place of the real ones, and those knew no doors. (*seen* once)
    Check: one run with the thing in an absurd place. Ask too whether any of the simulated players comes past the changed place: here none did, so one was added.
@@ -25,7 +25,7 @@ A check is a script or a robot that says pass or fail about the game. This page 
    Why: "at most 5 of 12" broke when the 12 plays became 39. (*seen* once)
    Check: the limit is a percentage, and the number of cases stands beside the result.
 7. **Let a drawing or a search hit a real picture of today, with its fault, before it may judge the cure.**
-   Why: in a calculated picture with guessed sizes the things lay 52 to 59 points beside their real places. With sizes measured in a picture of the game they lay 5 beside them. (*measured* once)
+   Why: in a calculated picture with guessed sizes the things lay 52 to 59 points beside their real places. With sizes measured in a picture of the game they lay 5 beside them. (*measured* once) The same way worked twice more. A drawing first had to show the known fault of a film (trousers filled 24% of the picture), and only then was it used to choose new cameras. And the rules by which a game draws an effect on a surface were rebuilt in 50 lines: first the state of today, held against a picture of the game, then the proposal. (*measured* once, *seen* once)
    Check: draw today's faulty picture from your numbers first. Only when the fault shows in it as well do you believe what the search says about a better place.
 8. **Run a new test on every state on the way: before the cure, after its first part, after all of it.**
    Why: three states of one cure were run, and the one in the middle showed that the first part alone was not enough. (*seen* once)
@@ -38,7 +38,7 @@ A check is a script or a robot that says pass or fail about the game. This page 
     Check: for each state in the code: which run enters it? The others get a switch, and the game itself writes that the state has begun (lesson 23 of [robot-playtest](../../robot-playtest/references/lessons.md)).
 11. **Prove "only the look has changed" by running the old and the new code side by side.**
     Why: the functions were cut out of the source, old and new, put into empty shells and given the same input. All numbers that the rules use were equal in every picture, which is worth more than a careful reading. (*measured* once)
-    Check: name the numbers that may differ before the run. All others are equal to the last digit.
+    Check: name the numbers that may differ before the run. All others are equal to the last digit. When a new check is wrong by exactly half a turn, or finds exactly nothing, look first at the shells, the stand-ins for the rest of the game: one of ours answered "no turn" to every question and looked like a fault of the code. (*seen* once)
 12. **Lay a new film beside the same picture numbers of the round before.**
     Why: a reviewer called a film good, because each picture looked fine alone. In a close-up of two hands one hand had slid out of the picture, and only the comparison showed it. (*seen* once)
     Check: two rows with the same numbers, and for each pair the question: what is gone, what is new? After a new recording of the voices the numbers have shifted: then pair the pictures by the word that is being spoken.
@@ -61,7 +61,7 @@ A check is a script or a robot that says pass or fail about the game. This page 
     Why: a picture that was too dark to read had been passed as good. It held a real fault, which came out an hour later. (*seen* once)
     Check: brighten and enlarge it first. What still cannot be read is reported as "cannot tell", with a request for a better picture of the same moment.
 19. **Give every key number that a test robot prints a lower limit, and lay it beside the number of the last release.**
-    Why: a robot used one tool for the same time in every build. The tool did 22 points of its work, then 5, then 4, and in the fourth build nothing. Every run said "passed", because the number stood in the log and nobody compared it. (*measured* over four builds) The tool was in order, the robot aimed it wrongly: lesson 7 of [robot-playtest](../../robot-playtest/references/lessons.md).
+    Why: a robot used one tool for the same time in every build. The tool did 22 points of its work, then 5, then 4, and in the fourth build nothing. Every run said "passed", because the number stood in the log and nobody compared it. (*measured* over four builds) The tool was in order, the robot aimed it wrongly: lesson 2 of [what-robots-miss.md](../../robot-playtest/references/what-robots-miss.md).
     Check: the run fails when a tool achieves less than a fixed share. With each release goes a short table: key number, last release, this release. Try the limit on the old builds: the fall from 22 to 5 has to be red already.
 20. **Let the limit of a test ask for what the eye wants, not for a number that stands in for it.**
     Why: a test asked how many degrees a face lies beside the middle of the picture, and passed a face that was cut off: lesson 13 of [play-camera.md](../../tune-game-feel/references/play-camera.md). The eye wants the whole head in the frame. (*seen* once, in the game)
@@ -78,3 +78,6 @@ A check is a script or a robot that says pass or fail about the game. This page 
 24. **Work out how often a fault can appear before you cure it.**
     Why: in one picture somebody stood half behind a post. The camera was free at that moment, so the same scene was calculated from many random places. On average the post hides the person for 7% of a moment that lasts 1.4 s. It was left alone. (*simulated* once)
     Check: share of the cases times length of the moment, beside the price of the cure. This is for free cameras; a placed shot has to be right every time.
+25. **Read where the largest value lies, even when the count says 0.**
+    Why: "0 jumps, largest step 55 cm" stood at the end of every log, with its place. The place was always 40 to 54 cm in front of a shut door. The fault had been written there for several builds: lesson 16 of [play-camera.md](../../tune-game-feel/references/play-camera.md). (*measured*, in old logs)
+    Check: print the three largest values with their places, not only how many are over the limit. When the same kind of place comes back, go and look.

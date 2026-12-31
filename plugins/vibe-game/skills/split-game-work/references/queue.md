@@ -33,3 +33,6 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
 9. **Make the overview sheets on the computer that made the pictures, and fetch only the finished sheet.**
    Why: only one file travels instead of hundreds. It took seconds instead of minutes, and your own computer stays free. (*seen* once)
    Check: a sheet is only for the first look, because small pictures hide faults (lesson 5 of [measure-first](../../measure-first/references/lessons.md)). It shows the number of each picture, the single ones stay over there until the round has been judged, and whatever a verdict depends on is fetched at full size.
+10. **Let an agent look at small pictures and at sheets first.**
+    Why: in the agent program that we use, every picture that is opened stays whole in the record of the session. That filled a disk with 10 GB. (*measured* once)
+    Check: 1000 pixels on the longer side for a look, and one sheet instead of many pictures. Cut out and enlarge the spot that a verdict depends on. Look at the free space before a long round of pictures, not after it.

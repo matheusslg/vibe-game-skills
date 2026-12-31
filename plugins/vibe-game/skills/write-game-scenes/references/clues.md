@@ -52,8 +52,8 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
     Why: a word on a page had to change. A new drawing of the page would have been another hand and other paper. Put together from its own letters the word looks the same as its neighbours. (*seen* once, in the picture; not in the game yet)
     Check: take each letter from a word in which it has the same neighbours, and take the paper around it along. Then look at the page at the size at which the player reads it.
 16. **Before you change how a thing looks, search the spoken lines for it.**
-    Why: an order asked for a thing that is shut. Four lines and the point of the scene need it open. One question saved a wrong model. (*seen* once)
-    Check: search lines, notes and tasks for the thing and for everything that is said about it, and write its state into the order.
+    Why: an order asked for a thing that is shut. Four lines and the point of the scene need it open. One question saved a wrong model. (*seen* once) It came back with something that was to be made smaller as a matter of taste. Two lines speak of it, and only the large one fits what they say. (*seen* once)
+    Check: search lines, notes and tasks for the thing and for everything that is said about it, and write its state into the order. Before you make something smaller or take it away, list what has to stay because a line speaks of it.
 17. **Look for forgotten stand-ins first at what the player has to photograph or pick up.**
     Why: the worst one, a blank block in the place of a printed thing, lay in the middle of the viewfinder. (*seen* once)
     Check: go through the tasks and look at one picture for each thing they ask for, at the size of the player's screen.
@@ -66,3 +66,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 20. **Give a thing that the player has to find an outline of its own.**
     Why: a folded piece of clothing lay on a stool and looked like its seat. The task was still open, and nothing in the room showed what was missing. (*seen* once, in the pictures of a robot run)
     Check: lay the picture with the thing beside the same picture without it. If you have to search for the difference, the player will not find it. Then let somebody name everything that lies there. When the thing is not named, change its place, its colour or the way it lies.
+21. **For a discovery that the player makes alone, measure the way on which it can be seen.**
+    Why: a thing was to be noticed on the way to it. By calculation it is hidden behind other things from the door on, and can be seen only after three quarters of the way. (*simulated* once, not seen in the game yet)
+    Check: draw the player's view every metre. From which step on can the thing be seen, how large is it then, and does the player look that way at all? The next line or task waits until it was in the picture.

@@ -23,7 +23,7 @@ Hands that hold, carry and pass a thing: [hands.md](hands.md). This page is abou
    Check: find the first picture in which the tool can be seen, and ask who is holding it.
 6. **Let a thing in the hand vanish by itself when no action has asked for it for a few pictures.**
    Why: a thing that somebody has to switch off is forgotten on the side exits: a question, a film, a fade. (*seen* once)
-   Check: leave the action through every exit, as in lesson 9 of [checks.md](../../measure-first/references/checks.md), and look at the hand afterwards.
+   Check: leave the action through every exit, as in lesson 9 of [checks.md](../../measure-first/references/checks.md), and look at the hand afterwards. When several clips share one place for the thing, set its size back with every new thing, or the next one comes out too large. (a precaution, from the code)
 7. **Let somebody who picks up several things stay down until the last one.**
    Why: five clips, in which each thing vanished under the hand, were replaced by one that stays down, with the real things going along in the hand (when to fasten them: lesson 8). (*seen* once, in the workshop)
    Check: every thing can be seen in the hand after its touch. Where one of them is let go on the way, slow the hand there, or the thing jumps.
@@ -41,7 +41,7 @@ Hands that hold, carry and pass a thing: [hands.md](hands.md). This page is abou
     Check: print the shortest time between two changes of direction, with its moment in the clip.
 12. **Work out the reach before you set the place of somebody who is to take a thing.**
     Why: a place at a table was 12 cm too far away for an arm of 53.5 cm. (*simulated* once, before anything was built)
-    Check: two numbers decide: from the shoulder to the thing, against the length of the arm, and from the place to the edge of the furniture, against the radius of the collision body (ours 30 cm). When no place fits both, move the thing. The distance between two people: lesson 5 of [hands.md](hands.md). Too near is a fault as well: lesson 17 of [walking.md](../../tune-game-feel/references/walking.md).
+    Check: two numbers decide: from the shoulder to the thing, against the length of the arm, and from the place to the edge of the furniture, against the radius of the collision body (ours 30 cm). When no place fits both, move the thing. The distance between two people: lesson 5 of [hands.md](hands.md). Too near is a fault as well: lesson 17 of [walking.md](../../tune-game-feel/references/walking.md). When no pose of the arm fits, move the feet before you bend the arm further: 8 cm nearer solved what no arm could. (*measured* once, on the files)
 13. **Divide the way of the hand by the time that was asked for, before anybody builds the clip.**
     Why: an order asked for 60 cm in 0.4 s. That is snatching and not a calm movement, so one second more was agreed on at once. (worked out by hand, once)
     Check: do it for each part of the movement. 60 cm in 0.4 s are 150 cm/s, and in another scene a hand at 122 cm/s looked hurried (lesson 9 of [hands.md](hands.md)). These are two examples; we have no limit yet for what is calm. Ask before the clip exists, because words and cuts depend on its length.
@@ -50,10 +50,34 @@ Hands that hold, carry and pass a thing: [hands.md](hands.md). This page is abou
     Check: list every way into the state, a jump to a later part too, and look at both hands in the first picture after each. A thing that vanishes by itself (lesson 6) does not help here, when that code is skipped for people who lie.
 15. **Work out the fingers at several tilts when a thing stays upright and the hand tilts.**
     Why: one grip was used for the whole movement, and the fingers went 2 cm into the thing. (*measured* once, on the files) Worked out at a few tilts, with a blend between them, they stay outside. (*measured* once, on the files)
-    Check: print the depth of the fingers over the whole clip, as in lesson 3 of [hands.md](hands.md).
+    Check: print the depth of the fingers over the whole clip, as in lesson 3 of [hands.md](hands.md). On the way of a cup to the mouth the cup stays upright and the hand turns round it. For the engine that is one fixed place and two fixed turns of the hand, one for each end of the way, blended. (*measured* once, on the files)
 16. **Close the thumb from its root, and open the hand along the way on which it closed.**
     Why: with only the two outer joints moving, the thumb went through the thing when the hand let go. Moved from its root, and on the same way back, it stays outside. (*seen* once, in the workshop)
     Check: play the letting go in slow steps and look at the thumb alone.
 17. **Let an empty hand wait in front of the body as long as the body leans over a table.**
     Why: a hand that had just put something down was to hang at once, and it went through the edge of the table. (*seen* once, in the workshop)
     Check: the hand drops only when the body comes up. Move the hips back a little while the body leans, and look at the edge of the table in every picture between the two.
+18. **Write down who carries what as a state of the scene, not in the rows of single lines.**
+    Why: a scene is a list, and each spoken line has rows for what happens during it. When the player skips a line, its rows never run. So a thing that was to be picked up in such a row is never in the hand. (found by reading) Another thing was shown by the seconds of one clip. A second clip used the same thing and showed it only when it had already been put away. (*measured* once, on the files)
+    Check: the state says who carries the thing, and it ends when the clip that puts it down takes over. Skip every line of the scene, and look at the hands afterwards. Whoever shows a thing by time asks for the name of the clip as well.
+19. **When a thing goes from the hand to the table, show the one on the table a moment before the other one goes.**
+    Why: both in one place for one picture cannot be seen. None for one picture flickers. (our own rule, 0.03 s, not seen in the game yet)
+    Check: go through the change picture by picture, at a low picture rate too. In no picture is the thing missing. From hand to hand: lesson 15 of [hands.md](hands.md).
+20. **Let a heavy thing hang from the shoulder, measured against the whole body and not against the chest.**
+    Why: a heavy case was held in a layer of its own over the walk, as in lesson 23 of [hands.md](hands.md). The arm followed the chest, which turns with every step, like a stiff rod, and the case flew 35 cm to and fro. While the figure stood, it had looked perfect. Measured against the whole body the arm hangs still. (*simulated* once, with the engine's own code for mixing clips; not seen in the game yet)
+    Check: test the layer over the real walk, not over a standing figure, and print how far the thing swings.
+21. **Fit the fingers on the bare hand, add the thickness of the glove, and store the pose from which you began.**
+    Why: that was about ten times as fast as a fit on the mesh of the glove. A fit that was made from one shape of the hand and laid over another was up to 1 cm off. (*measured* once each, on the files)
+    Check: test the glove itself once at the end. The stored fit names its base pose, and a script refuses any other.
+22. **Bring a hand with curled fingers in from the side, not from the front.**
+    Why: curled fingers reach round the thing. From the front the finger tips are pulled through its back, and more distance in that direction made it worse. From the side they stay outside. (*measured* once, on the files; not seen in the game yet)
+    Check: print the depth of the fingers on the whole way in and out. When a longer way does not help, change its direction.
+23. **Take something flat off a smooth surface with the finger tips first.**
+    Why: nobody gets a finger behind something that lies flat on a hard surface. From every place that was tried, the fingers went 3.6 cm into it. With the three steps below they stay outside. (*measured* once, on the files; not seen in the game yet)
+    Check: press with the finger tips, draw it over the edge, then take it between thumb and forefinger.
+24. **When two hands work close together, test each hand against the other one and against the thing.**
+    Why: all checks were green, because each hand was tested only against the wall. The fingers of one hand were inside the roll that the other one held. (*seen* once, in the workshop)
+    Check: a table with left hand, right hand, thing and surroundings: every pair has a smallest distance.
+25. **When a clip gets a larger thing, look at the whole way of the thing and not only at the grip.**
+    Why: a clip was made for something small. The larger thing fitted the fingers, and while it was put away one could see it going through the cloth. (*measured* once, on the files)
+    Check: how much of it still stands out at the moment at which one sees it for the last time? Tell whoever places the camera from which side the hand hides it, or begin the picture later.

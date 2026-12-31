@@ -46,7 +46,7 @@ You get at most three questions, then a `PLAN.md` with ten to twenty targets tha
 | `robot-playtest` | can it be finished? how often does it start? | `playlog.py` judges a robot's run, `starts.py` counts good starts |
 | `write-game-scenes` | story, missions, cutscenes | the scene table |
 | `people-in-crime-stories` | people and dialogue in a crime, detective or thriller story | a story sheet, a page on how people talk |
-| `split-game-work` | several agents or people at once | brief template, `shell.py` shell scripts that hide a failed step |
+| `split-game-work` | several agents or people at once | brief template, `shell.py` shell scripts that hide a failed step or a changed text |
 | `learn-from-this-game` | before new work, after a mistake | `lessons.py` the lesson book, `listen.py` for an agent that learns from the others |
 
 ## Does it help? What we measured

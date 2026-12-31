@@ -21,7 +21,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Check: record one step in each kind of place; the places differ, open air has none.
 6. **Search the sounds you already own before you buy or generate.**
    Why: most gaps in a long wish list were recordings that no code played, or played too quietly. 0 paid sounds were needed. (*measured*)
-   Check: list the files that no code plays.
+   Check: list the files that no code plays. For a sound that you do not have, look for a recording of the real thing first: a paper cup does not sound like a ceramic one. Free sound sites refuse many searches at once; one every 5 s went through. (*seen* once)
 7. **Choose a voice by its hardest lines (loudest, quietest, most emotional) before you record the rest.**
    Why: 177 lines had been recorded with free voices. A person called them robotic, without feeling. Seven lines from another service, the hardest among them, two takes each, brought a yes within an hour. Now all lines have to be recorded again, and the mouth movements made from the old ones are lost. (*measured* once) Two voices can also be too alike. In a comparison by computer one voice in two lines scored 0.50 to 0.85, two different voices at most 0.46; two people of the first choice scored 0.66. (*measured* once, heard by nobody yet)
    Check: the person has heard these seven lines in the scene before line eight is recorded. Read before the test whether the voice may be used in a game that is sold. People who meet stay under the limit that your own recordings give. Name the price with second takes; we plan 18% more. Two takes of each scene were enough for 27 scenes: choose by nearness to the voice that the person already has, then by pace. (*measured* once)
@@ -70,3 +70,6 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 22. **Measure the silence between two lines from the last sound to the first sound, not from file to file.**
     Why: each of our voice files has air at both ends, about 0.1 s in front and 0.2 s behind, and nobody had counted it. What one hears is the air, the pause after one line, the pause before the next, and air again. At 62 of 158 places the pauses set by hand were about half a second too long. The ends of words that a recogniser gives were wrong by up to 0.3 s as well, because they stretch into the pause. (*measured* once each)
     Check: have the whole scene spoken in one go and write down the real silences between its lines. Set the pauses from these.
+23. **When you put a sound in front of a voice, move all its word times by the same length.**
+    Why: the click of a radio was put before a line. All its word times were then 0.14 s too early, and the next line did not fit. (*measured* once)
+    Check: compare the length of each finished file with its list of times. The first word in the list begins where the voice begins in the file, not where the file begins.
