@@ -26,7 +26,7 @@ How to build a film in which the player decides something while it runs. Most of
    Check: the script names the missing word and stops. It never guesses. Try the whole film once with a made-up recording, one hiss for each word with estimated times. Build, compile and film what has no words while the lines are still being written.
 7. **Take the seconds after a voice from the voice, never from a number.**
    Why: a scene has to go on when nobody has spoken for two seconds. A fixed second is wrong as soon as the recording changes. (*simulated* once)
-   Check: play the scene with a call of 0, 4, 13 and 21 seconds. A gesture that belongs to a sentence ends on a word too: with a slower voice somebody blinked in the middle of it. (*seen* once)
+   Check: play the scene with a call of 0, 4, 13 and 21 seconds. A gesture that belongs to a sentence ends on a word too: with a slower voice somebody blinked in the middle of it. (*seen* once) Search the code for fixed seconds too, not only the data of the scene: a telephone call ran on numbers in the code, and with new, longer voices the line would have gone dead before the last sentence was over. (found by reading)
 8. **Build a gesture that waits for the player from three clips: out, a loop, and the end.**
    Why: one long clip is always too long or too short, because nobody knows when the player presses. (*seen* once, in the workshop)
    Check: press at once, after 5 seconds and after a minute. In a list of orders the walk comes first and the pose after it, because an order to walk can end the pose.

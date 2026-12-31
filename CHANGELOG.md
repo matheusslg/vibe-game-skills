@@ -502,3 +502,19 @@ What changed, why, and what it is based on.
 **Seen in the game for the first time:** the cures of `choices` 10 and `play-camera` 15, each in the pictures of one robot run. No player has tried them.
 
 **Not proven:** the cures of `hiding` 21, 24 and 25, `light` 14 and `clothes` 13 have not been seen in the game yet. `tools` 15 to 17 were checked on files and in the workshop only. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, twenty-fourth round
+
+**Why this round:** several faults had gone through many passed runs: a camera that fell into the hero's back at shut doors, and a tool of the test robot that did hardly anything for three builds. The other lessons come from preparing new scenes on the same night.
+
+**Added, pages:** `robot-playtest/references/what-robots-miss.md` (6 lessons) and `write-game-scenes/references/film-shots.md` (9 lessons).
+
+**Added, lessons:** `play-camera` 16 to 18 (looking ahead, a second counter for the camera, a glide past the head), `checks` 25 (where the largest value lies), `clues` 21, `tools` 18 to 25 (who carries what, heavy and flat things, two hands, gloves), `walking` 21 (did they arrive?), `sound` 23, `queue` 10, `outside` 12.
+
+**Changed, lessons:** new cases or sharper checks in 30 others: `measure-first` 9, 16, 20 and 21, `checks` 3, 7, 11 and 19, `split-game-work` 19 and 23, `patches` 1, 10 and 14, `build-game-assets` 4, `tools` 6, 12 and 15, `hands` 6, `clothes` 9 and 13, `sound` 6, `light` 14 and 19, `start-a-game` 22, `tune-game-feel` 15, `hiding` 21, `play-camera` 14, `write-game-scenes` 8, `choices` 7 and `clues` 16.
+
+**Changed, `shell.py`:** it is now also red for `$name:a` and `$name[v]` in a zsh script, where zsh changes the text, mostly without an error. *Why:* this trap came back a second time. Tried on 696 of our own shell scripts it gave no false alarm there, and with the trap planted at the end of the 691 that zsh may run it found both forms in 690. In the last one the script gives `v` a value itself, so the second form is taken as meant.
+
+**Seen in the game for the first time:** the cures of `hiding` 21, `play-camera` 14 and `clothes` 13 and the new lamp colour of `light` 14, each in the films of one robot run. No player has tried them.
+
+**Not proven:** the cures of `play-camera` 18, `walking` 21, `clues` 21, `hiding` 24 and 25 and `film-shots` 2 to 4, 8 and 9 have not been seen in the game yet. `tools` 18 to 25 were checked on files, by reading or in the workshop only. No agent has used the new check of `shell.py`. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.

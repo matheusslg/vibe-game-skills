@@ -4,6 +4,8 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
+Faults that a passed run does not mention have a second page: [what-robots-miss.md](what-robots-miss.md).
+
 1. **Write every skip into the log and count it as a failure.**
    Why: "skip after 55 s" had hidden a room that nobody could enter. (*measured*) Another run passed after a set-back: at the first try the vehicle stood the wrong way round, after the failure the game put it back the right way, and the log said "through". (*seen* once) The worst skip was called a success: a robot stood in a garden for 260 s, its way out of a jam put it at the goal, and the step counted as done. Nobody had ever walked through that garden. (*measured* once)
    Check: skips in the last full run: 0, or each one explained. Failures of the first try are counted apart, and the start of the first try is compared with the start after a set-back. A jump of the test player ends the run as a failure, with place, reason, who can see it there and what is on the screen.

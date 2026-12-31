@@ -39,3 +39,6 @@ A lawn: lesson 21 of [light.md](light.md). Lamps that lead through the dark: les
 11. **To match many sides of a house to one finished side, put the look into the shared surface and build shapes only for what makes an outline.**
     Why: dirt that is measured from the upper edge of each piece goes along to every side. Only base, coping, ledges and bands need new shapes. (planned from one finished side, not seen on the others)
     Check: on narrow reveals and ledges take the picture by the place in the room, not by the stretched coordinates of the mesh, or they get stripes. Two faces in one plane show as black patches or flicker: let them overlap or end 1 to 4 mm apart. (*seen* once)
+12. **Read the hinge of a door out of the model file, and do not work it out again.**
+    Why: each part of an imported model brings its own zero point, and for a door leaf that is often the hinge. When a model of several parts is made larger, the places of the parts have to grow with it, or they no longer fit together. (*seen* once)
+    Check: open every leaf and look at the edge at the hinge: it stays where it is.
