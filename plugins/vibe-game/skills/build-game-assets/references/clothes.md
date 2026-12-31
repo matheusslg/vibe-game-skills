@@ -47,4 +47,4 @@ Skin that shows through, joints and weights: lessons 15 and 16 of [lessons.md](l
     Check: let a script take the raised, the bent and the stretched poses, measure for each piece of the surface how much longer it gets, and mark those places before anybody paints. Then look at the painted garment in the same poses.
 14. **When a suit reads as one piece from afar, measure the shades of its parts before you touch the model.**
     Why: jacket, trousers and shirt looked like one piece of cloth. The model for the distance and the missing gap at the hem were suspected. The cause was the paint: all three had the same shade, 0.012 linear. (*measured* once, on the files)
-    Check: one number for each part, side by side. Different shades and a soft painted shadow under the hem should cure it without a new model. (made, not seen in the game yet)
+    Check: one number for each part, side by side. Different shades and a soft painted shadow under the hem cured it without a new model: in the next film they read as suits. (*seen* once)

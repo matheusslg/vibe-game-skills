@@ -72,3 +72,6 @@ How to build a puzzle with two readings is lesson 23 of [lessons.md](lessons.md)
 22. **When a picture is to show the player what they missed, work out whether it can.**
     Why: a picture was to show the player what they had overlooked. Taken from standing height, a shelf hid the place below it. From one knee, on the other side, it can be seen. (*simulated* once)
     Check: a script goes over the ground in squares of 10 cm and fails when too many of them are in no picture. Do it for every place at which something can be overlooked.
+23. **Put a label beside or under the thing that it names, never on it.**
+    Why: the prompt with the key to press lay exactly on a clue and hid most of it. The test had passed and was right: the clue had been lit long enough. The label had always been there. Only an enlarged picture showed it. (*seen* once) Under the thing it leaves all of it free. (*seen* once, in the next film)
+    Check: cut each clue out of a film at full size, with every label and prompt drawn, and ask what the player can read. A pass in the log only says that the clue was lit.

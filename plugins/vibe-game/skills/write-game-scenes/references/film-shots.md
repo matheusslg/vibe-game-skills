@@ -49,5 +49,8 @@ This page is about choosing a picture: from where one understands what happens, 
     Why: somebody hid with the head partly through the cover, and a hand was 5 cm inside a piece of furniture. Nobody had noticed, because both had been out of view. (*simulated* once, with the real clips)
     Check: draw the new view with the real body and the real clip. The repair of the clip belongs to the order for the camera.
 15. **Do not hide the most dangerous moment behind a black picture.**
-    Why: somebody came close to the hidden hero, and at that moment the screen was black. (*seen* once) It reads as nothing, not as tension. (a judgement) Planned is a short cut to whoever is the danger. (not seen in the game yet) How long black may last: lesson 8 of [film-camera.md](film-camera.md).
+    Why: somebody came close to the hidden hero, and at that moment the screen was black. (*seen* once) It reads as nothing, not as tension. (a judgement) In the next film one sees instead how whoever is the danger comes up to the cover, with a face that can be read. (*seen* once) How long black may last: lesson 8 of [film-camera.md](film-camera.md).
     Check: the player's time for reacting runs first, exactly as long as before, and the cut comes only when they are hidden already. A film must never take away the seconds in which one could still act.
+16. **Look at the picture at the word, not only at the shot.**
+    Why: a line names a detail of a thing. At that very word the hero's head stood before it, and two seconds earlier it had been free, so the shot had passed. (*seen* once) From a camera 10 cm nearer and a little to the side it was free in the next film. (*seen* once)
+    Check: list the lines that speak about something one can see. For each of them open the picture at the second of the word (how to get it: lesson 20 of [lessons.md](lessons.md)).

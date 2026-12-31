@@ -23,7 +23,7 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
    Check: the question stands inside the script that starts the job, not in a script beside it.
 6. **Keep a script that is copied only when its turn comes runnable at every moment.**
    Why: a job waits in the queue and takes its files at the start. That is useful, because one turn can then answer three questions instead of one. It also takes whatever half-finished state is there. (*seen* once)
-   Check: test the script after every edit, and switch an unfinished part off by a word instead of leaving it open.
+   Check: test the script after every edit, and switch an unfinished part off by a word instead of leaving it open. Move a new version into its place only behind a check that has passed: `chmod +x new.sh && zsh -n new.sh && mv new.sh job.sh`. It finds mistakes in the syntax only, and without the right to run, the job never starts. (tried)
 7. **When code and sounds are ready, compile before a pause and not after it.**
    Why: errors then show hours earlier, and the pause can be used to repair them. (*seen* once)
    Check: before the computer is given away, ask what is ready to compile.
@@ -41,10 +41,10 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
     Check: after the start ask whether there is a process at all. The time limit ends the loop. Try it with a name that does not exist.
 12. **Give the lock an end of its own, on the side that holds it, and let a watcher report any lock that is held longer than the longest normal job.**
     Why: the script of lesson 11 kept the lock all that time. The watcher said nothing, and its silence was taken for work. (*seen* once)
-    Check: on a Mac for example `lockf -k lock perl -e 'alarm shift; exec @ARGV or die "not started"' 600 ./job.sh`. Without `or die` a script that is not found counts as a success. The alarm ends only the script: what it had started ran on while the lock was free again. So the script starts its program with `&`, catches the alarm with `trap 'kill $pid; exit 1' ALRM` and then calls `wait $pid`; a program on another computer has to be ended over there first. (*measured* once each, with dummies on one computer) Before you tell somebody "my job is waiting in the queue", look who holds the lock: it was the job itself. (*seen* once)
+    Check: on a Mac for example `lockf -k lock perl -e 'alarm shift; exec @ARGV or die "not started"' 600 ./job.sh`. Without `or die` a script that is not found counts as a success. The alarm ends only the script: what it had started ran on while the lock was free again. So `job.sh` gives the real work a group of its own and ends the whole group: `perl -e 'setpgrp; exec @ARGV or die "not started"' ./work.sh & job=$!`, then `trap 'kill -- -$job; sleep 5; kill -9 -- -$job; exit 1' ALRM INT TERM HUP`, then `wait $job`. The other three signals are for somebody who ends the script by hand, and the `-9` is for work that does not listen. Something that opens a group of its own still gets away. (`set -m` would do the same, but in zsh it stops the script when there is no terminal.) What runs on another computer is ended over there first, by the process number that it wrote into a file at its start. (*measured* once each: here with dummies, over there with a job that hung on purpose) Before you tell somebody "my job is waiting in the queue", look who holds the lock: it was the job itself. (*seen* once)
 13. **Read a script that another script has written before it runs for the first time, and let its first run only print.**
     Why: the program of lesson 11 had not started because of one wrong path: zsh's `echo` had turned the `\t` in it into a tab, as in lesson 14 of [lessons.md](lessons.md). (*measured* once) Nobody had looked at the finished script.
-    Check: write such scripts with `print -r --` or a heredoc with a quoted word, and look at them once with `cat -vet`. The first job of a new runner writes one line and ends.
+    Check: write such scripts with `print -r --` or a heredoc with a quoted word, and look at them once with `cat -vet`. The first job of a new runner writes one line and ends. For Windows: in `if not exist X mkdir X & copy a b` the copy belongs to the `if` too and is skipped when X exists; `(if not exist X mkdir X) & copy a b` is right. (*seen* once)
 14. **Go on to the next job only when the last one has printed its own word of success.**
     Why: one job stopped with "disk too full". The queue went on, did the rest and reported all of them as done. (*seen* once) Looking for known bad words finds only the ones that you know.
     Check: each job ends with a fixed word that it writes only at its very end, as in lesson 14 of [lessons.md](lessons.md). No word: the queue stops and names the job.
@@ -66,3 +66,9 @@ The big lock and how to stop a job over there: lesson 7 of [lessons.md](lessons.
 20. **Copy every folder that a trial writes to or that the change touches. Link only the rest.**
     Why: a trial copy had a link to a real folder. A round that writes sounds wrote through it, and 28 files came into the project. (*measured* once)
     Check: after every trial look in the project for files that are newer than its start. A trial that reads through a link proves nothing either: lesson 4 of [measure-first](../../measure-first/references/lessons.md).
+21. **Move the old result out of the way before a job makes the new one.**
+    Why: a drawing step failed, and the picture of the last run still lay there under the same name. It looks like a result. (*seen* once)
+    Check: a file that is missing cannot be mistaken for a new one, and the last good one is still there under another name when the job fails. When you may not move it, compare its time with the start of the job. The number of the build in the picture: lesson 6 of [measure-first](../../measure-first/references/lessons.md).
+22. **Let every small job take a turn of its own at the shared lock.**
+    Why: a row of small jobs held the lock for 20 minutes, and somebody's urgent compile waited behind it. Now each one stands in the line for itself and gets 190 s at most, so others come in between. (*seen* once)
+    Check: what only makes sense together keeps one turn, such as a build and its check: lesson 7 of [lessons.md](lessons.md).
