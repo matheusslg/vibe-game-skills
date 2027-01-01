@@ -610,3 +610,17 @@ What changed, why, and what it is based on.
 **Changed, lessons:** new cases or sharper checks in `limbs` 1 and 3, `stairs` 5 and 6, `walking` 16, 23 and 24, `replays` 4, `checks` 4, `causes` 10, `what-robots-miss` 14, 15 and 22, `build-game-assets` 16, `patches` 13, `split-game-work` 2 and 6 and `queue` 18.
 
 **Not proven:** that the other video player keeps the time. What is new in `limbs` 1 and 3, `stairs` 5 and 6, `walking` 16 and 24 and `replays` 4 comes from a test stand, and `walking` 23 is worked out. `clothes` 15 and 16 were seen in trial pictures and not in the game. The cure of `lamps` 19 is built and not seen in the game yet, and `lamps` 20 and 21 are worked out. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2027-01-01, thirty-second round
+
+**Why this round:** one night with several rounds of repairs, each filmed right after it. Some cures that stood here as "not seen yet" have now been seen, and two cures that had passed on a test stand failed in the game.
+
+**Added, two pages:** `split-game-work/references/releases.md` (11 lessons), changes that wait or come out again and recordings that many read, and `write-game-scenes/references/film-cuts.md` (10 lessons), cuts, talk cameras and the order inside one picture.
+
+**Added, lessons:** `limbs` 9 to 16 (two hands at two handles, when a hand lets go, drawing a door shut, gestures that wait for the arrival, loads), `clips` 15 to 19 (far reaches, laying a patient down, climbing), `film-plan` 11 to 14, `lamps` 22 to 24, `outside` 15 and 16 (rain on glass), `library-models` 11 and 12, `causes` 16 and 17, `stairs` 8, `tasks` 6, `clothes` 17 and `what-robots-miss` 25. Six new rows on the Unreal page.
+
+**Confirmed since the last round:** the second video player keeps the time exactly (Unreal page), the lamp for one person leaves no oval on the wall (`lamps` 19), and a fall looks right (`stairs` 5).
+
+**Changed, lessons:** new cases or sharper checks in `limbs` 2 and 3, `walking` 21 and 24, `tune-game-feel` 14, `play-camera` 3 and 20, `clips` 4 and 14, `what-robots-miss` 4, 14 and 16, `replays` 8, `checks` 18, `light` 23, `match-the-look` 1 and 17, `sound` 1, 6 and 10, `write-game-scenes` 9 and 16, `film-shots` 19 and `split-game-work` 17.
+
+**Not proven:** each lesson says for itself how far its proof goes. *simulated* means a test stand or a drawing, and "read in the code" means that nobody has seen it. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.

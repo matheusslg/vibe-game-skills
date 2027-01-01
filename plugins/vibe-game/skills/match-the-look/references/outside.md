@@ -48,3 +48,9 @@ A lawn: lesson 21 of [light.md](light.md). Lamps that lead through the dark: les
 14. **Let a plant and its pot fade as one thing when the camera comes near.**
     Why: each point faded by its own distance to the camera. Some parts were gone, and others still hung there as a pattern of dots. (*seen* once) Now all the parts take the distance from the camera to the middle of the thing. In the next film they went together. (*seen* once)
     Check: three pictures: whole, half, gone. Work out the distance in the space of the thing itself, so that it still holds when the place is set down turned or somewhere else. This is for small things: a long hedge has no useful middle. (a judgement)
+15. **Let the drops on a window show small pictures of the lamps, not a wet shine.**
+    Why: at night rain on glass is not glass that looks wet. Each drop bends the view and shows the lamps behind it, small and upside down. Our surface bends the view by the slope of the drop, compares the result with the direction to every lamp, and lights the drop there. So only drops close to a lamp get bright, by themselves. (*seen* once, in trial pictures)
+    Check: move one lamp: the bright drops move with it. Away from all lamps the drops stay dark.
+16. **When rain on glass is out of focus, soft edges alone are not enough.**
+    Why: small points looked like stars, thin bright runs like wires, and an uneven wet film like snow. (*seen* once each, in trial pictures) Accepted was: no drop under 1.5 mm, wide and dull runs, an even film, and brightness only within about 10 degrees of a lamp.
+    Check: one picture from the camera that will show it. Ask somebody who does not know it what they see, before you explain it.

@@ -4,7 +4,7 @@ Lessons from building games with AI agents, the most useful first. Treat every n
 **Untested** on an agent: nobody has shown yet that reading them helps.
 In brackets: *measured* in a running game or a finished file, *simulated* (calculated, not confirmed in the game), *seen* (no number), *source* (with link).
 
-Cheap checks with numbers and grey boxes, before anybody builds a place, sews clothes or records a movement. All of it comes from the plan of one film. Nothing of that film has been filmed yet, so read this page as arithmetic, not as experience. The numbers are ours, the things in the examples are changed. Drawing a shot with finished models: lesson 1 of [film-camera.md](film-camera.md). Which picture tells it: [film-shots.md](film-shots.md).
+Cheap checks with numbers and grey boxes, before anybody builds a place, sews clothes or records a movement. All of it comes from the plan of one film. Lessons 11 to 14 were seen in trial films. Read the rest of this page as arithmetic, not as experience. The numbers are ours, the things in the examples are changed. Drawing a shot with finished models: lesson 1 of [film-camera.md](film-camera.md). Which picture tells it: [film-shots.md](film-shots.md).
 
 1. **Work out the angle between the lens and a face for the point at which the person looks.**
    Why: somebody looks at a lighthouse for most of a long take. With the place as it stood in the script, the face would have been turned 131 degrees away from the lens, and one would have seen an ear. The accepted storyboard showed the face all the same, because a drawing does not follow the plan. With the lighthouse at another place it is 74 degrees. (*simulated* once)
@@ -36,3 +36,15 @@ Cheap checks with numbers and grey boxes, before anybody builds a place, sews cl
 10. **Look at all finished pieces together, through the lenses of the film and beside the storyboard.**
     Why: each piece had looked right by itself. Together, seen from the planned lenses, one piece hid what lies behind it, and another did not touch the thing on which it stands. (*seen* once, in trial pictures)
     Check: the same views as in lesson 2, with the grey picture, the finished one and the storyboard in one row. One such look says more than pictures of each piece turning by itself.
+11. **Measure a picture in the frame that the viewer gets, not in the one that the engine draws.**
+    Why: the finished picture is a cut-out of what the engine draws. A patch of light and a hand that lay "just at the edge" of the engine's picture were far outside. (*seen* once, in a trial film)
+    Check: draw the frame of the finished film into every trial picture, and give all places as shares of this frame.
+12. **Test the sign of an angle with one drawn line before you use it.**
+    Why: a tilt went the wrong way round, and the check had passed it, because it looked only at the size of the angle. (*seen* once)
+    Check: take one line whose place you know, such as the top of a wall. Does it move to the side that you expect? The check compares places, not sizes.
+13. **When a still picture has been accepted, let the camera of the film show the same things at its edges. Do not copy its angle.**
+    Why: the still and the film did not have the same frame, so the same angle showed something else. (*seen* once, in a trial film)
+    Check: list what lies just inside and just outside each edge of the accepted picture, and work out the same list for the new camera.
+14. **Before you film a set that stands apart from the level, hide the sky of the level and the signs of the game.**
+    Why: a set stood outside the dome that carries the sky. The rim of the dome ran through the picture as a hard curve, and a warning of the engine stood beside it. With the parts of the dome hidden both were gone. (*seen* once each, in trial films)
+    Check: one trial picture in every direction in which the film looks. Hide such parts by their tags and only while you film. Switch the words and bars of the game off too. In Unreal the command `showhud` does it for what the HUD class draws, and a second call brings it all back. Widgets need a switch of their own.
