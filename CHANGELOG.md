@@ -598,3 +598,15 @@ What changed, why, and what it is based on.
 **Seen in the game:** `stairs` 1 (the way up), 3 and 5 (not the crouched fall) and `limbs` 3 and 4, each in one film after the cure, or in two. From the last round the cures of `walking` 25, `what-robots-miss` 20, `lamps` 18 and of the burnt face.
 
 **Not proven:** `limbs` 2 and 5 to 8, `stairs` 4, `what-robots-miss` 24 and `replays` 15 and 16 come from a test stand or a replay. `limbs` 1 was cured at one door and changed nothing at another. The slower run of `stairs` 2, the cures of `walking` 4 and `play-camera` 14 and 18 and the head of `tune-game-feel` 19 are not seen in the game yet. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
+
+## 2026-12-31, thirty-first round
+
+**Why this round:** a finished video ran in the game for the first time, a second reader watched a whole run, and two guesses from our own notes turned out wrong.
+
+**Corrected:** the row on the Unreal page about a video inside a film. The call that it named does nothing with the usual player on Windows. And `limbs` 1: the hand at the second door was no fault, the hero was not in the picture.
+
+**Added, lessons:** `clothes` 15 and 16 (the joints that the engine sets, black patches on cloth), `lamps` 19 to 21 (a lamp for one person, a weak lamp close to somebody, glowing things after a new exposure), `causes` 15 (a line that the old log could not have).
+
+**Changed, lessons:** new cases or sharper checks in `limbs` 1 and 3, `stairs` 5 and 6, `walking` 16, 23 and 24, `replays` 4, `checks` 4, `causes` 10, `what-robots-miss` 14, 15 and 22, `build-game-assets` 16, `patches` 13, `split-game-work` 2 and 6 and `queue` 18.
+
+**Not proven:** that the other video player keeps the time. What is new in `limbs` 1 and 3, `stairs` 5 and 6, `walking` 16 and 24 and `replays` 4 comes from a test stand, and `walking` 23 is worked out. `clothes` 15 and 16 were seen in trial pictures and not in the game. The cure of `lamps` 19 is built and not seen in the game yet, and `lamps` 20 and 21 are worked out. No lesson of this round was tested on an agent, and no `SKILL.md` was changed.
