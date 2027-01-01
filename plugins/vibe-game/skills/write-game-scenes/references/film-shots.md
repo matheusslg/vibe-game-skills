@@ -62,7 +62,7 @@ This page is about choosing a picture: from where one understands what happens, 
     Check: search code, sounds, hints and tests for the name of the old state. Each hit goes, or gets a reason why it stays. The same for a thing that is taken out: lesson 8 of [lessons.md](lessons.md).
 19. **When one camera set-up is used at several places, draw it once for each place.**
     Why: a picture for two people was made for one place. Used from another place it cut off a head and showed a back. (*simulated* once, in drawings)
-    Check: a table: the set-ups in the rows, the places in the columns, and in each field "good" or what is cut. An empty field is a picture that nobody has drawn.
+    Check: a table: the set-ups in the rows, the places in the columns, and in each field "good" or what is cut. An empty field is a picture that nobody has drawn. Two lines with the same camera can need two cameras, because the pose is a different one.
 20. **When the same movement stands for time that passes, come nearer each time, and begin later in the movement.**
     Why: the same clip three times in the same size looks like a mistake. (a judgement, tried in drawings only)
     Check: lay the first pictures of the three beside each other. Does somebody who does not know the scene say "later", or do they say "again"?

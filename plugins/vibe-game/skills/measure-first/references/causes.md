@@ -51,3 +51,9 @@ A picture shows what is wrong and almost never why. This page is about the way i
 15. **Before you call a fault new because the old log has no line about it, count whether such lines existed then.**
     Why: a warning stood in the log of the new build and not in the old one, and the fault was nearly reported as new. The old log had no line of this kind for anybody, and the old pictures showed the same fault. (*seen* once)
     Check: count this kind of line in the whole old log first. 0 for everybody can mean that nobody asked yet. Then look at the same moment in the old pictures: lesson 4.
+16. **Before you repair a fault that a checker names, list every place where it was ever named.**
+    Why: a checker said that somebody's standing foot slides. One search through 190 logs found 17 such lines, and all of them lay on the same four steps. So the checker was wrong and not the movement. (*measured* once) This search said more than our two test stands.
+    Check: one row for each line: log, second, person, place. When all lie at one place or on one kind of ground, look at the checker first. Then look at the picture of that second: lesson 22 of [what-robots-miss.md](../../robot-playtest/references/what-robots-miss.md). What was wrong here: lesson 8 of [stairs.md](../../tune-game-feel/references/stairs.md).
+17. **Before you blame a scene for a fault that is named by its clip, search for everything that plays this clip.**
+    Why: a line in the log was blamed on one action for days. It came from a shot that plays the same clip slowly, and its camera looks past the spot. (worked out from the list of shots and the place of the camera)
+    Check: search the lists of films as well as the code for the name of the clip, and compare the second in the log with the list of shots.

@@ -6,7 +6,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
 
 1. **Measure loudness in a recording of the game, never in the files.**
    Why: voices were planned 6 dB above the rest and measured about 1 dB. Mono sounds without a place played 6 dB lower than thought, and menu music and background noise had been forgotten. (*measured*)
-   Check: record each important moment; compare voice and rest between 300 and 4,000 Hz.
+   Check: record each important moment; compare voice and rest between 300 and 4,000 Hz. Mix a whole scene at its real loudness, with everything that is turned down while somebody speaks, BEFORE you polish single files. A list shows at once what nobody would hear: how loud is this sound, and how loud is everything else at that moment? (*seen* once)
 2. **Fit the sound to the moment you see.**
    Why: a door took 1.6 s, but its thump came at 1.24. The sound was made again with the thump at 1.60. (*measured*)
    Check: mark the peak in the sound and the event in the movement; the same time within one or two frames.
@@ -21,7 +21,7 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Check: record one step in each kind of place; the places differ, open air has none.
 6. **Search the sounds you already own before you buy or generate.**
    Why: most gaps in a long wish list were recordings that no code played, or played too quietly. 0 paid sounds were needed. (*measured*)
-   Check: list the files that no code plays. For a sound that you do not have, look for a recording of the real thing first: a paper cup does not sound like a ceramic one. Free sound sites refuse many searches at once; one every 5 s went through. (*seen* once)
+   Check: list the files that no code plays. For a sound that you do not have, look for a recording of the real thing first: a paper cup does not sound like a ceramic one. Free sound sites refuse many searches at once; one every 4 or 5 s went through. Single short words find far more than whole phrases. (*seen* once each)
 7. **Choose a voice by its hardest lines (loudest, quietest, most emotional) before you record the rest.**
    Why: 177 lines had been recorded with free voices. A person called them robotic, without feeling. Seven lines from another service, the hardest among them, two takes each, brought a yes within an hour. Now all lines have to be recorded again, and the mouth movements made from the old ones are lost. (*measured* once) Two voices can also be too alike. In a comparison by computer one voice in two lines scored 0.50 to 0.85, two different voices at most 0.46; two people of the first choice scored 0.66. (*measured* once, heard by nobody yet)
    Check: the person has heard these seven lines in the scene before line eight is recorded. Read before the test whether the voice may be used in a game that is sold. People who meet stay under the limit that your own recordings give. Name the price with second takes; we plan 18% more. Two takes of each scene were enough for 27 scenes: choose by nearness to the voice that the person already has, then by pace. (*measured* once)
@@ -32,8 +32,8 @@ In brackets: *measured* in a running game or a finished file, *simulated* (calcu
    Why: men in the street called out with a woman's voice. While that was repaired, two more wrong pairs turned up in the code, one of them a guard with a line written for a passer-by. (*seen* once) The test has run now: 60 calls in one run and no wrong pair. We have not seen it turn red yet.
    Check: the log names speaker, line and voice for every call in the street; a wrong pair is red.
 10. **Never choose a sound by the best score of a classifier. Look at its spectrogram, and let a person hear it.**
-    Why: two recordings that a classifier liked best as "squeak" were shoes on a floor, with people talking softly behind them. The spectrogram showed the voices, the score did not. (*seen* once)
-    Check: for each new sound one picture of the spectrogram and one yes from somebody who has heard it. Until then the list says "heard by nobody".
+    Why: two recordings that a classifier liked best as "squeak" were shoes on a floor, with people talking softly behind them. The spectrogram showed the voices, the score did not. (*seen* once) A recogniser can still help to search. We had cut a short noise by its loudness, and the one in macOS (SoundAnalysis) took it for something quite different. The place that it pointed to in the same recording got the right name with 93%. (*measured* once, heard by nobody yet)
+    Check: for each new sound one picture of the spectrogram and one yes from somebody who has heard it. Until then the list says "heard by nobody". Give it the finished files without their names, and put 0.6 s of silence before and after everything shorter than 2 s. Run the untouched recording through it as well: when even that gets a wrong name, the recogniser may have no word for the thing, and its answer about your cut is worth nothing.
 11. **Keep single events out of a loop that runs by itself.**
     Why: the sound of a room, 40 s long, had nine drops of water in it and ran from the start of the game. So a drop could fall on anything the player did, and nobody could say when. The list said "three drops": it meant three recordings. Now the loop is only air, and the game lets single drops fall, 2.5 s after the player's last stroke of work at the earliest. In 3,000 runs none fell on a stroke. (*simulated* once, heard by nobody yet)
     Check: the loop alone holds nothing that a person could count. Every single sound stands in the log with its time.

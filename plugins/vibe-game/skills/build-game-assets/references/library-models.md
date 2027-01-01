@@ -36,3 +36,9 @@ A bought or free model is good and still needs work before it stands in your gam
 10. **Give a bake or an export a switch that leaves out the test pictures.**
     Why: the bake took 17 s, and the test pictures after it more than four minutes. The time limit stopped the job during the pictures, and the finished file was thrown away with them. (*measured* once)
     Check: the file is saved and fetched before the first picture begins. The pictures are a job of their own, with all pieces in the views in which one will see them.
+11. **Ask from which side a file counts the height of a picture before you calculate with it.**
+    Why: a .glb file counts from the top, Blender from the bottom. A mark with a top and a bottom was placed with these numbers, and without `1 - v` it would have stood on its head. (read in the file, before the picture was made)
+    Check: print the numbers of one corner whose height you know.
+12. **Work out how much of a surface loose things will cover before you look at them.**
+    Why: small grains were strewn over a thing. At 75% they looked like one coat, at 39% like single grains. (*seen* once each, in trial pictures; the shares are worked out)
+    Check: a short script with the same noise as the surface prints the covered share within a second. Write the share beside each picture that you accept.
